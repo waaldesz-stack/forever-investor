@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T21:26:17+10:00",
-  "tokensAsOf": "2026-12-19T21:26:17+10:00",
-  "progressAsOf": "2026-12-19T21:25:37+10:00",
+  "generatedAt": "2026-12-19T21:30:00+10:00",
+  "tokensAsOf": "2026-12-19T21:30:00+10:00",
+  "progressAsOf": "2026-12-19T21:29:23+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -14,22 +14,22 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1474,
+    "full": 1675,
     "scopeTotal": 12116,
-    "percent": 12.1657,
+    "percent": 13.8247,
     "partial": 8,
-    "zrBind": 1482,
+    "zrBind": 1683,
     "inheritedAtStart": 47,
-    "addedInSession": 1427,
+    "addedInSession": 1628,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 344,
-    "iterationsDone": 96,
-    "documentedAt": "2026-12-19T21:25:37+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N096; evidence/n096-fifth-leaf-batch-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n096-fifth-leaf-batch-2026-12-19.json",
-    "lastStepTag": "N096",
-    "iterationRange": "N001–N096",
+    "remainingToTarget": 143,
+    "iterationsDone": 97,
+    "documentedAt": "2026-12-19T21:29:23+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N097; evidence/n097-constant-protocol-size-methods-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n097-constant-protocol-size-methods-2026-12-19.json",
+    "lastStepTag": "N097",
+    "iterationRange": "N001–N097",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1443807221,
-      "calls": 5983,
-      "tools": 7347,
+      "tokens": 1450131014,
+      "calls": 5993,
+      "tools": 7357,
       "turns": 53,
-      "usd": 8.820532,
-      "cny": 58.803549
+      "usd": 8.846084,
+      "cny": 58.973894
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 1041349391,
-      "calls": 4140,
-      "tools": 5081,
-      "usd": 6.202077,
-      "cny": 41.34717
+      "tokens": 1047673184,
+      "calls": 4150,
+      "tools": 5091,
+      "usd": 6.227629,
+      "cny": 41.517515
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 6.202077,
-      "usedPct": 62.021,
-      "remainingUsd": 3.797923,
+      "usedUsd": 6.227629,
+      "usedPct": 62.276,
+      "remainingUsd": 3.772371,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1429056256,
-        "tokenSharePct": 98.978,
-        "usd": 4.287169,
-        "cny": 28.581125,
-        "costSharePct": 48.604,
+        "tokens": 1435364480,
+        "tokenSharePct": 98.982,
+        "usd": 4.306093,
+        "cny": 28.70729,
+        "costSharePct": 48.678,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9593812,
-        "tokenSharePct": 0.664,
-        "usd": 1.439072,
-        "cny": 9.593812,
-        "costSharePct": 16.315,
+        "tokens": 9599844,
+        "tokenSharePct": 0.662,
+        "usd": 1.439977,
+        "cny": 9.599844,
+        "costSharePct": 16.278,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 5157153,
-        "tokenSharePct": 0.357,
-        "usd": 3.094292,
-        "cny": 20.628612,
-        "costSharePct": 35.081,
+        "tokens": 5166690,
+        "tokenSharePct": 0.356,
+        "usd": 3.100014,
+        "cny": 20.66676,
+        "costSharePct": 35.044,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006181,
+    "costPerAddedFunctionUsd": 0.005434,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 708,
-      "tools": 832
+      "calls": 718,
+      "tools": 842
     }
   },
   "milestones": [
@@ -503,10 +503,18 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N096",
-      "iso": "2026-12-19T21:25:37+10:00",
+      "iso": "2026-12-19T21:25:28+10:00",
       "dateLabel": "19 дек · 21:25",
       "title": "Пятая партия leaf (20 функций)",
       "text": "+20 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N097",
+      "iso": "2026-12-19T21:29:23+10:00",
+      "dateLabel": "19 дек · 21:29",
+      "title": "201 константный ::size() протокольных структур",
+      "text": "+201 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
