@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T22:53:06+10:00",
-  "tokensAsOf": "2026-12-19T22:53:06+10:00",
-  "progressAsOf": "2026-12-19T22:52:28+10:00",
+  "generatedAt": "2026-12-19T23:07:02+10:00",
+  "tokensAsOf": "2026-12-19T23:07:02+10:00",
+  "progressAsOf": "2026-12-19T23:06:26+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -24,7 +24,7 @@
     "remainingToTarget": -607,
     "targetReached": true,
     "iterationsDone": 101,
-    "documentedAt": "2026-12-19T22:52:28+10:00",
+    "documentedAt": "2026-12-19T23:06:26+10:00",
     "lastStepTag": "N101",
     "iterationRange": "N001–N101",
     "current": {
@@ -45,60 +45,60 @@
   },
   "usage": {
     "session": {
-      "tokens": 1536799067,
-      "calls": 6276,
-      "tools": 7652,
-      "turns": 54,
-      "usd": 9.259724,
-      "cny": 61.731495
+      "tokens": 1537262635,
+      "calls": 6285,
+      "tools": 7663,
+      "turns": 55,
+      "usd": 9.271381,
+      "cny": 61.809204
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 1134341237,
-      "calls": 4433,
-      "tools": 5386,
-      "usd": 6.641269,
-      "cny": 44.275116
+      "tokens": 1134804805,
+      "calls": 4442,
+      "tools": 5397,
+      "usd": 6.652925,
+      "cny": 44.352825
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 6.641269,
-      "usedPct": 66.413,
-      "remainingUsd": 3.358731
+      "usedUsd": 6.652925,
+      "usedPct": 66.529,
+      "remainingUsd": 3.347075
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1521579648,
-        "tokenSharePct": 99.01,
-        "usd": 4.564739,
-        "cny": 30.431593,
-        "costSharePct": 49.297,
+        "tokens": 1521995520,
+        "tokenSharePct": 99.007,
+        "usd": 4.565987,
+        "cny": 30.43991,
+        "costSharePct": 49.248,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9859258,
-        "tokenSharePct": 0.642,
-        "usd": 1.478889,
-        "cny": 9.859258,
-        "costSharePct": 15.971,
+        "tokens": 9899722,
+        "tokenSharePct": 0.644,
+        "usd": 1.484958,
+        "cny": 9.899722,
+        "costSharePct": 16.017,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 5360161,
+        "tokens": 5367393,
         "tokenSharePct": 0.349,
-        "usd": 3.216097,
-        "cny": 21.440644,
-        "costSharePct": 34.732,
+        "usd": 3.220436,
+        "cny": 21.469572,
+        "costSharePct": 34.735,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.003894,
+    "costPerAddedFunctionUsd": 0.003899,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -532,11 +532,11 @@
     },
     {
       "tag": "N101",
-      "iso": "2026-12-19T22:52:28+10:00",
-      "dateLabel": "19 дек · 22:52",
+      "iso": "2026-12-19T23:06:26+10:00",
+      "dateLabel": "19 дек · 23:06",
       "title": "Шаг N101",
-      "text": "Подтверждено 2425 из 12116 функций. Внутренний гейт: 16 в Release и 16 в Debug.",
-      "metric": "+582 функции"
+      "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
+      "metric": "подтверждено"
     }
   ],
   "batch": {
