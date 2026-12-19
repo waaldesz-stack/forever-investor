@@ -82,7 +82,7 @@
             <span class="h1-line grad">RF Online 2.2.3.2.</span>
             <span class="h1-line">Прогресс в цифрах.</span>
           </h1>
-          <p class="lead">Заново собираем ZoneServer на C++ x64 по декомпиляции эталонной сборки. Здесь — что уже перенесено, сколько токенов это стоило и как меняется оценка API-расхода.</p>
+        <p class="lead">Заново собираем ZoneServer на C++ x64 по поведению эталонной сборки. Здесь — что уже перенесено, сколько токенов это стоило и как меняется оценка API-расхода.</p>
 
           <div class="hero-tags">
             <span class="status-pill status-warn"><span class="dot" aria-hidden="true"></span> Сервер ещё не запущен · V1 в работе</span>
@@ -137,8 +137,8 @@
 
           <div class="panel-meta">
             <div>
-              <span>До горизонта 15%</span>
-              <strong>+<span data-metric="remainingToTarget">584</span> функции</strong>
+              <span data-target-label="header">До горизонта 15%</span>
+              <strong data-target-remaining="long">+584 функции</strong>
             </div>
             <div>
               <span>Частичные границы</span>
@@ -202,7 +202,7 @@
             <div class="eyebrow">01 / Прогресс</div>
             <h2 id="progress-title">10,18% — это функции,<br><span class="soft">а не готовый сервер.</span></h2>
           </div>
-          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Частичные границы, декомпиляции и планы не учитываются.</p>
+          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Частичные границы, исследовательские заготовки и планы не учитываются.</p>
         </div>
 
         <div class="progress-grid">
@@ -261,8 +261,8 @@
                 <strong data-metric="targetFunctions">1 818</strong>
               </div>
               <div>
-                <small>Осталось</small>
-                <strong class="is-teal">+<span data-metric="remainingToTarget">584</span></strong>
+                <small data-target-label="scale">Осталось</small>
+                <strong class="is-teal" data-target-remaining="short">+584</strong>
               </div>
               <div>
                 <small>Добавлено за сессию</small>
@@ -286,7 +286,7 @@
           <li class="road-card is-current" aria-current="step">
             <div class="road-top"><span class="road-num">V1</span><span class="road-state">в работе</span></div>
             <h4>Старт</h4>
-            <p>CMainThread::Init → NetworkInit. Сейчас stage <span data-metric="currentStage">31</span>.</p>
+            <p>Запуск основного цикла и сетевой инициализации. Сейчас stage <span data-metric="currentStage">31</span>.</p>
           </li>
           <li class="road-card is-upcoming">
             <div class="road-top"><span class="road-num">V2</span><span class="road-state">впереди</span></div>
@@ -320,10 +320,10 @@
             <span class="tag tag-ok">Уже подтверждено</span>
             <h3>Что есть в коде и тестах</h3>
             <ul class="check-list">
-              <li>Собственное ядро C++ x64 собирается. Гейт <code>test.cmd all</code> — <span data-metric="releaseGate">15 / 15</span> в Release и <span data-metric="debugGate">15 / 15</span> в Debug, exit 0.</li>
-              <li>Путь инициализации данных и объектов доведён до маркера <code>Game Data Load Complete!!</code>, затем начат <code>NetworkInit</code>.</li>
-              <li>Полных тел функций: <span data-metric="progressFull">1 234</span>. Проверки листовых тел и интеграции N054: <span data-metric="leafChecks">630</span> проверок, 0 ошибок.</li>
-              <li>У каждого шага есть план, запись в статусе и машинное evidence; <span data-metric="iterationsDone">54</span> этапа <span data-metric="iterationRange">N001–N054</span> описаны в документации.</li>
+              <li>Собственное ядро C++ x64 собирается. Внутренний гейт — <span data-metric="releaseGate">15 / 15</span> в Release и <span data-metric="debugGate">15 / 15</span> в Debug, exit 0.</li>
+              <li>Путь инициализации данных и объектов доведён до маркера готовности данных, затем начат сетевой старт.</li>
+              <li>Полных тел функций: <span data-metric="progressFull">1 234</span>. Проверки кода и интеграции: <span data-metric="leafChecks">630</span> проверок, 0 ошибок.</li>
+              <li>У каждого шага есть план, запись в статусе и машинное подтверждение; <span data-metric="iterationsDone">54</span> этапа <span data-metric="iterationRange">N001–N054</span> описаны в документации.</li>
             </ul>
           </article>
 
@@ -332,14 +332,14 @@
             <h3>Где граница заявлений</h3>
             <ul class="check-list check-list-warn">
               <li>Сервер не работает как продукт: сквозной путь «сеть → БД → клиент» не подтверждён.</li>
-              <li><code>NetworkInit</code> и <code>SetProcess</code> остановлены на stage <span data-metric="currentStage">31</span>. Это внутренняя точка, а не процент готовности.</li>
-              <li><span data-metric="shellRemainder">604</span> функции всё ещё в direct-call оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные T1-объекты (N054), но к <code>CMainThread::Init</code> не подключены; в текущем батче остаются ещё <span data-metric="batchRemaining">702</span> тела.</li>
+              <li>Текущая контрольная точка — stage <span data-metric="currentStage">31</span>. Это внутренняя граница, а не процент готовности.</li>
+              <li><span data-metric="shellRemainder">604</span> функции всё ещё в оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные объекты, но не подключены к основному циклу; в текущем батче остаются ещё <span data-metric="batchRemaining">702</span> тела.</li>
               <li>Частичные функции (<span data-metric="partial">8</span>) не входят в 10,18%; 100% по функциям ≠ production-ready — впереди V2–V6.</li>
             </ul>
           </article>
         </div>
 
-        <p class="source-line">Источник прогресса: ZoneServer/docs/STATUS.md (последняя запись — <span data-metric="lastStepTag">N054</span>) и docs/evidence. Расход — по локальному журналу на <time data-time="tokensTime">—</time>; прогресс — по статусу на <time data-time="progressTime">—</time>.</p>
+        <p class="source-line">Источник прогресса: внутренние документы проекта (последняя запись — <span data-metric="lastStepTag">N054</span>). Расход — по локальному журналу на <time data-time="tokensTime">—</time>; прогресс — по статусу на <time data-time="progressTime">—</time>.</p>
       </div>
     </section>
 
@@ -455,7 +455,7 @@
           <li class="timeline-fallback">Хронология загружается вместе с данными снимка.</li>
         </ol>
 
-        <p class="source-line">Источники: ZoneServer/docs/TOKEN_LEDGER.md, ZoneServer/docs/STATUS.md, ZoneServer/docs/evidence/*, N002–<span data-metric="lastStepTag">N054</span>.</p>
+        <p class="source-line">Источники: внутренние документы проекта и машинные подтверждения, N002–<span data-metric="lastStepTag">N054</span>.</p>
       </div>
     </section>
 
@@ -478,7 +478,7 @@
           <article class="thesis-card reveal" style="--delay:.07s">
             <span class="thesis-index" aria-hidden="true">02</span>
             <h3>Процесс повторяемый</h3>
-            <p>Декомпиляция → перенос тела → сборка и тесты → evidence → следующая граница. <span data-metric="iterationsDone">54</span> последовательных этапа и зелёный гейт <span data-metric="gateValue">15 / 15</span> в двух сборках делают темп измеримым.</p>
+            <p>Анализ эталонного поведения → перенос логики → сборка и тесты → подтверждение → следующая граница. <span data-metric="iterationsDone">54</span> последовательных этапа и зелёный гейт <span data-metric="gateValue">15 / 15</span> в двух сборках делают темп измеримым.</p>
           </article>
           <article class="thesis-card reveal" style="--delay:.14s">
             <span class="thesis-index" aria-hidden="true">03</span>
@@ -504,7 +504,7 @@
               <span class="risk-num">02</span>
               <div>
                 <h4>Метрика функций опережает систему</h4>
-                <p><span data-metric="shellRemainder">604</span> функции всё ещё в direct-call оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные T1-объекты, но не подключены к <code>CMainThread::Init</code>; <span data-metric="batchRemaining">702</span> тела текущего батча ещё не перенесены; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
+            <p><span data-metric="shellRemainder">604</span> функции всё ещё в оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные объекты, но не подключены к основному циклу; <span data-metric="batchRemaining">702</span> тела текущего батча ещё не перенесены; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
               </div>
             </div>
             <div class="risk-item">
@@ -544,7 +544,7 @@
               <summary>Как считается прогресс <span class="method-icon" aria-hidden="true"></span></summary>
               <div class="method-body">
                 <span class="formula-inline"><span data-metric="progressFull">1 234</span> / <span data-metric="progressScope">12 116</span> × 100 = <span data-metric="progressPercent">10,18%</span></span>
-                <p>В числитель входят только полностью перенесённые RF-нативные функции. Частичные границы (8), декомпиляции и планы не учитываются. Рабочая оценка объёма — 12 116 функций — требует подтверждения. Цель 15% — <span data-metric="targetFunctions">1 818</span> функций, до неё остаётся +<span data-metric="remainingToTarget">584</span>.</p>
+                <p>В числитель входят только полностью перенесённые RF-нативные функции. Частичные границы (8), исследовательские заготовки и планы не учитываются. Рабочая оценка объёма — 12 116 функций — требует подтверждения. Цель 15% — <span data-metric="targetFunctions">1 818</span> функций, <span data-target-status>до неё остаётся +584</span>.</p>
               </div>
             </details>
             <details class="method-item">
@@ -564,7 +564,7 @@
             <details class="method-item">
               <summary>Как читать отметки времени <span class="method-icon" aria-hidden="true"></span></summary>
               <div class="method-body">
-                <p>Расход снят по журналу на <time data-time="tokensLabel">—</time>. Прогресс — по <code>docs/STATUS.md</code> на <time data-time="progressLabel">—</time>. Ход может быть открыт: уже учтённые вызовы входят в сумму. После обновления документации значения могут разойтись на несколько минут.</p>
+                <p>Расход снят по журналу на <time data-time="tokensLabel">—</time>. Прогресс — по внутреннему статусу проекта на <time data-time="progressLabel">—</time>. Ход может быть открыт: уже учтённые вызовы входят в сумму. После обновления документации значения могут разойтись на несколько минут.</p>
               </div>
             </details>
             <details class="method-item">
@@ -580,19 +580,19 @@
             <div class="source-list">
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-                <div><strong>ZoneServer/docs/STATUS.md</strong><small>Прогресс, тесты и ограничения. Последняя запись — <span data-metric="lastStepTag">N054</span>.</small></div>
+                <div><strong>Документация прогресса</strong><small>Внутренний статус, тесты и ограничения. Последняя запись — <span data-metric="lastStepTag">N054</span>.</small></div>
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-                <div><strong>ZoneServer/docs/TOKEN_LEDGER.md</strong><small>Учёт токенов и локальной оценки по шагам.</small></div>
+                <div><strong>Учёт токенов</strong><small>Внутренний учёт локальной оценки по шагам.</small></div>
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-                <div><strong>ZoneServer/PLAN.md</strong><small>Объём 12 116 функций и вертикальные вехи V0–V6.</small></div>
+                <div><strong>План работ</strong><small>Объём 12 116 функций и вертикальные вехи V0–V6.</small></div>
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-                <div><strong data-meta="evidenceFile">evidence/n054-…-2026-12-19.json</strong><small>Машинное evidence последнего подтверждённого шага: прогресс, гейт и проверки.</small></div>
+                <div><strong>Подтверждения шагов</strong><small>Машинные подтверждения последнего завершённого этапа: прогресс, гейт и проверки.</small></div>
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
@@ -609,7 +609,7 @@
             <div class="snapshot-meta">
               Снимок: <time data-time="tokensLabel">—</time><br>
               Расход: <time data-time="tokensTime">—</time> · прогресс: <time data-time="progressTime">—</time><br>
-              Источник: <code data-meta="sessionShort">session-a5eaa355…</code><br>
+              Источник: внутренние документы проекта<br>
               <span id="live-detail">Статический снимок: данные зафиксированы на момент публикации. Автообновление доступно только на локальном LIVE-сервере.</span>
             </div>
           </aside>

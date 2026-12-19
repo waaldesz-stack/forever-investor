@@ -209,6 +209,55 @@
         el.textContent = values[key];
       }
     });
+    applyTargetCopy(data);
+  }
+
+  function pluralRu(value, one, few, many) {
+    const n = Math.abs(Number(value) || 0);
+    const mod10 = n % 10;
+    const mod100 = n % 100;
+    if (mod10 === 1 && mod100 !== 11) return one;
+    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return few;
+    return many;
+  }
+
+  function targetCopy(progress) {
+    const p = progress || {};
+    const targetPercent = fmtPct(Number(p.targetPercent) || 0, 0);
+    const targetFunctions = Number(p.targetFunctions) || 0;
+    const full = Number(p.full) || 0;
+    const reached = Boolean(p.targetReached) || full >= targetFunctions;
+    const remaining = Math.max(0, targetFunctions - full);
+    if (reached) {
+      return {
+        headerLabel: `Горизонт ${targetPercent}`,
+        headerValue: "достигнут",
+        scaleLabel: `Цель ${targetPercent}`,
+        scaleValue: "достигнута",
+        status: `цель достигнута (${fmtInt(full)} из ${fmtInt(targetFunctions)} функций)`,
+      };
+    }
+    const functions = pluralRu(remaining, "функция", "функции", "функций");
+    return {
+      headerLabel: `До горизонта ${targetPercent}`,
+      headerValue: `+${fmtInt(remaining)} ${functions}`,
+      scaleLabel: "Осталось",
+      scaleValue: `+${fmtInt(remaining)}`,
+      status: `до неё остаётся +${fmtInt(remaining)} ${functions}`,
+    };
+  }
+
+  function applyTargetCopy(data) {
+    const copy = targetCopy(data.progress);
+    $$("[data-target-label]").forEach((el) => {
+      el.textContent = el.dataset.targetLabel === "scale" ? copy.scaleLabel : copy.headerLabel;
+    });
+    $$("[data-target-remaining]").forEach((el) => {
+      el.textContent = el.dataset.targetRemaining === "short" ? copy.scaleValue : copy.headerValue;
+    });
+    $$("[data-target-status]").forEach((el) => {
+      el.textContent = copy.status;
+    });
   }
 
   function initGauge(data, animate = true) {
@@ -502,9 +551,15 @@
     const v = data.verification;
     const asOf = buildTimeLabels(data);
     const range = p.iterationRange || `N001–N${String(p.iterationsDone).padStart(3, "0")}`;
+    const targetPercent = fmtPct(Number(p.targetPercent) || 0, 0);
+    const targetReached = Boolean(p.targetReached) || Number(p.full) >= Number(p.targetFunctions);
+    const targetRemaining = Math.max(0, Number(p.targetFunctions) - Number(p.full));
+    const targetLine = targetReached
+      ? `Цель ${targetPercent} достигнута: ${fmtInt(p.full)} из ${fmtInt(p.targetFunctions)} функций.`
+      : `До цели ${targetPercent}: +${fmtInt(targetRemaining)} ${pluralRu(targetRemaining, "функция", "функции", "функций")}.`;
     return [
       "Project Forever — ZoneServer 2.2.3.2. Обзор разработки.",
-      `Прогресс: ${fmtInt(p.full)} из ${fmtInt(p.scopeTotal)} RF-нативных функций (${fmtPct(p.percent, 2)}). До цели 15%: +${fmtInt(p.remainingToTarget)} функции.`,
+      `Прогресс: ${fmtInt(p.full)} из ${fmtInt(p.scopeTotal)} RF-нативных функций (${fmtPct(p.percent, 2)}). ${targetLine}`,
       `Сервер ещё не запущен как продукт: ${p.current.label}, stage ${p.current.stage}.`,
       `Сессия ${range}: ${fmtCompact(s.tokens)} токенов (${fmtInt(s.tokens)}), ${fmtInt(s.calls)} вызовов модели.`,
       `Локальная оценка API-расхода: ${fmtUsd(s.usd, 2)} / ${fmtCny(s.cny, 2)} — не счёт провайдера.`,
