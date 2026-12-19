@@ -1,0 +1,654 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#05080c">
+  <meta name="description" content="Project Forever — инвесторский обзор разработки ZoneServer 2.2.3.2: прогресс переноса функций, расход токенов и локальная оценка API-затрат.">
+  <title>Project Forever — прогресс ZoneServer 2.2.3.2</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержанию</a>
+
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14m-5-5 5 5 5-5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0 4-4m-4 4-4-4M5 19h14"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V4h10v4M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M7 14h10v6H7z"/></symbol>
+    <symbol id="i-tokens" viewBox="0 0 24 24"><path d="m12 3 8 4.5-8 4.5-8-4.5L12 3Z"/><path d="m4 12 8 4.5 8-4.5M4 16.5 12 21l8-4.5"/></symbol>
+    <symbol id="i-dollar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 8.5c-.7-.6-1.7-1-2.8-1-1.6 0-2.7.8-2.7 2 0 1.4 1.2 1.8 2.8 2.2 1.7.4 2.9.9 2.9 2.3 0 1.3-1.2 2.1-2.9 2.1-1.3 0-2.5-.5-3.2-1.2M12 6v12"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M8 3v4m8-4v4M3.5 10h17"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8.5v.2"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h4M9.5 13h6m-6 4h6"/></symbol>
+    <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h3a3 3 0 0 0 3-3V9a3 3 0 0 1 3-3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.6 2.9 8.1 7 10 4.1-1.9 7-5.4 7-10V6l-7-3Z"/><path d="m9 12 2.1 2.1L15 10"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 4 3.5 19h17L12 4Z"/><path d="M12 9v5m0 2.8v.2"/></symbol>
+  </svg>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+  <div class="page-noise" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Project Forever — наверх">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40"><path d="M20 3.2 34.6 11.6v16.8L20 36.8 5.4 28.4V11.6L20 3.2Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.2 28V12h11.2M15.2 20h9.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">PROJECT FOREVER</span>
+          <span class="brand-sub">ZoneServer · RF 2.2.3.2</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Основная навигация">
+        <a href="#progress">Прогресс</a>
+        <a href="#economics">Экономика</a>
+        <a href="#timeline">Хронология</a>
+        <a href="#context">Контекст</a>
+        <a href="#methodology">Методика</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-download" href="snapshot.json" download="zone-server-investor-snapshot.json" aria-label="Скачать снимок данных в JSON">
+          <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+          <span>Снимок</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Открыть меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <noscript>
+    <div class="noscript">Для интерактивных цифр и графиков включите JavaScript. Агрегированный снимок доступен в файле <a href="snapshot.json">snapshot.json</a>.</div>
+  </noscript>
+
+  <main id="main">
+    <section class="hero" id="overview" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Обзор разработки <span class="eyebrow-sep" aria-hidden="true">/</span> <time data-time="shortDate">19.12.2026</time></div>
+          <h1 id="hero-title">
+            <span class="h1-line">Свой сервер</span>
+            <span class="h1-line grad">RF Online 2.2.3.2.</span>
+            <span class="h1-line">Прогресс в цифрах.</span>
+          </h1>
+          <p class="lead">Заново собираем ZoneServer на C++ x64 по декомпиляции эталонной сборки. Здесь — что уже перенесено, сколько токенов это стоило и как меняется оценка API-расхода.</p>
+
+          <div class="hero-tags">
+            <span class="status-pill status-warn"><span class="dot" aria-hidden="true"></span> Сервер ещё не запущен · V1 в работе</span>
+            <span class="status-pill" id="live-status"><span class="dot" aria-hidden="true"></span> <span><span id="live-mode-label">Снимок</span>: <time data-time="tokensLabel">—</time></span></span>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#progress">Смотреть прогресс <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+            <a class="btn btn-ghost" href="#methodology">Как считаем <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></a>
+          </div>
+
+          <p class="hero-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
+            <span>Прогресс и расход сняты с разницей в несколько минут. Обе отметки времени, формулы и ограничения — в разделе «Методика».</span>
+          </p>
+        </div>
+
+        <aside class="hero-panel reveal" aria-label="Ключевой показатель прогресса">
+          <div class="panel-head">
+            <span class="panel-kicker">Покрытие RF-нативных функций</span>
+            <span class="chip chip-teal" id="data-mode-chip">снимок</span>
+          </div>
+
+          <div class="gauge-wrap">
+            <svg class="gauge" viewBox="0 0 360 360" role="img" aria-labelledby="gauge-title gauge-desc">
+              <title id="gauge-title">Прогресс переноса функций ZoneServer</title>
+              <desc id="gauge-desc">Кольцевая шкала 0–100%: полностью перенесено 1234 функции из 12116, это 10,18%. Отметка на шкале показывает цель 15%.</desc>
+              <defs>
+                <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#7bf4da"/>
+                  <stop offset="55%" stop-color="#41d9bd"/>
+                  <stop offset="100%" stop-color="#6aaef8"/>
+                </linearGradient>
+              </defs>
+              <circle class="gauge-halo" cx="180" cy="180" r="130"></circle>
+              <g transform="rotate(-90 180 180)">
+                <circle class="gauge-track" cx="180" cy="180" r="142"></circle>
+                <circle class="gauge-progress" id="gauge-progress" cx="180" cy="180" r="142" pathLength="100" stroke-dasharray="10.1849 89.8151"></circle>
+              </g>
+              <g id="gauge-ticks" aria-hidden="true"></g>
+              <g class="gauge-target" id="gauge-target-marker" aria-hidden="true">
+                <line x1="180" y1="6" x2="180" y2="24"></line>
+                <circle cx="180" cy="38" r="5.5"></circle>
+              </g>
+            </svg>
+            <div class="gauge-center">
+              <span class="gauge-value" data-metric="progressPercent">10,18%</span>
+              <span class="gauge-label">полностью перенесено</span>
+              <span class="gauge-fraction"><strong data-metric="progressFull">1 234</strong> из <span data-metric="progressScope">12 116</span> функций</span>
+            </div>
+          </div>
+
+          <div class="panel-meta">
+            <div>
+              <span>До горизонта 15%</span>
+              <strong>+<span data-metric="remainingToTarget">584</span> функции</strong>
+            </div>
+            <div>
+              <span>Частичные границы</span>
+              <strong><span data-metric="partial">8</span> не в счёте</strong>
+            </div>
+          </div>
+
+          <div class="panel-footer">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-metric="progressFull">1 234</span> / <span data-metric="progressScope">12 116</span>
+            <span>·</span>
+            <span data-metric="progressPercent">10,18%</span>
+            <span>· <span data-metric="iterationRange">N001–N054</span></span>
+            <span class="panel-legend">◆ цель 15%</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="pulse" aria-label="Ключевые показатели снимка">
+      <div class="container pulse-grid">
+        <article class="pulse-card reveal">
+          <span class="pulse-icon" aria-hidden="true"><svg class="icon"><use href="#i-tokens"></use></svg></span>
+          <div>
+            <span class="pulse-label">Токены за сессию</span>
+            <strong class="pulse-value" data-metric="sessionTokensCompact">—</strong>
+            <span class="pulse-sub"><span data-metric="sessionCalls">—</span> вызовов модели · <span data-metric="sessionTools">—</span> инструментов</span>
+          </div>
+        </article>
+        <article class="pulse-card reveal" style="--delay:.06s">
+          <span class="pulse-icon pulse-icon-amber" aria-hidden="true"><svg class="icon"><use href="#i-dollar"></use></svg></span>
+          <div>
+            <span class="pulse-label">Оценка API-расхода</span>
+            <strong class="pulse-value" data-metric="sessionUsd">—</strong>
+            <span class="pulse-sub">≈ <span data-metric="sessionCny">—</span> · локальная оценка, не счёт</span>
+          </div>
+        </article>
+        <article class="pulse-card reveal" style="--delay:.12s">
+          <span class="pulse-icon pulse-icon-amber" aria-hidden="true"><svg class="icon"><use href="#i-calendar"></use></svg></span>
+          <div>
+            <span class="pulse-label">Сегодня, 19 декабря</span>
+            <strong class="pulse-value" data-metric="dayUsd">—</strong>
+            <span class="pulse-sub"><span data-metric="budgetPct">—</span> дневного лимита <span data-metric="dailyUsd">—</span></span>
+          </div>
+        </article>
+        <article class="pulse-card reveal" style="--delay:.18s">
+          <span class="pulse-icon" aria-hidden="true"><svg class="icon"><use href="#i-shield"></use></svg></span>
+          <div>
+            <span class="pulse-label">Тестовый гейт</span>
+            <strong class="pulse-value" data-metric="gateValue">15 / 15</strong>
+            <span class="pulse-sub">Release и Debug · exit 0 · листовых проверок: <span data-metric="leafChecks">630</span></span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="progress" aria-labelledby="progress-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">01 / Прогресс</div>
+            <h2 id="progress-title">10,18% — это функции,<br><span class="soft">а не готовый сервер.</span></h2>
+          </div>
+          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Частичные границы, декомпиляции и планы не учитываются.</p>
+        </div>
+
+        <div class="progress-grid">
+          <article class="card formula-card reveal">
+            <div class="card-top">
+              <span class="card-kicker">Формула прогресса</span>
+              <span class="chip">факт</span>
+            </div>
+            <div class="formula" aria-label="1234 из 12116 функций, это 10,18 процента">
+              <span class="formula-num" data-metric="progressFull">1 234</span>
+              <span class="formula-op">/</span>
+              <span class="formula-den" data-metric="progressScope">12 116</span>
+              <span class="formula-op">=</span>
+              <span class="formula-result" data-metric="progressPercent">10,18%</span>
+            </div>
+            <p class="card-copy">Считаем тела функций, перенесённые целиком и прошедшие сборку с тестами. Это <strong>покрытие выбранного объёма</strong>, а не доля готового продукта.</p>
+            <div class="mini-facts">
+              <div class="mini-fact">
+                <span>Частичных, не в счёте</span>
+                <strong data-metric="partial">8</strong>
+              </div>
+              <div class="mini-fact">
+                <span>ZR_BIND всего</span>
+                <strong data-metric="zrBind">1 242</strong>
+              </div>
+              <div class="mini-fact">
+                <span>Унаследовано на старте</span>
+                <strong data-metric="inheritedAtStart">47</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="card scale-card reveal" style="--delay:.08s">
+            <div class="card-top">
+              <span class="card-kicker">Ближайший горизонт</span>
+              <span class="chip chip-teal">цель 15%</span>
+            </div>
+            <div class="scale-visual" aria-hidden="true">
+              <span class="scale-current-label" id="scale-current-label">10,18%</span>
+              <div class="scale-track">
+                <div class="scale-fill" id="scale-fill"></div>
+                <span class="scale-dot" id="scale-dot"></span>
+                <span class="scale-pin" id="scale-pin"></span>
+              </div>
+              <div class="scale-axis">
+                <span style="left:0%">0%</span>
+                <span style="left:20%">5%</span>
+                <span style="left:40%">10%</span>
+                <span style="left:100%">25%</span>
+              </div>
+              <div class="scale-target-label" id="scale-target-label">цель 15% · 1 818 функций</div>
+            </div>
+            <div class="scale-summary">
+              <div>
+                <small>Цель 15%</small>
+                <strong data-metric="targetFunctions">1 818</strong>
+              </div>
+              <div>
+                <small>Осталось</small>
+                <strong class="is-teal">+<span data-metric="remainingToTarget">584</span></strong>
+              </div>
+              <div>
+                <small>Добавлено за сессию</small>
+                <strong data-metric="addedInSession">1 187</strong>
+              </div>
+            </div>
+            <p class="scale-note">Шкала 0–25%, чтобы видеть ближайший горизонт. 100% по функциям — ещё не production-ready: впереди V2–V6.</p>
+          </article>
+        </div>
+
+        <div class="roadmap-head">
+          <h3>Семь вертикальных вех</h3>
+          <p>Первичная шкала из плана проекта: от фундамента до стабилизации. Сейчас идёт V1.</p>
+        </div>
+        <ol class="roadmap" aria-label="Вертикальные вехи V0–V6">
+          <li class="road-card is-done">
+            <div class="road-top"><span class="road-num">V0</span><span class="road-state">готово</span></div>
+            <h4>Фундамент</h4>
+            <p>Сборка, тесты и рабочий контур нового каталога.</p>
+          </li>
+          <li class="road-card is-current" aria-current="step">
+            <div class="road-top"><span class="road-num">V1</span><span class="road-state">в работе</span></div>
+            <h4>Старт</h4>
+            <p>CMainThread::Init → NetworkInit. Сейчас stage <span data-metric="currentStage">31</span>.</p>
+          </li>
+          <li class="road-card is-upcoming">
+            <div class="road-top"><span class="road-num">V2</span><span class="road-state">впереди</span></div>
+            <h4>Мир</h4>
+            <p>Account, локальная БД, RF_World и открытие мира.</p>
+          </li>
+          <li class="road-card is-upcoming">
+            <div class="road-top"><span class="road-num">V3</span><span class="road-state">впереди</span></div>
+            <h4>Вход</h4>
+            <p>Certify → список персонажей → выбор → спавн.</p>
+          </li>
+          <li class="road-card is-upcoming">
+            <div class="road-top"><span class="road-num">V4</span><span class="road-state">впереди</span></div>
+            <h4>Геймплей</h4>
+            <p>Диспетчер пакетов и игровые системы.</p>
+          </li>
+          <li class="road-card is-upcoming">
+            <div class="road-top"><span class="road-num">V5</span><span class="road-state">впереди</span></div>
+            <h4>Полнота</h4>
+            <p>SQL-контракт, локали и оставшиеся системы.</p>
+          </li>
+          <li class="road-card is-upcoming">
+            <div class="road-top"><span class="road-num">V6</span><span class="road-state">впереди</span></div>
+            <h4>Стабилизация</h4>
+            <p>Нагрузка, диагностика и интеграция UE-клиента.</p>
+          </li>
+        </ol>
+
+        <div class="truth-grid">
+          <article class="card truth-card reveal">
+            <span class="tag tag-ok">Уже подтверждено</span>
+            <h3>Что есть в коде и тестах</h3>
+            <ul class="check-list">
+              <li>Собственное ядро C++ x64 собирается. Гейт <code>test.cmd all</code> — <span data-metric="releaseGate">15 / 15</span> в Release и <span data-metric="debugGate">15 / 15</span> в Debug, exit 0.</li>
+              <li>Путь инициализации данных и объектов доведён до маркера <code>Game Data Load Complete!!</code>, затем начат <code>NetworkInit</code>.</li>
+              <li>Полных тел функций: <span data-metric="progressFull">1 234</span>. Проверки листовых тел и интеграции N054: <span data-metric="leafChecks">630</span> проверок, 0 ошибок.</li>
+              <li>У каждого шага есть план, запись в статусе и машинное evidence; <span data-metric="iterationsDone">54</span> этапа <span data-metric="iterationRange">N001–N054</span> описаны в документации.</li>
+            </ul>
+          </article>
+
+          <article class="card truth-card truth-card-warn reveal" style="--delay:.08s">
+            <span class="tag tag-warn">Пока не готово</span>
+            <h3>Где граница заявлений</h3>
+            <ul class="check-list check-list-warn">
+              <li>Сервер не работает как продукт: сквозной путь «сеть → БД → клиент» не подтверждён.</li>
+              <li><code>NetworkInit</code> и <code>SetProcess</code> остановлены на stage <span data-metric="currentStage">31</span>. Это внутренняя точка, а не процент готовности.</li>
+              <li><span data-metric="shellRemainder">604</span> функции всё ещё в direct-call оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные T1-объекты (N054), но к <code>CMainThread::Init</code> не подключены; в текущем батче остаются ещё <span data-metric="batchRemaining">702</span> тела.</li>
+              <li>Частичные функции (<span data-metric="partial">8</span>) не входят в 10,18%; 100% по функциям ≠ production-ready — впереди V2–V6.</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="source-line">Источник прогресса: ZoneServer/docs/STATUS.md (последняя запись — <span data-metric="lastStepTag">N054</span>) и docs/evidence. Расход — по локальному журналу на <time data-time="tokensTime">—</time>; прогресс — по статусу на <time data-time="progressTime">—</time>.</p>
+      </div>
+    </section>
+
+    <section class="section section-econ" id="economics" aria-labelledby="economics-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">02 / Экономика</div>
+            <h2 id="economics-title"><span data-metric="sessionTokensCompact">—</span> токенов.<br><span class="grad-amber"><span data-metric="sessionUsd">—</span></span> по локальной оценке.</h2>
+          </div>
+          <p class="section-lead">Объём токенов и счёт модели — разные величины: <span data-metric="cacheTokenPct">—</span> объёма приходится на повторное чтение кэшированного контекста.</p>
+        </div>
+
+        <div class="econ-top">
+          <article class="card budget-card reveal">
+            <div class="card-top">
+              <span class="card-kicker">Дневной лимит · 19 декабря</span>
+              <span class="chip chip-amber" data-metric="dailyUsdChip">$10 / день</span>
+            </div>
+            <div class="budget-head">
+              <div>
+                <small>Израсходовано по оценке</small>
+                <strong data-metric="dayUsd">—</strong>
+              </div>
+              <div>
+                <small>Остаток до лимита</small>
+                <strong class="is-neutral" data-metric="budgetRemaining">—</strong>
+              </div>
+            </div>
+            <div class="budget-bar" role="img" aria-label="Использование дневного лимита">
+              <div class="budget-fill" id="budget-fill"></div>
+            </div>
+            <div class="budget-foot">
+              <span><b data-metric="budgetPct">—</b> лимита · <span data-metric="dayCalls">—</span> вызовов сегодня</span>
+              <span>Лимит установлен владельцем</span>
+            </div>
+          </article>
+
+          <article class="card unit-card reveal" style="--delay:.08s">
+            <span class="card-label">Ориентир стоимости</span>
+            <strong class="unit-value" data-metric="costPerFunction">≈ $0,006</strong>
+            <p>локальная оценка API на одну новую функцию</p>
+            <small><span data-metric="addedInSession">1 187</span> функций добавлено за сессию, без 47 унаследованных. Только расход модели — не полная себестоимость разработки.</small>
+          </article>
+        </div>
+
+        <div class="charts-grid">
+          <article class="card chart-card reveal">
+            <div class="chart-head">
+              <h3>Из чего состоят токены</h3>
+              <span class="chip chip-teal">объём</span>
+            </div>
+            <div class="stack-bar" id="token-stack" role="img" aria-label="Структура токенов по типам"></div>
+            <ul class="legend" id="token-legend" aria-label="Токены по типам"></ul>
+          </article>
+
+          <article class="card chart-card reveal" style="--delay:.08s">
+            <div class="chart-head">
+              <h3>Их вклад в оценку</h3>
+              <span class="chip chip-amber">$</span>
+            </div>
+            <div class="donut-row">
+              <div class="donut" id="cost-donut" role="img" aria-label="Структура локальной оценки стоимости">
+                <div class="donut-center">
+                  <small>Оценка</small>
+                  <strong data-metric="sessionUsd">—</strong>
+                </div>
+              </div>
+              <ul class="legend legend-cost" id="cost-legend" aria-label="Вклад компонент в оценку"></ul>
+            </div>
+          </article>
+        </div>
+
+        <aside class="insight reveal">
+          <span class="insight-icon" aria-hidden="true"><svg class="icon"><use href="#i-info"></use></svg></span>
+          <p><strong><span data-metric="cacheTokenPct">—</span> токенов — это не <span data-metric="cacheCostPct">—</span> счёта.</strong> Чтение кэша занимает <span data-metric="cacheTokenPct">—</span> объёма, но <span data-metric="cacheCostPct">—</span> оценки. Выход модели — <span data-metric="outputTokenPct">—</span> токенов и <span data-metric="outputCostPct">—</span> стоимости.</p>
+        </aside>
+
+        <div class="rate-row">
+          <details class="rates">
+            <summary>
+              <span>Ставки, по которым получена оценка</span>
+              <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"></use></svg>
+            </summary>
+            <table>
+              <caption>Локальная таблица. USD и CNY считаются по отдельным ставкам, не по обменному курсу.</caption>
+              <thead>
+                <tr><th scope="col">Компонент</th><th scope="col">USD / 1 млн</th><th scope="col">CNY / 1 млн</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Чтение кэша</td><td>$0,003</td><td>¥0,02</td></tr>
+                <tr><td>Новый вход (cache miss)</td><td>$0,15</td><td>¥1,00</td></tr>
+                <tr><td>Выход модели</td><td>$0,60</td><td>¥4,00</td></tr>
+              </tbody>
+            </table>
+          </details>
+          <p class="inline-note">Это оценка по локальным журналам, а не официальный счёт провайдера. Она не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-timeline" id="timeline" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">03 / Хронология</div>
+            <h2 id="timeline-title">От первого шва —<br><span class="soft">до <span data-metric="progressFull">1 234</span> функций.</span></h2>
+          </div>
+          <p class="section-lead">Контрольные точки сессии <span data-metric="iterationRange">N001–N054</span>. Время — VLAT (UTC+10).</p>
+        </div>
+
+        <ol class="timeline" id="timeline-list" aria-label="Ключевые этапы разработки">
+          <li class="timeline-fallback">Хронология загружается вместе с данными снимка.</li>
+        </ol>
+
+        <p class="source-line">Источники: ZoneServer/docs/TOKEN_LEDGER.md, ZoneServer/docs/STATUS.md, ZoneServer/docs/evidence/*, N002–<span data-metric="lastStepTag">N054</span>.</p>
+      </div>
+    </section>
+
+    <section class="section section-context" id="context" aria-labelledby="context-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">04 / Контекст для соинвестора</div>
+            <h2 id="context-title">Три причины следить.<br><span class="soft">Четыре причины не спешить.</span></h2>
+          </div>
+          <p class="section-lead">Это не презентация готового продукта. Это срез разработки, по которому можно оценивать темп, метод и расходы — без красивых обещаний.</p>
+        </div>
+
+        <div class="thesis-grid">
+          <article class="thesis-card reveal">
+            <span class="thesis-index" aria-hidden="true">01</span>
+            <h3>Масштаб очерчен</h3>
+            <p>Цель текущего этапа — собственный C++ x64 ZoneServer, а не обёртка вокруг оригинального exe. Рабочая граница — <span data-metric="progressScope">12 116</span> RF-нативных функций; UE-клиент в этот контур не входит.</p>
+          </article>
+          <article class="thesis-card reveal" style="--delay:.07s">
+            <span class="thesis-index" aria-hidden="true">02</span>
+            <h3>Процесс повторяемый</h3>
+            <p>Декомпиляция → перенос тела → сборка и тесты → evidence → следующая граница. <span data-metric="iterationsDone">54</span> последовательных этапа и зелёный гейт <span data-metric="gateValue">15 / 15</span> в двух сборках делают темп измеримым.</p>
+          </article>
+          <article class="thesis-card reveal" style="--delay:.14s">
+            <span class="thesis-index" aria-hidden="true">03</span>
+            <h3>Экономика модели видна</h3>
+            <p>Токены считаются по журналу, стоимость — по открытой локальной таблице ставок. Дневной лимит — <span data-metric="dailyUsd">$10</span>; основная управляемая величина — число вызовов и длина контекста.</p>
+          </article>
+        </div>
+
+        <div class="risk-panel reveal">
+          <div class="risk-head">
+            <span class="tag tag-warn">Риски и ограничения</span>
+            <h3>Что важно понимать до любого решения</h3>
+          </div>
+          <div class="risk-list">
+            <div class="risk-item">
+              <span class="risk-num">01</span>
+              <div>
+                <h4>Сервер ещё не работает как продукт</h4>
+                <p>Остановка на stage <span data-metric="currentStage">31</span> — внутренняя граница. Путь к сети, БД и эталонному клиенту не подтверждён сквозным прогоном.</p>
+              </div>
+            </div>
+            <div class="risk-item">
+              <span class="risk-num">02</span>
+              <div>
+                <h4>Метрика функций опережает систему</h4>
+                <p><span data-metric="shellRemainder">604</span> функции всё ещё в direct-call оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные T1-объекты, но не подключены к <code>CMainThread::Init</code>; <span data-metric="batchRemaining">702</span> тела текущего батча ещё не перенесены; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
+              </div>
+            </div>
+            <div class="risk-item">
+              <span class="risk-num">03</span>
+              <div>
+                <h4>Горизонт 15% — промежуточный</h4>
+                <p>До него +584 функции. 100% по функциям не равно production-ready: впереди V2–V6, а сроки в материалах не обещаны.</p>
+              </div>
+            </div>
+            <div class="risk-item">
+              <span class="risk-num">04</span>
+              <div>
+                <h4>Правовой режим и объём требуют решения</h4>
+                <p>Использование оригинальных материалов и граница 12 116 функций отдельно не закрыты. Это условие следующего этапа, а не техническая деталь.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="small-print">Материал носит информационный характер и не является инвестиционной рекомендацией, офертой, гарантией доходности или обещанием сроков. Оценки стоимости — расчётные; фактические условия определяются отдельно.</p>
+      </div>
+    </section>
+
+    <section class="section" id="methodology" aria-labelledby="methodology-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="eyebrow">05 / Проверяемость</div>
+            <h2 id="methodology-title">Каждую цифру<br><span class="soft">можно проследить.</span></h2>
+          </div>
+          <p class="section-lead">Сайт не собирает данные посетителей. Снимок собран из локального журнала и документов проекта; ниже — формулы, ставки и границы.</p>
+        </div>
+
+        <div class="method-grid">
+          <div class="method-list">
+            <details class="method-item" open>
+              <summary>Как считается прогресс <span class="method-icon" aria-hidden="true"></span></summary>
+              <div class="method-body">
+                <span class="formula-inline"><span data-metric="progressFull">1 234</span> / <span data-metric="progressScope">12 116</span> × 100 = <span data-metric="progressPercent">10,18%</span></span>
+                <p>В числитель входят только полностью перенесённые RF-нативные функции. Частичные границы (8), декомпиляции и планы не учитываются. Рабочая оценка объёма — 12 116 функций — требует подтверждения. Цель 15% — <span data-metric="targetFunctions">1 818</span> функций, до неё остаётся +<span data-metric="remainingToTarget">584</span>.</p>
+              </div>
+            </details>
+            <details class="method-item">
+              <summary>Откуда токены и почему их так много <span class="method-icon" aria-hidden="true"></span></summary>
+              <div class="method-body">
+                <p>Источник — локальный журнал DSH v4 указанного сеанса, события <code>assistant/message</code>, поле <code>data.usage</code>. Суммируются <code>inputTokens</code> (cache miss), <code>cacheReadTokens</code> и <code>outputTokens</code> по всем учтённым ходам.</p>
+                <p><strong><span data-metric="cacheTokenPct">—</span> объёма — это cache read:</strong> повторная передача уже прочитанного контекста, а не уникально созданный код. Поэтому <span data-metric="sessionTokensCompact">—</span> токенов не означают столько же сгенерированных токенов.</p>
+              </div>
+            </details>
+            <details class="method-item">
+              <summary>Как получена оценка в долларах <span class="method-icon" aria-hidden="true"></span></summary>
+              <div class="method-body">
+                <span class="formula-inline">Σ (токены × ставка) / 1 000 000 = оценка</span>
+                <p>Локальные ставки USD: новый вход — $0,15, чтение кэша — $0,003, выход модели — $0,60 за 1 млн токенов. Для CNY используется отдельная таблица: ¥1,00 / ¥0,02 / ¥4,00. Это не официальный счёт провайдера; итог в долларах и юанях может отличаться от фактических списаний.</p>
+              </div>
+            </details>
+            <details class="method-item">
+              <summary>Как читать отметки времени <span class="method-icon" aria-hidden="true"></span></summary>
+              <div class="method-body">
+                <p>Расход снят по журналу на <time data-time="tokensLabel">—</time>. Прогресс — по <code>docs/STATUS.md</code> на <time data-time="progressLabel">—</time>. Ход может быть открыт: уже учтённые вызовы входят в сумму. После обновления документации значения могут разойтись на несколько минут.</p>
+              </div>
+            </details>
+            <details class="method-item">
+              <summary>Что не входит в оценку <span class="method-icon" aria-hidden="true"></span></summary>
+              <div class="method-body">
+                <p>Оплата труда, инфраструктура, лицензии, комиссии, налоги и другие расходы проекта. Оценка не является прогнозом полной себестоимости, бюджета до релиза или сроков.</p>
+              </div>
+            </details>
+          </div>
+
+          <aside class="card source-card reveal" aria-label="Источники и действия">
+            <h3>Источники снимка</h3>
+            <div class="source-list">
+              <div class="source-item">
+                <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+                <div><strong>ZoneServer/docs/STATUS.md</strong><small>Прогресс, тесты и ограничения. Последняя запись — <span data-metric="lastStepTag">N054</span>.</small></div>
+              </div>
+              <div class="source-item">
+                <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+                <div><strong>ZoneServer/docs/TOKEN_LEDGER.md</strong><small>Учёт токенов и локальной оценки по шагам.</small></div>
+              </div>
+              <div class="source-item">
+                <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+                <div><strong>ZoneServer/PLAN.md</strong><small>Объём 12 116 функций и вертикальные вехи V0–V6.</small></div>
+              </div>
+              <div class="source-item">
+                <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+                <div><strong data-meta="evidenceFile">evidence/n054-…-2026-12-19.json</strong><small>Машинное evidence последнего подтверждённого шага: прогресс, гейт и проверки.</small></div>
+              </div>
+              <div class="source-item">
+                <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
+                <div><strong>snapshot.json</strong><small>Агрегированный снимок лендинга. Без содержимого переписки.</small></div>
+              </div>
+            </div>
+
+            <div class="source-actions">
+              <a class="btn btn-primary" href="snapshot.json" download="zone-server-investor-snapshot.json"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg> Скачать снимок JSON</a>
+              <button class="btn btn-ghost" type="button" data-action="print"><svg class="icon" aria-hidden="true"><use href="#i-print"></use></svg> Печать / PDF</button>
+              <button class="btn btn-ghost" type="button" data-action="copy-summary"><svg class="icon" aria-hidden="true"><use href="#i-copy"></use></svg> Скопировать сводку</button>
+            </div>
+
+            <div class="snapshot-meta">
+              Снимок: <time data-time="tokensLabel">—</time><br>
+              Расход: <time data-time="tokensTime">—</time> · прогресс: <time data-time="progressTime">—</time><br>
+              Источник: <code data-meta="sessionShort">session-a5eaa355…</code><br>
+              <span id="live-detail">Статический снимок. Для автообновления запустите live_server.py.</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="#top" aria-label="Project Forever — наверх">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40"><path d="M20 3.2 34.6 11.6v16.8L20 36.8 5.4 28.4V11.6L20 3.2Z" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M15.2 28V12h11.2M15.2 20h9.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">PROJECT FOREVER</span>
+              <span class="brand-sub">ZoneServer · RF 2.2.3.2</span>
+            </span>
+          </a>
+          <p>Информационный обзор разработки для соинвесторов. Снимок от <time data-time="tokensLabel">—</time>.</p>
+        </div>
+        <nav class="footer-links" aria-label="Навигация в подвале">
+          <a href="#progress">Прогресс</a>
+          <a href="#economics">Экономика</a>
+          <a href="#timeline">Хронология</a>
+          <a href="#context">Контекст</a>
+          <a href="#methodology">Методика</a>
+          <a href="snapshot.json" download="zone-server-investor-snapshot.json">Снимок JSON</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Project Forever. Данные — из журнала и документов проекта; режим обновления указан в шапке.</span>
+        <span>Не является инвестиционной рекомендацией, офертой или гарантией результата.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
