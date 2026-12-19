@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T20:55:10+10:00",
-  "tokensAsOf": "2026-12-19T20:55:10+10:00",
-  "progressAsOf": "2026-12-19T20:54:31+10:00",
+  "generatedAt": "2026-12-19T20:59:50+10:00",
+  "tokensAsOf": "2026-12-19T20:59:50+10:00",
+  "progressAsOf": "2026-12-19T20:59:06+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -14,22 +14,22 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1358,
+    "full": 1393,
     "scopeTotal": 12116,
-    "percent": 11.2083,
+    "percent": 11.4972,
     "partial": 8,
-    "zrBind": 1366,
+    "zrBind": 1401,
     "inheritedAtStart": 47,
-    "addedInSession": 1311,
+    "addedInSession": 1346,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 460,
-    "iterationsDone": 90,
-    "documentedAt": "2026-12-19T20:54:31+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N090; evidence/n090-pdb-offset-leaf-getters-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n090-pdb-offset-leaf-getters-2026-12-19.json",
-    "lastStepTag": "N090",
-    "iterationRange": "N001–N090",
+    "remainingToTarget": 425,
+    "iterationsDone": 91,
+    "documentedAt": "2026-12-19T20:59:06+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N091; evidence/n091-second-leaf-batch-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n091-second-leaf-batch-2026-12-19.json",
+    "lastStepTag": "N091",
+    "iterationRange": "N001–N091",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1393688431,
-      "calls": 5891,
-      "tools": 7253,
+      "tokens": 1399503891,
+      "calls": 5903,
+      "tools": 7265,
       "turns": 53,
-      "usd": 8.598276,
-      "cny": 57.321843
+      "usd": 8.625653,
+      "cny": 57.504353
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 991230601,
-      "calls": 4048,
-      "tools": 4987,
-      "usd": 5.979821,
-      "cny": 39.865464
+      "tokens": 997046061,
+      "calls": 4060,
+      "tools": 4999,
+      "usd": 6.007198,
+      "cny": 40.047975
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.979821,
-      "usedPct": 59.798,
-      "remainingUsd": 4.020179,
+      "usedUsd": 6.007198,
+      "usedPct": 60.072,
+      "remainingUsd": 3.992802,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1379099392,
-        "tokenSharePct": 98.953,
-        "usd": 4.137298,
-        "cny": 27.581988,
-        "costSharePct": 48.118,
+        "tokens": 1384895872,
+        "tokenSharePct": 98.956,
+        "usd": 4.154688,
+        "cny": 27.697917,
+        "costSharePct": 48.167,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9538767,
-        "tokenSharePct": 0.684,
-        "usd": 1.430815,
-        "cny": 9.538767,
-        "costSharePct": 16.641,
+        "tokens": 9541880,
+        "tokenSharePct": 0.682,
+        "usd": 1.431282,
+        "cny": 9.54188,
+        "costSharePct": 16.593,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 5050272,
+        "tokens": 5066139,
         "tokenSharePct": 0.362,
-        "usd": 3.030163,
-        "cny": 20.201088,
-        "costSharePct": 35.242,
+        "usd": 3.039683,
+        "cny": 20.264556,
+        "costSharePct": 35.24,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006559,
+    "costPerAddedFunctionUsd": 0.006408,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 616,
-      "tools": 738
+      "calls": 628,
+      "tools": 750
     }
   },
   "milestones": [
@@ -459,6 +459,14 @@ window.INVESTOR_DATA = {
       "dateLabel": "19 дек · 20:54",
       "title": "23 малых getter/setter через PDB-offset",
       "text": "+23 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N091",
+      "iso": "2026-12-19T20:59:06+10:00",
+      "dateLabel": "19 дек · 20:59",
+      "title": "Вторая партия leaf getter/setter (35 функций)",
+      "text": "+35 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
