@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T20:34:29+10:00",
-  "tokensAsOf": "2026-12-19T20:34:29+10:00",
-  "progressAsOf": "2026-12-19T20:33:53+10:00",
+  "generatedAt": "2026-12-19T20:39:26+10:00",
+  "tokensAsOf": "2026-12-19T20:39:26+10:00",
+  "progressAsOf": "2026-12-19T20:38:40+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -14,22 +14,22 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1331,
+    "full": 1333,
     "scopeTotal": 12116,
-    "percent": 10.9855,
+    "percent": 11.002,
     "partial": 8,
-    "zrBind": 1339,
+    "zrBind": 1341,
     "inheritedAtStart": 47,
-    "addedInSession": 1284,
+    "addedInSession": 1286,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 487,
-    "iterationsDone": 85,
-    "documentedAt": "2026-12-19T20:33:53+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N085; evidence/n085-findallfile-and-addenvvariable-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n085-findallfile-and-addenvvariable-2026-12-19.json",
-    "lastStepTag": "N085",
-    "iterationRange": "N001–N085",
+    "remainingToTarget": 485,
+    "iterationsDone": 86,
+    "documentedAt": "2026-12-19T20:38:40+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N086; evidence/n086-netsocket-constructor-destructor-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n086-netsocket-constructor-destructor-2026-12-19.json",
+    "lastStepTag": "N086",
+    "iterationRange": "N001–N086",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1363376356,
-      "calls": 5818,
-      "tools": 7178,
+      "tokens": 1371275245,
+      "calls": 5839,
+      "tools": 7200,
       "turns": 53,
-      "usd": 8.458909,
-      "cny": 56.392729
+      "usd": 8.494841,
+      "cny": 56.632272
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 960918526,
-      "calls": 3975,
-      "tools": 4912,
-      "usd": 5.840454,
-      "cny": 38.93635
+      "tokens": 968817415,
+      "calls": 3996,
+      "tools": 4934,
+      "usd": 5.876386,
+      "cny": 39.175893
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.840454,
-      "usedPct": 58.405,
-      "remainingUsd": 4.159546,
+      "usedUsd": 5.876386,
+      "usedPct": 58.764,
+      "remainingUsd": 4.123614,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1348909056,
-        "tokenSharePct": 98.939,
-        "usd": 4.046727,
-        "cny": 26.978181,
-        "costSharePct": 47.84,
+        "tokens": 1356775936,
+        "tokenSharePct": 98.943,
+        "usd": 4.070328,
+        "cny": 27.135519,
+        "costSharePct": 47.915,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9484884,
-        "tokenSharePct": 0.696,
-        "usd": 1.422733,
-        "cny": 9.484884,
-        "costSharePct": 16.819,
+        "tokens": 9500161,
+        "tokenSharePct": 0.693,
+        "usd": 1.425024,
+        "cny": 9.500161,
+        "costSharePct": 16.775,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4982416,
+        "tokens": 4999148,
         "tokenSharePct": 0.365,
-        "usd": 2.98945,
-        "cny": 19.929664,
-        "costSharePct": 35.341,
+        "usd": 2.999489,
+        "cny": 19.996592,
+        "costSharePct": 35.31,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006588,
+    "costPerAddedFunctionUsd": 0.006606,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 543,
-      "tools": 663
+      "calls": 564,
+      "tools": 685
     }
   },
   "milestones": [
@@ -423,9 +423,17 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N085",
-      "iso": "2026-12-19T20:33:53+10:00",
+      "iso": "2026-12-19T20:33:45+10:00",
       "dateLabel": "19 дек · 20:33",
       "title": "FindAllFile, AddEnvVariable",
+      "text": "+2 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N086",
+      "iso": "2026-12-19T20:38:40+10:00",
+      "dateLabel": "19 дек · 20:38",
+      "title": "CNetSocket::CNetSocket и ~CNetSocket (рубеж 11%)",
       "text": "+2 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
