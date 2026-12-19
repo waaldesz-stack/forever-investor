@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T18:14:14+10:00",
-  "tokensAsOf": "2026-12-19T18:14:14+10:00",
-  "progressAsOf": "2026-12-19T18:12:16+10:00",
+  "generatedAt": "2026-12-19T18:17:09+10:00",
+  "tokensAsOf": "2026-12-19T18:17:09+10:00",
+  "progressAsOf": "2026-12-19T18:16:22+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -23,16 +23,16 @@
     "targetPercent": 15,
     "targetFunctions": 1818,
     "remainingToTarget": 573,
-    "iterationsDone": 57,
-    "documentedAt": "2026-12-19T18:12:16+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N057; evidence/n057-net-buffer-and-stage34-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n057-net-buffer-and-stage34-2026-12-19.json",
-    "lastStepTag": "N057",
-    "iterationRange": "N001–N057",
+    "iterationsDone": 58,
+    "documentedAt": "2026-12-19T18:16:22+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N058; evidence/n058-net-critical-sections-key-check-stage35-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n058-net-critical-sections-key-check-stage35-2026-12-19.json",
+    "lastStepTag": "N058",
+    "iterationRange": "N001–N058",
     "current": {
       "phase": "V1 — Старт",
-      "stage": 34,
-      "label": "NetworkInit · stage 34",
+      "stage": 35,
+      "label": "NetworkInit · stage 35",
       "next": "Ветка лимита сокетов → CNetSocket::SetSocket"
     },
     "scopeConfirmed": false,
@@ -49,61 +49,61 @@
   },
   "usage": {
     "session": {
-      "tokens": 1158271429,
-      "calls": 5342,
-      "tools": 6610,
+      "tokens": 1161009575,
+      "calls": 5354,
+      "tools": 6628,
       "turns": 53,
-      "usd": 7.495477,
-      "cny": 49.969844
+      "usd": 7.5125,
+      "cny": 50.083331
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 755813599,
-      "calls": 3499,
-      "tools": 4344,
-      "usd": 4.877022,
-      "cny": 32.513466
+      "tokens": 758551745,
+      "calls": 3511,
+      "tools": 4362,
+      "usd": 4.894045,
+      "cny": 32.626952
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 4.877022,
-      "usedPct": 48.77,
-      "remainingUsd": 5.122978,
+      "usedUsd": 4.894045,
+      "usedPct": 48.94,
+      "remainingUsd": 5.105955,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1144707072,
-        "tokenSharePct": 98.829,
-        "usd": 3.434121,
-        "cny": 22.894141,
-        "costSharePct": 45.816,
+        "tokens": 1147425536,
+        "tokenSharePct": 98.83,
+        "usd": 3.442277,
+        "cny": 22.948511,
+        "costSharePct": 45.821,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9060575,
-        "tokenSharePct": 0.782,
-        "usd": 1.359086,
-        "cny": 9.060575,
-        "costSharePct": 18.132,
+        "tokens": 9067112,
+        "tokenSharePct": 0.781,
+        "usd": 1.360067,
+        "cny": 9.067112,
+        "costSharePct": 18.104,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4503782,
+        "tokens": 4516927,
         "tokenSharePct": 0.389,
-        "usd": 2.702269,
-        "cny": 18.015128,
-        "costSharePct": 36.052,
+        "usd": 2.710156,
+        "cny": 18.067708,
+        "costSharePct": 36.075,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006257,
+    "costPerAddedFunctionUsd": 0.006271,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -119,8 +119,8 @@
     },
     "openTurn": {
       "turn": 53,
-      "calls": 67,
-      "tools": 95
+      "calls": 79,
+      "tools": 113
     }
   },
   "milestones": [
@@ -198,10 +198,18 @@
     },
     {
       "tag": "N057",
-      "iso": "2026-12-19T18:12:16+10:00",
+      "iso": "2026-12-19T18:12:03+10:00",
       "dateLabel": "19 дек · 18:12",
       "title": "NETBUFFER, AllocBuffer и stage 34",
       "text": "+4 полных функций. Контрольная точка — stage 34. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N058",
+      "iso": "2026-12-19T18:16:22+10:00",
+      "dateLabel": "19 дек · 18:16",
+      "title": "McsRecv, key-check и stage 35",
+      "text": "Счёт покрытия не изменился. Контрольная точка — stage 35. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
