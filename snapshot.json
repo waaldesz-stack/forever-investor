@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T08:03:37+10:00",
-  "tokensAsOf": "2026-12-20T08:03:37+10:00",
-  "progressAsOf": "2026-12-20T08:00:22+10:00",
+  "generatedAt": "2026-12-20T08:31:04+10:00",
+  "tokensAsOf": "2026-12-20T08:31:04+10:00",
+  "progressAsOf": "2026-12-20T08:27:51+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -15,22 +15,22 @@
     "full": 2425,
     "scopeTotal": 12116,
     "percent": 20.0149,
-    "partial": 3,
-    "zrBind": 2428,
+    "partial": 13,
+    "zrBind": 2438,
     "inheritedAtStart": 47,
     "addedInSession": 2378,
     "targetPercent": 15,
     "targetFunctions": 1818,
     "remainingToTarget": -607,
     "targetReached": true,
-    "iterationsDone": 105,
-    "documentedAt": "2026-12-20T08:00:22+10:00",
-    "lastStepTag": "N105",
-    "iterationRange": "N001–N105",
+    "iterationsDone": 106,
+    "documentedAt": "2026-12-20T08:27:51+10:00",
+    "lastStepTag": "N106",
+    "iterationRange": "N001–N106",
     "current": {
       "phase": "V1 — Старт",
-      "stage": 36,
-      "label": "NetworkInit · stage 36"
+      "stage": 31,
+      "label": "NetworkInit · SetProcess / ClientLine"
     },
     "scopeConfirmed": false,
     "serverRunnable": false,
@@ -45,60 +45,60 @@
   },
   "usage": {
     "session": {
-      "tokens": 1636968609,
-      "calls": 6683,
-      "tools": 8094,
-      "turns": 58,
-      "usd": 9.795805,
-      "cny": 65.305365
+      "tokens": 1651187148,
+      "calls": 6784,
+      "tools": 8206,
+      "turns": 59,
+      "usd": 9.899159,
+      "cny": 65.994395
     },
     "day": {
       "date": "2026-12-20",
-      "tokens": 69596960,
-      "calls": 252,
-      "tools": 269,
-      "usd": 0.347168,
-      "cny": 2.314454
+      "tokens": 83815499,
+      "calls": 353,
+      "tools": 381,
+      "usd": 0.450523,
+      "cny": 3.003484
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 0.347168,
-      "usedPct": 3.472,
-      "remainingUsd": 9.652832
+      "usedUsd": 0.450523,
+      "usedPct": 4.505,
+      "remainingUsd": 9.549477
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1620975744,
-        "tokenSharePct": 99.023,
-        "usd": 4.862927,
-        "cny": 32.419515,
-        "costSharePct": 49.643,
+        "tokens": 1634984704,
+        "tokenSharePct": 99.019,
+        "usd": 4.904954,
+        "cny": 32.699694,
+        "costSharePct": 49.549,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 10361870,
-        "tokenSharePct": 0.633,
-        "usd": 1.55428,
-        "cny": 10.36187,
-        "costSharePct": 15.867,
+        "tokens": 10505025,
+        "tokenSharePct": 0.636,
+        "usd": 1.575754,
+        "cny": 10.505025,
+        "costSharePct": 15.918,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 5630995,
-        "tokenSharePct": 0.344,
-        "usd": 3.378597,
-        "cny": 22.52398,
-        "costSharePct": 34.49,
+        "tokens": 5697419,
+        "tokenSharePct": 0.345,
+        "usd": 3.418451,
+        "cny": 22.789676,
+        "costSharePct": 34.533,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.004119,
+    "costPerAddedFunctionUsd": 0.004163,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -543,6 +543,14 @@
       "iso": "2026-12-20T08:00:22+10:00",
       "dateLabel": "20 дек · 08:00",
       "title": "Шаг N105",
+      "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
+      "metric": "подтверждено"
+    },
+    {
+      "tag": "N106",
+      "iso": "2026-12-20T08:27:51+10:00",
+      "dateLabel": "20 дек · 08:27",
+      "title": "Шаг N106",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
     }
