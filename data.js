@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T19:09:38+10:00",
-  "tokensAsOf": "2026-12-19T19:09:38+10:00",
-  "progressAsOf": "2026-12-19T19:09:01+10:00",
+  "generatedAt": "2026-12-19T19:13:03+10:00",
+  "tokensAsOf": "2026-12-19T19:13:03+10:00",
+  "progressAsOf": "2026-12-19T19:12:15+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -24,12 +24,12 @@ window.INVESTOR_DATA = {
     "targetPercent": 15,
     "targetFunctions": 1818,
     "remainingToTarget": 536,
-    "iterationsDone": 69,
-    "documentedAt": "2026-12-19T19:09:01+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N069; evidence/n069-live-loopback-probe-through-stage36-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n069-live-loopback-probe-through-stage36-2026-12-19.json",
-    "lastStepTag": "N069",
-    "iterationRange": "N001–N069",
+    "iterationsDone": 70,
+    "documentedAt": "2026-12-19T19:12:15+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N070; evidence/n070-netprocess-constructor-list-locks-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n070-netprocess-constructor-list-locks-2026-12-19.json",
+    "lastStepTag": "N070",
+    "iterationRange": "N001–N070",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1238513087,
-      "calls": 5547,
-      "tools": 6864,
+      "tokens": 1244687216,
+      "calls": 5558,
+      "tools": 6878,
       "turns": 53,
-      "usd": 7.900691,
-      "cny": 52.671272
+      "usd": 7.924935,
+      "cny": 52.832903
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 836055257,
-      "calls": 3704,
-      "tools": 4598,
-      "usd": 5.282236,
-      "cny": 35.214894
+      "tokens": 842229386,
+      "calls": 3715,
+      "tools": 4612,
+      "usd": 5.30648,
+      "cny": 35.376524
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.282236,
-      "usedPct": 52.822,
-      "remainingUsd": 4.717764,
+      "usedUsd": 5.30648,
+      "usedPct": 53.065,
+      "remainingUsd": 4.69352,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1224586368,
-        "tokenSharePct": 98.876,
-        "usd": 3.673759,
-        "cny": 24.491727,
-        "costSharePct": 46.499,
+        "tokens": 1230746752,
+        "tokenSharePct": 98.88,
+        "usd": 3.69224,
+        "cny": 24.614935,
+        "costSharePct": 46.59,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9175777,
-        "tokenSharePct": 0.741,
-        "usd": 1.376367,
-        "cny": 9.175777,
-        "costSharePct": 17.421,
+        "tokens": 9181296,
+        "tokenSharePct": 0.738,
+        "usd": 1.377194,
+        "cny": 9.181296,
+        "costSharePct": 17.378,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4750942,
-        "tokenSharePct": 0.384,
-        "usd": 2.850565,
-        "cny": 19.003768,
-        "costSharePct": 36.08,
+        "tokens": 4759168,
+        "tokenSharePct": 0.382,
+        "usd": 2.855501,
+        "cny": 19.036672,
+        "costSharePct": 36.032,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006397,
+    "costPerAddedFunctionUsd": 0.006417,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 272,
-      "tools": 349
+      "calls": 283,
+      "tools": 363
     }
   },
   "milestones": [
@@ -295,9 +295,17 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N069",
-      "iso": "2026-12-19T19:09:01+10:00",
-      "dateLabel": "19 дек · 19:09",
+      "iso": "2026-12-19T19:08:55+10:00",
+      "dateLabel": "19 дек · 19:08",
       "title": "Живой loopback probe через 50 потоков stage 36",
+      "text": "Счёт покрытия не изменился. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N070",
+      "iso": "2026-12-19T19:12:15+10:00",
+      "dateLabel": "19 дек · 19:12",
+      "title": "Критические секции списков NetProcessT1",
       "text": "Счёт покрытия не изменился. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
