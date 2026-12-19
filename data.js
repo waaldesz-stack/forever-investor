@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T18:59:53+10:00",
-  "tokensAsOf": "2026-12-19T18:59:53+10:00",
-  "progressAsOf": "2026-12-19T18:59:10+10:00",
+  "generatedAt": "2026-12-19T19:03:50+10:00",
+  "tokensAsOf": "2026-12-19T19:03:50+10:00",
+  "progressAsOf": "2026-12-19T19:03:04+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -24,12 +24,12 @@ window.INVESTOR_DATA = {
     "targetPercent": 15,
     "targetFunctions": 1818,
     "remainingToTarget": 536,
-    "iterationsDone": 67,
-    "documentedAt": "2026-12-19T18:59:10+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N067; evidence/n067-complete-setprocess-thread-start-stage36-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n067-complete-setprocess-thread-start-stage36-2026-12-19.json",
-    "lastStepTag": "N067",
-    "iterationRange": "N001–N067",
+    "iterationsDone": 68,
+    "documentedAt": "2026-12-19T19:03:04+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N068; evidence/n068-t1-raii-and-live-stage36-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n068-t1-raii-and-live-stage36-2026-12-19.json",
+    "lastStepTag": "N068",
+    "iterationRange": "N001–N068",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1221933912,
-      "calls": 5516,
-      "tools": 6831,
+      "tokens": 1231402098,
+      "calls": 5534,
+      "tools": 6850,
       "turns": 53,
-      "usd": 7.831924,
-      "cny": 52.212828
+      "usd": 7.871275,
+      "cny": 52.475165
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 819476082,
-      "calls": 3673,
-      "tools": 4565,
-      "usd": 5.213469,
-      "cny": 34.756449
+      "tokens": 828944268,
+      "calls": 3691,
+      "tools": 4584,
+      "usd": 5.25282,
+      "cny": 35.018786
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.213469,
-      "usedPct": 52.135,
-      "remainingUsd": 4.786531,
+      "usedUsd": 5.25282,
+      "usedPct": 52.528,
+      "remainingUsd": 4.74718,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1208049536,
-        "tokenSharePct": 98.864,
-        "usd": 3.624149,
-        "cny": 24.160991,
-        "costSharePct": 46.274,
+        "tokens": 1217492352,
+        "tokenSharePct": 98.87,
+        "usd": 3.652477,
+        "cny": 24.349847,
+        "costSharePct": 46.403,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9161889,
-        "tokenSharePct": 0.75,
-        "usd": 1.374283,
-        "cny": 9.161889,
-        "costSharePct": 17.547,
+        "tokens": 9171222,
+        "tokenSharePct": 0.745,
+        "usd": 1.375683,
+        "cny": 9.171222,
+        "costSharePct": 17.477,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4722487,
-        "tokenSharePct": 0.386,
-        "usd": 2.833492,
-        "cny": 18.889948,
-        "costSharePct": 36.179,
+        "tokens": 4738524,
+        "tokenSharePct": 0.385,
+        "usd": 2.843114,
+        "cny": 18.954096,
+        "costSharePct": 36.12,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006342,
+    "costPerAddedFunctionUsd": 0.006374,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 241,
-      "tools": 316
+      "calls": 259,
+      "tools": 335
     }
   },
   "milestones": [
@@ -279,10 +279,18 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N067",
-      "iso": "2026-12-19T18:59:10+10:00",
-      "dateLabel": "19 дек · 18:59",
+      "iso": "2026-12-19T18:58:56+10:00",
+      "dateLabel": "19 дек · 18:58",
       "title": "Полный SetProcess, потоки и stage 36 (T1 switch)",
       "text": "Счёт покрытия не изменился. Контрольная точка — stage 35. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N068",
+      "iso": "2026-12-19T19:03:04+10:00",
+      "dateLabel": "19 дек · 19:03",
+      "title": "T1 RAII Release и живой stage 36",
+      "text": "Счёт покрытия не изменился. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
