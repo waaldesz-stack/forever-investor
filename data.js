@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T20:27:53+10:00",
-  "tokensAsOf": "2026-12-19T20:27:53+10:00",
-  "progressAsOf": "2026-12-19T20:27:19+10:00",
+  "generatedAt": "2026-12-19T20:31:03+10:00",
+  "tokensAsOf": "2026-12-19T20:31:03+10:00",
+  "progressAsOf": "2026-12-19T20:30:22+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -14,22 +14,22 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1327,
+    "full": 1329,
     "scopeTotal": 12116,
-    "percent": 10.9525,
+    "percent": 10.969,
     "partial": 8,
-    "zrBind": 1335,
+    "zrBind": 1337,
     "inheritedAtStart": 47,
-    "addedInSession": 1280,
+    "addedInSession": 1282,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 491,
-    "iterationsDone": 83,
-    "documentedAt": "2026-12-19T20:27:19+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N083; evidence/n083-nettrace-and-getnumallfile-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n083-nettrace-and-getnumallfile-2026-12-19.json",
-    "lastStepTag": "N083",
-    "iterationRange": "N001–N083",
+    "remainingToTarget": 489,
+    "iterationsDone": 84,
+    "documentedAt": "2026-12-19T20:30:22+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N084; evidence/n084-getaddrstring-and-getsocketname-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n084-getaddrstring-and-getsocketname-2026-12-19.json",
+    "lastStepTag": "N084",
+    "iterationRange": "N001–N084",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1357794791,
-      "calls": 5802,
-      "tools": 7160,
+      "tokens": 1360539092,
+      "calls": 5810,
+      "tools": 7170,
       "turns": 53,
-      "usd": 8.430461,
-      "cny": 56.203076
+      "usd": 8.444711,
+      "cny": 56.298075
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 955336961,
-      "calls": 3959,
-      "tools": 4894,
-      "usd": 5.812006,
-      "cny": 38.746697
+      "tokens": 958081262,
+      "calls": 3967,
+      "tools": 4904,
+      "usd": 5.826256,
+      "cny": 38.841696
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.812006,
-      "usedPct": 58.12,
-      "remainingUsd": 4.187994,
+      "usedUsd": 5.826256,
+      "usedPct": 58.263,
+      "remainingUsd": 4.173744,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1343352704,
-        "tokenSharePct": 98.936,
-        "usd": 4.030058,
-        "cny": 26.867054,
-        "costSharePct": 47.804,
+        "tokens": 1346083456,
+        "tokenSharePct": 98.938,
+        "usd": 4.03825,
+        "cny": 26.921669,
+        "costSharePct": 47.82,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9477442,
-        "tokenSharePct": 0.698,
-        "usd": 1.421616,
-        "cny": 9.477442,
-        "costSharePct": 16.863,
+        "tokens": 9482046,
+        "tokenSharePct": 0.697,
+        "usd": 1.422307,
+        "cny": 9.482046,
+        "costSharePct": 16.843,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4964645,
+        "tokens": 4973590,
         "tokenSharePct": 0.366,
-        "usd": 2.978787,
-        "cny": 19.85858,
-        "costSharePct": 35.334,
+        "usd": 2.984154,
+        "cny": 19.89436,
+        "costSharePct": 35.338,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006586,
+    "costPerAddedFunctionUsd": 0.006587,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 527,
-      "tools": 645
+      "calls": 535,
+      "tools": 655
     }
   },
   "milestones": [
@@ -407,9 +407,17 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N083",
-      "iso": "2026-12-19T20:27:19+10:00",
+      "iso": "2026-12-19T20:27:11+10:00",
       "dateLabel": "19 дек · 20:27",
       "title": "NetTrace, GetNumAllFile",
+      "text": "+2 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N084",
+      "iso": "2026-12-19T20:30:22+10:00",
+      "dateLabel": "19 дек · 20:30",
+      "title": "GetAddrString, GetSocketName",
       "text": "+2 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
