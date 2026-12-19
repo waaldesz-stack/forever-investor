@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T19:50:37+10:00",
-  "tokensAsOf": "2026-12-19T19:50:37+10:00",
-  "progressAsOf": "2026-12-19T19:49:56+10:00",
+  "generatedAt": "2026-12-19T19:55:33+10:00",
+  "tokensAsOf": "2026-12-19T19:55:33+10:00",
+  "progressAsOf": "2026-12-19T19:54:46+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -14,22 +14,22 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1305,
+    "full": 1310,
     "scopeTotal": 12116,
-    "percent": 10.7709,
+    "percent": 10.8121,
     "partial": 8,
-    "zrBind": 1313,
+    "zrBind": 1318,
     "inheritedAtStart": 47,
-    "addedInSession": 1258,
+    "addedInSession": 1263,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 513,
-    "iterationsDone": 76,
-    "documentedAt": "2026-12-19T19:49:56+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N076; evidence/n076-calccodekey-and-protocol-size-helpers-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n076-calccodekey-and-protocol-size-helpers-2026-12-19.json",
-    "lastStepTag": "N076",
-    "iterationRange": "N001–N076",
+    "remainingToTarget": 508,
+    "iterationsDone": 77,
+    "documentedAt": "2026-12-19T19:54:46+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N077; evidence/n077-closeall-context-keycheck-lists-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n077-closeall-context-keycheck-lists-2026-12-19.json",
+    "lastStepTag": "N077",
+    "iterationRange": "N001–N077",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1316721966,
-      "calls": 5671,
-      "tools": 7009,
+      "tokens": 1327945718,
+      "calls": 5693,
+      "tools": 7036,
       "turns": 53,
-      "usd": 8.209303,
-      "cny": 54.728687
+      "usd": 8.281154,
+      "cny": 55.207696
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 914264136,
-      "calls": 3828,
-      "tools": 4743,
-      "usd": 5.590848,
-      "cny": 37.272308
+      "tokens": 925487888,
+      "calls": 3850,
+      "tools": 4770,
+      "usd": 5.662699,
+      "cny": 37.751318
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.590848,
-      "usedPct": 55.908,
-      "remainingUsd": 4.409152,
+      "usedUsd": 5.662699,
+      "usedPct": 56.627,
+      "remainingUsd": 4.337301,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1302628608,
-        "tokenSharePct": 98.93,
-        "usd": 3.907886,
-        "cny": 26.052572,
-        "costSharePct": 47.603,
+        "tokens": 1313642624,
+        "tokenSharePct": 98.923,
+        "usd": 3.940928,
+        "cny": 26.272852,
+        "costSharePct": 47.589,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9232439,
-        "tokenSharePct": 0.701,
-        "usd": 1.384866,
-        "cny": 9.232439,
-        "costSharePct": 16.869,
+        "tokens": 9425844,
+        "tokenSharePct": 0.71,
+        "usd": 1.413877,
+        "cny": 9.425844,
+        "costSharePct": 17.073,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4860919,
-        "tokenSharePct": 0.369,
-        "usd": 2.916551,
-        "cny": 19.443676,
-        "costSharePct": 35.527,
+        "tokens": 4877250,
+        "tokenSharePct": 0.367,
+        "usd": 2.92635,
+        "cny": 19.509,
+        "costSharePct": 35.337,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006526,
+    "costPerAddedFunctionUsd": 0.006557,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 396,
-      "tools": 494
+      "calls": 418,
+      "tools": 521
     }
   },
   "milestones": [
@@ -351,10 +351,18 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N076",
-      "iso": "2026-12-19T19:49:56+10:00",
+      "iso": "2026-12-19T19:49:50+10:00",
       "dateLabel": "19 дек · 19:49",
       "title": "CalcCodeKey и size() протокольных структур",
       "text": "+3 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N077",
+      "iso": "2026-12-19T19:54:46+10:00",
+      "dateLabel": "19 дек · 19:54",
+      "title": "CloseAll, context handles, key-check lists",
+      "text": "+5 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
