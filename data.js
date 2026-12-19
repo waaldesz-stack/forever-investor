@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T20:51:13+10:00",
-  "tokensAsOf": "2026-12-19T20:51:13+10:00",
-  "progressAsOf": "2026-12-19T20:50:36+10:00",
+  "generatedAt": "2026-12-19T20:55:10+10:00",
+  "tokensAsOf": "2026-12-19T20:55:10+10:00",
+  "progressAsOf": "2026-12-19T20:54:31+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -25,7 +25,7 @@ window.INVESTOR_DATA = {
     "targetFunctions": 1818,
     "remainingToTarget": 460,
     "iterationsDone": 90,
-    "documentedAt": "2026-12-19T20:50:36+10:00",
+    "documentedAt": "2026-12-19T20:54:31+10:00",
     "source": "ZoneServer/docs/STATUS.md — N090; evidence/n090-pdb-offset-leaf-getters-2026-12-19.json",
     "evidenceFile": "ZoneServer/docs/evidence/n090-pdb-offset-leaf-getters-2026-12-19.json",
     "lastStepTag": "N090",
@@ -50,61 +50,61 @@ window.INVESTOR_DATA = {
   },
   "usage": {
     "session": {
-      "tokens": 1387154541,
-      "calls": 5877,
-      "tools": 7239,
+      "tokens": 1393688431,
+      "calls": 5891,
+      "tools": 7253,
       "turns": 53,
-      "usd": 8.570818,
-      "cny": 57.138786
+      "usd": 8.598276,
+      "cny": 57.321843
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 984696711,
-      "calls": 4034,
-      "tools": 4973,
-      "usd": 5.952363,
-      "cny": 39.682407
+      "tokens": 991230601,
+      "calls": 4048,
+      "tools": 4987,
+      "usd": 5.979821,
+      "cny": 39.865464
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.952363,
-      "usedPct": 59.524,
-      "remainingUsd": 4.047637,
+      "usedUsd": 5.979821,
+      "usedPct": 59.798,
+      "remainingUsd": 4.020179,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1372583936,
-        "tokenSharePct": 98.95,
-        "usd": 4.117752,
-        "cny": 27.451679,
-        "costSharePct": 48.044,
+        "tokens": 1379099392,
+        "tokenSharePct": 98.953,
+        "usd": 4.137298,
+        "cny": 27.581988,
+        "costSharePct": 48.118,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9531771,
-        "tokenSharePct": 0.687,
-        "usd": 1.429766,
-        "cny": 9.531771,
-        "costSharePct": 16.682,
+        "tokens": 9538767,
+        "tokenSharePct": 0.684,
+        "usd": 1.430815,
+        "cny": 9.538767,
+        "costSharePct": 16.641,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 5038834,
-        "tokenSharePct": 0.363,
-        "usd": 3.0233,
-        "cny": 20.155336,
-        "costSharePct": 35.274,
+        "tokens": 5050272,
+        "tokenSharePct": 0.362,
+        "usd": 3.030163,
+        "cny": 20.201088,
+        "costSharePct": 35.242,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006538,
+    "costPerAddedFunctionUsd": 0.006559,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -120,8 +120,8 @@ window.INVESTOR_DATA = {
     },
     "openTurn": {
       "turn": 53,
-      "calls": 602,
-      "tools": 724
+      "calls": 616,
+      "tools": 738
     }
   },
   "milestones": [
@@ -455,8 +455,8 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N090",
-      "iso": "2026-12-19T20:50:36+10:00",
-      "dateLabel": "19 дек · 20:50",
+      "iso": "2026-12-19T20:54:31+10:00",
+      "dateLabel": "19 дек · 20:54",
       "title": "23 малых getter/setter через PDB-offset",
       "text": "+23 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
