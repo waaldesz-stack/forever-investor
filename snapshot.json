@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T19:20:14+10:00",
-  "tokensAsOf": "2026-12-19T19:20:14+10:00",
-  "progressAsOf": "2026-12-19T19:19:40+10:00",
+  "generatedAt": "2026-12-19T19:25:24+10:00",
+  "tokensAsOf": "2026-12-19T19:25:24+10:00",
+  "progressAsOf": "2026-12-19T19:24:36+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -13,22 +13,22 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1287,
+    "full": 1291,
     "scopeTotal": 12116,
-    "percent": 10.6223,
+    "percent": 10.6553,
     "partial": 8,
-    "zrBind": 1295,
+    "zrBind": 1299,
     "inheritedAtStart": 47,
-    "addedInSession": 1240,
+    "addedInSession": 1244,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 531,
-    "iterationsDone": 71,
-    "documentedAt": "2026-12-19T19:19:40+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N071; evidence/n071-list-helpers-and-accept-client-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n071-list-helpers-and-accept-client-2026-12-19.json",
-    "lastStepTag": "N071",
-    "iterationRange": "N001–N071",
+    "remainingToTarget": 527,
+    "iterationsDone": 72,
+    "documentedAt": "2026-12-19T19:24:36+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N072; evidence/n072-accept-server-and-wt-accept-client-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n072-accept-server-and-wt-accept-client-2026-12-19.json",
+    "lastStepTag": "N072",
+    "iterationRange": "N001–N072",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -49,61 +49,61 @@
   },
   "usage": {
     "session": {
-      "tokens": 1258004068,
-      "calls": 5581,
-      "tools": 6904,
+      "tokens": 1269530931,
+      "calls": 5600,
+      "tools": 6926,
       "turns": 53,
-      "usd": 7.976146,
-      "cny": 53.174305
+      "usd": 8.024408,
+      "cny": 53.496054
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 855546238,
-      "calls": 3738,
-      "tools": 4638,
-      "usd": 5.357691,
-      "cny": 35.717926
+      "tokens": 867073101,
+      "calls": 3757,
+      "tools": 4660,
+      "usd": 5.405953,
+      "cny": 36.039675
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.357691,
-      "usedPct": 53.577,
-      "remainingUsd": 4.642309,
+      "usedUsd": 5.405953,
+      "usedPct": 54.06,
+      "remainingUsd": 4.594047,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1244037888,
-        "tokenSharePct": 98.89,
-        "usd": 3.732114,
-        "cny": 24.880758,
-        "costSharePct": 46.791,
+        "tokens": 1255535232,
+        "tokenSharePct": 98.898,
+        "usd": 3.766606,
+        "cny": 25.110705,
+        "costSharePct": 46.939,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9190391,
-        "tokenSharePct": 0.731,
-        "usd": 1.378559,
-        "cny": 9.190391,
-        "costSharePct": 17.284,
+        "tokens": 9199149,
+        "tokenSharePct": 0.725,
+        "usd": 1.379872,
+        "cny": 9.199149,
+        "costSharePct": 17.196,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4775789,
-        "tokenSharePct": 0.38,
-        "usd": 2.865473,
-        "cny": 19.103156,
-        "costSharePct": 35.926,
+        "tokens": 4796550,
+        "tokenSharePct": 0.378,
+        "usd": 2.87793,
+        "cny": 19.1862,
+        "costSharePct": 35.865,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006432,
+    "costPerAddedFunctionUsd": 0.00645,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -119,8 +119,8 @@
     },
     "openTurn": {
       "turn": 53,
-      "calls": 306,
-      "tools": 389
+      "calls": 325,
+      "tools": 411
     }
   },
   "milestones": [
@@ -310,10 +310,18 @@
     },
     {
       "tag": "N071",
-      "iso": "2026-12-19T19:19:40+10:00",
+      "iso": "2026-12-19T19:19:32+10:00",
       "dateLabel": "19 дек · 19:19",
       "title": "Helper-методы списка и CNetSocket::AcceptClient",
       "text": "+5 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N072",
+      "iso": "2026-12-19T19:24:36+10:00",
+      "dateLabel": "19 дек · 19:24",
+      "title": "FindEmptySocket, GetIPAddress, AcceptServer,",
+      "text": "+4 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
