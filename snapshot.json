@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-19T20:47:02+10:00",
-  "tokensAsOf": "2026-12-19T20:47:02+10:00",
-  "progressAsOf": "2026-12-19T20:46:17+10:00",
+  "generatedAt": "2026-12-19T20:51:13+10:00",
+  "tokensAsOf": "2026-12-19T20:51:13+10:00",
+  "progressAsOf": "2026-12-19T20:50:36+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "sessionId": "session-a5eaa355-cbb7-4a26-88b9-d8343e35c365",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -13,22 +13,22 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 1335,
+    "full": 1358,
     "scopeTotal": 12116,
-    "percent": 11.0185,
+    "percent": 11.2083,
     "partial": 8,
-    "zrBind": 1343,
+    "zrBind": 1366,
     "inheritedAtStart": 47,
-    "addedInSession": 1288,
+    "addedInSession": 1311,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": 483,
-    "iterationsDone": 89,
-    "documentedAt": "2026-12-19T20:46:17+10:00",
-    "source": "ZoneServer/docs/STATUS.md — N089; evidence/n089-netprocess-constructor-2026-12-19.json",
-    "evidenceFile": "ZoneServer/docs/evidence/n089-netprocess-constructor-2026-12-19.json",
-    "lastStepTag": "N089",
-    "iterationRange": "N001–N089",
+    "remainingToTarget": 460,
+    "iterationsDone": 90,
+    "documentedAt": "2026-12-19T20:50:36+10:00",
+    "source": "ZoneServer/docs/STATUS.md — N090; evidence/n090-pdb-offset-leaf-getters-2026-12-19.json",
+    "evidenceFile": "ZoneServer/docs/evidence/n090-pdb-offset-leaf-getters-2026-12-19.json",
+    "lastStepTag": "N090",
+    "iterationRange": "N001–N090",
     "current": {
       "phase": "V1 — Старт",
       "stage": 36,
@@ -49,61 +49,61 @@
   },
   "usage": {
     "session": {
-      "tokens": 1380988753,
-      "calls": 5863,
-      "tools": 7225,
+      "tokens": 1387154541,
+      "calls": 5877,
+      "tools": 7239,
       "turns": 53,
-      "usd": 8.538793,
-      "cny": 56.925287
+      "usd": 8.570818,
+      "cny": 57.138786
     },
     "day": {
       "date": "2026-12-19",
-      "tokens": 978530923,
-      "calls": 4020,
-      "tools": 4959,
-      "usd": 5.920338,
-      "cny": 39.468908
+      "tokens": 984696711,
+      "calls": 4034,
+      "tools": 4973,
+      "usd": 5.952363,
+      "cny": 39.682407
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.920338,
-      "usedPct": 59.203,
-      "remainingUsd": 4.079662,
+      "usedUsd": 5.952363,
+      "usedPct": 59.524,
+      "remainingUsd": 4.047637,
       "ownerNote": "Дневной лимит увеличен владельцем с $5 до $10 19.12.2026 в 15:56 VLAT"
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1366456064,
-        "tokenSharePct": 98.948,
-        "usd": 4.099368,
-        "cny": 27.329121,
-        "costSharePct": 48.009,
+        "tokens": 1372583936,
+        "tokenSharePct": 98.95,
+        "usd": 4.117752,
+        "cny": 27.451679,
+        "costSharePct": 48.044,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 9511530,
-        "tokenSharePct": 0.689,
-        "usd": 1.426729,
-        "cny": 9.51153,
-        "costSharePct": 16.709,
+        "tokens": 9531771,
+        "tokenSharePct": 0.687,
+        "usd": 1.429766,
+        "cny": 9.531771,
+        "costSharePct": 16.682,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 5021159,
-        "tokenSharePct": 0.364,
-        "usd": 3.012695,
-        "cny": 20.084636,
-        "costSharePct": 35.282,
+        "tokens": 5038834,
+        "tokenSharePct": 0.363,
+        "usd": 3.0233,
+        "cny": 20.155336,
+        "costSharePct": 35.274,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006629,
+    "costPerAddedFunctionUsd": 0.006538,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -119,8 +119,8 @@
     },
     "openTurn": {
       "turn": 53,
-      "calls": 588,
-      "tools": 710
+      "calls": 602,
+      "tools": 724
     }
   },
   "milestones": [
@@ -446,10 +446,18 @@
     },
     {
       "tag": "N089",
-      "iso": "2026-12-19T20:46:17+10:00",
+      "iso": "2026-12-19T20:46:09+10:00",
       "dateLabel": "19 дек · 20:46",
       "title": "CNetProcess::CNetProcess",
       "text": "+1 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
+      "metric": "подтверждено evidence"
+    },
+    {
+      "tag": "N090",
+      "iso": "2026-12-19T20:50:36+10:00",
+      "dateLabel": "19 дек · 20:50",
+      "title": "23 малых getter/setter через PDB-offset",
+      "text": "+23 полных функций. Гейт 15/15 в Release и 15/15 в Debug. Сервер пока нерабочий.",
       "metric": "подтверждено evidence"
     }
   ],
