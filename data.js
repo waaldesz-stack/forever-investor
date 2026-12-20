@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T12:59:46+10:00",
-  "tokensAsOf": "2026-12-20T12:59:46+10:00",
-  "progressAsOf": "2026-12-20T12:56:30+10:00",
+  "generatedAt": "2026-12-20T13:08:04+10:00",
+  "tokensAsOf": "2026-12-20T13:08:04+10:00",
+  "progressAsOf": "2026-12-20T13:04:58+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -24,10 +24,10 @@ window.INVESTOR_DATA = {
     "targetFunctions": 1818,
     "remainingToTarget": -607,
     "targetReached": true,
-    "iterationsDone": 113,
-    "documentedAt": "2026-12-20T12:56:30+10:00",
-    "lastStepTag": "N113",
-    "iterationRange": "N001–N113",
+    "iterationsDone": 114,
+    "documentedAt": "2026-12-20T13:04:58+10:00",
+    "lastStepTag": "N114",
+    "iterationRange": "N001–N114",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -38,8 +38,8 @@ window.INVESTOR_DATA = {
     "legalRegimeResolved": false
   },
   "verification": {
-    "releaseSuites": 19,
-    "debugSuites": 19,
+    "releaseSuites": 20,
+    "debugSuites": 20,
     "exitCode": 0,
     "leafChecks": 630,
     "leafFailures": 0
@@ -605,9 +605,17 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N113",
-      "iso": "2026-12-20T12:56:30+10:00",
-      "dateLabel": "20 дек · 12:56",
+      "iso": "2026-12-20T12:55:58+10:00",
+      "dateLabel": "20 дек · 12:55",
       "title": "Шаг N113",
+      "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
+      "metric": "подтверждено"
+    },
+    {
+      "tag": "N114",
+      "iso": "2026-12-20T13:04:58+10:00",
+      "dateLabel": "20 дек · 13:04",
+      "title": "Шаг N114",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
     }
