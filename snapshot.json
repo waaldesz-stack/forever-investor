@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T17:22:34+10:00",
-  "tokensAsOf": "2026-12-20T17:22:34+10:00",
-  "progressAsOf": "2026-12-20T17:19:18+10:00",
+  "generatedAt": "2026-12-20T17:38:19+10:00",
+  "tokensAsOf": "2026-12-20T17:38:19+10:00",
+  "progressAsOf": "2026-12-20T17:34:59+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,19 +12,19 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 3031,
+    "full": 3033,
     "scopeTotal": 12116,
-    "percent": 25.0165,
+    "percent": 25.033,
     "partial": 8,
     "zrBind": 3044,
     "inheritedAtStart": 47,
-    "addedInSession": 2984,
+    "addedInSession": 2986,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": -1213,
+    "remainingToTarget": -1215,
     "targetReached": true,
     "iterationsDone": 126,
-    "documentedAt": "2026-12-20T17:19:18+10:00",
+    "documentedAt": "2026-12-20T17:34:59+10:00",
     "lastStepTag": "N126",
     "iterationRange": "N001–N126",
     "current": {
@@ -37,8 +37,8 @@
     "legalRegimeResolved": false
   },
   "verification": {
-    "releaseSuites": 15,
-    "debugSuites": 15,
+    "releaseSuites": 43,
+    "debugSuites": 43,
     "exitCode": 0,
     "leafChecks": 630,
     "leafFailures": 0
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 3,
     "session": {
-      "tokens": 2201190174,
-      "calls": 9813,
-      "tools": 11581,
-      "turns": 116,
-      "usd": 13.535012,
-      "cny": 90.233416
+      "tokens": 2220623912,
+      "calls": 9917,
+      "tools": 11724,
+      "turns": 117,
+      "usd": 13.671205,
+      "cny": 91.141364
     },
     "day": {
       "date": "2026-12-20",
-      "tokens": 518897814,
-      "calls": 2762,
-      "tools": 3021,
-      "usd": 3.25816,
-      "cny": 21.721074
+      "tokens": 538331552,
+      "calls": 2866,
+      "tools": 3164,
+      "usd": 3.394352,
+      "cny": 22.629022
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 3.25816,
-      "usedPct": 32.582,
-      "remainingUsd": 6.74184
+      "usedUsd": 3.394352,
+      "usedPct": 33.944,
+      "remainingUsd": 6.605648
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 2178316416,
-        "tokenSharePct": 98.961,
-        "usd": 6.534949,
-        "cny": 43.566328,
-        "costSharePct": 48.282,
+        "tokens": 2197456512,
+        "tokenSharePct": 98.957,
+        "usd": 6.59237,
+        "cny": 43.94913,
+        "costSharePct": 48.221,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 14942648,
-        "tokenSharePct": 0.679,
-        "usd": 2.241397,
-        "cny": 14.942648,
-        "costSharePct": 16.56,
+        "tokens": 15159122,
+        "tokenSharePct": 0.683,
+        "usd": 2.273868,
+        "cny": 15.159122,
+        "costSharePct": 16.633,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 7931110,
-        "tokenSharePct": 0.36,
-        "usd": 4.758666,
-        "cny": 31.72444,
-        "costSharePct": 35.158,
+        "tokens": 8008278,
+        "tokenSharePct": 0.361,
+        "usd": 4.804967,
+        "cny": 32.033112,
+        "costSharePct": 35.147,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.004536,
+    "costPerAddedFunctionUsd": 0.004578,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -709,8 +709,8 @@
     },
     {
       "tag": "N126",
-      "iso": "2026-12-20T17:19:18+10:00",
-      "dateLabel": "20 дек · 17:19",
+      "iso": "2026-12-20T17:34:59+10:00",
+      "dateLabel": "20 дек · 17:34",
       "title": "Шаг N126",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
