@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T14:32:45+10:00",
-  "tokensAsOf": "2026-12-20T14:32:45+10:00",
-  "progressAsOf": "2026-12-20T14:29:33+10:00",
+  "generatedAt": "2026-12-20T14:59:47+10:00",
+  "tokensAsOf": "2026-12-20T14:59:47+10:00",
+  "progressAsOf": "2026-12-20T14:56:33+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -23,10 +23,10 @@
     "targetFunctions": 1818,
     "remainingToTarget": -607,
     "targetReached": true,
-    "iterationsDone": 119,
-    "documentedAt": "2026-12-20T14:29:33+10:00",
-    "lastStepTag": "N119",
-    "iterationRange": "N001–N119",
+    "iterationsDone": 120,
+    "documentedAt": "2026-12-20T14:56:33+10:00",
+    "lastStepTag": "N120",
+    "iterationRange": "N001–N120",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -37,8 +37,8 @@
     "legalRegimeResolved": false
   },
   "verification": {
-    "releaseSuites": 29,
-    "debugSuites": 29,
+    "releaseSuites": 31,
+    "debugSuites": 31,
     "exitCode": 0,
     "leafChecks": 630,
     "leafFailures": 0
@@ -655,6 +655,14 @@
       "iso": "2026-12-20T14:29:33+10:00",
       "dateLabel": "20 дек · 14:29",
       "title": "Шаг N119",
+      "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
+      "metric": "подтверждено"
+    },
+    {
+      "tag": "N120",
+      "iso": "2026-12-20T14:56:33+10:00",
+      "dateLabel": "20 дек · 14:56",
+      "title": "Шаг N120",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
     }
