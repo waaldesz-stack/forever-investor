@@ -112,10 +112,22 @@
     };
   }
 
+  function dayLabelFromKey(key) {
+    const match = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(key || ""));
+    if (!match) return "—";
+    const date = new Date(Date.UTC(Number(match[1]), Number(match[2]) - 1, Number(match[3]), 12));
+    return new Intl.DateTimeFormat("ru-RU", {
+      timeZone: "UTC",
+      day: "numeric",
+      month: "long",
+    }).format(date);
+  }
+
   function buildTimeLabels(data) {
     const tokens = dateParts(data.tokensAsOf || data.generatedAt);
     const progress = dateParts(data.progressAsOf);
     return {
+      dayLabel: dayLabelFromKey((data.usage && data.usage.day && data.usage.day.date) || ""),
       shortDate: tokens.short,
       tokensTime: `${tokens.time} VLAT`,
       tokensLabel: `${tokens.datePart}, ${tokens.time} VLAT`,
@@ -140,6 +152,9 @@
           el.dateTime = tokensDate.toISOString();
         }
       }
+    });
+    $$("[data-day-label]").forEach((el) => {
+      el.textContent = labels.dayLabel;
     });
     const sessionShort = $('[data-meta="sessionShort"]');
     if (sessionShort && data.sessionId) {
@@ -175,6 +190,7 @@
       iterationRange: p.iterationRange || `N001–N${String(p.iterationsDone).padStart(3, "0")}`,
       lastStepTag: p.lastStepTag || `N${String(p.iterationsDone).padStart(3, "0")}`,
       currentStage: String(p.current.stage),
+      sessionCount: fmtInt(data.usage.sessionCount || 1),
       sessionTokensCompact: fmtCompact(s.tokens),
       sessionCalls: fmtInt(s.calls),
       sessionTools: fmtInt(s.tools),
@@ -561,9 +577,9 @@
       "Project Forever — ZoneServer 2.2.3.2. Обзор разработки.",
       `Прогресс: ${fmtInt(p.full)} из ${fmtInt(p.scopeTotal)} RF-нативных функций (${fmtPct(p.percent, 2)}). ${targetLine}`,
       `Сервер ещё не запущен как продукт: ${p.current.label}, stage ${p.current.stage}.`,
-      `Сессия ${range}: ${fmtCompact(s.tokens)} токенов (${fmtInt(s.tokens)}), ${fmtInt(s.calls)} вызовов модели.`,
-      `Локальная оценка API-расхода: ${fmtUsd(s.usd, 2)} / ${fmtCny(s.cny, 2)} — не счёт провайдера.`,
-      `Сегодня: ${fmtUsd(d.usd, 2)} из ${fmtUsd(b.dailyUsd, 2)} дневного лимита.`,
+      `Разработка ${range} (сессий: ${fmtInt(data.usage.sessionCount || 1)}): ${fmtCompact(s.tokens)} токенов (${fmtInt(s.tokens)}), ${fmtInt(s.calls)} вызовов модели.`,
+      `Локальная оценка API-расхода всех сессий восстановления: ${fmtUsd(s.usd, 2)} / ${fmtCny(s.cny, 2)} — не счёт провайдера.`,
+      `Сегодня (${asOf.dayLabel}): ${fmtUsd(d.usd, 2)} из ${fmtUsd(b.dailyUsd, 2)} дневного лимита.`,
       `Тесты: ${v.releaseSuites}/${v.releaseSuites} в Release и ${v.debugSuites}/${v.debugSuites} в Debug, exit ${v.exitCode}.`,
       `Снимок: ${asOf.tokensLabel}; прогресс: ${asOf.progressLabel}.`,
       `Методика и источники: ${window.location.href.split("#")[0]}#methodology`,

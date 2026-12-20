@@ -163,9 +163,9 @@
         <article class="pulse-card reveal">
           <span class="pulse-icon" aria-hidden="true"><svg class="icon"><use href="#i-tokens"></use></svg></span>
           <div>
-            <span class="pulse-label">Токены за сессию</span>
+            <span class="pulse-label">Токены разработки</span>
             <strong class="pulse-value" data-metric="sessionTokensCompact">—</strong>
-            <span class="pulse-sub"><span data-metric="sessionCalls">—</span> вызовов модели · <span data-metric="sessionTools">—</span> инструментов</span>
+            <span class="pulse-sub"><span data-metric="sessionCalls">—</span> вызовов модели · <span data-metric="sessionTools">—</span> инструментов · сессий: <span data-metric="sessionCount">—</span></span>
           </div>
         </article>
         <article class="pulse-card reveal" style="--delay:.06s">
@@ -179,7 +179,7 @@
         <article class="pulse-card reveal" style="--delay:.12s">
           <span class="pulse-icon pulse-icon-amber" aria-hidden="true"><svg class="icon"><use href="#i-calendar"></use></svg></span>
           <div>
-            <span class="pulse-label">Сегодня, 19 декабря</span>
+            <span class="pulse-label">Сегодня, <span data-day-label>—</span></span>
             <strong class="pulse-value" data-metric="dayUsd">—</strong>
             <span class="pulse-sub"><span data-metric="budgetPct">—</span> дневного лимита <span data-metric="dailyUsd">—</span></span>
           </div>
@@ -200,7 +200,7 @@
         <div class="section-head">
           <div>
             <div class="eyebrow">01 / Прогресс</div>
-            <h2 id="progress-title">10,18% — это функции,<br><span class="soft">а не готовый сервер.</span></h2>
+            <h2 id="progress-title"><span data-metric="progressPercent">10,18%</span> — это функции,<br><span class="soft">а не готовый сервер.</span></h2>
           </div>
           <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Частичные границы, исследовательские заготовки и планы не учитываются.</p>
         </div>
@@ -265,7 +265,7 @@
                 <strong class="is-teal" data-target-remaining="short">+584</strong>
               </div>
               <div>
-                <small>Добавлено за сессию</small>
+                <small>Добавлено с начала работ</small>
                 <strong data-metric="addedInSession">1 187</strong>
               </div>
             </div>
@@ -333,8 +333,8 @@
             <ul class="check-list check-list-warn">
               <li>Сервер не работает как продукт: сквозной путь «сеть → БД → клиент» не подтверждён.</li>
               <li>Текущая контрольная точка — stage <span data-metric="currentStage">31</span>. Это внутренняя граница, а не процент готовности.</li>
-              <li><span data-metric="shellRemainder">604</span> функции всё ещё в оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные объекты, но не подключены к основному циклу; в текущем батче остаются ещё <span data-metric="batchRemaining">702</span> тела.</li>
-              <li>Частичные функции (<span data-metric="partial">8</span>) не входят в 10,18%; 100% по функциям ≠ production-ready — впереди V2–V6.</li>
+              <li>Текущий прирост — механические direct-call/storage-обёртки: циклы, vtable, глобальные объекты и UDT-локальные объекты пока вне объёма. Это не полная совместимость.</li>
+              <li>Частичные функции (<span data-metric="partial">8</span>) не входят в <span data-metric="progressPercent">—</span>; 100% по функциям ≠ production-ready — впереди V2–V6.</li>
             </ul>
           </article>
         </div>
@@ -356,7 +356,7 @@
         <div class="econ-top">
           <article class="card budget-card reveal">
             <div class="card-top">
-              <span class="card-kicker">Дневной лимит · 19 декабря</span>
+              <span class="card-kicker">Дневной лимит · <span data-day-label>—</span></span>
               <span class="chip chip-amber" data-metric="dailyUsdChip">$10 / день</span>
             </div>
             <div class="budget-head">
@@ -382,7 +382,7 @@
             <span class="card-label">Ориентир стоимости</span>
             <strong class="unit-value" data-metric="costPerFunction">≈ $0,006</strong>
             <p>локальная оценка API на одну новую функцию</p>
-            <small><span data-metric="addedInSession">1 187</span> функций добавлено за сессию, без 47 унаследованных. Только расход модели — не полная себестоимость разработки.</small>
+            <small><span data-metric="addedInSession">1 187</span> функций добавлено с начала работ, без 47 унаследованных. Только расход модели — не полная себестоимость разработки.</small>
           </article>
         </div>
 
@@ -448,7 +448,7 @@
             <div class="eyebrow">03 / Хронология</div>
             <h2 id="timeline-title">От первого шва —<br><span class="soft">до <span data-metric="progressFull">1 234</span> функций.</span></h2>
           </div>
-          <p class="section-lead">Контрольные точки сессии <span data-metric="iterationRange">N001–N054</span>. Время — VLAT (UTC+10).</p>
+          <p class="section-lead">Контрольные точки разработки <span data-metric="iterationRange">N001–N054</span>. Время — VLAT (UTC+10).</p>
         </div>
 
         <ol class="timeline" id="timeline-list" aria-label="Ключевые этапы разработки">
@@ -504,14 +504,14 @@
               <span class="risk-num">02</span>
               <div>
                 <h4>Метрика функций опережает систему</h4>
-            <p><span data-metric="shellRemainder">604</span> функции всё ещё в оболочках; <span data-metric="consolidatedLeaves">12</span> переведены в реальные объекты, но не подключены к основному циклу; <span data-metric="batchRemaining">702</span> тела текущего батча ещё не перенесены; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
+            <p>Покрытие растёт за счёт механических direct-call/storage-обёрток. Циклы, vtable, глобальные объекты и UDT-локальные объекты пока вне объёма; основной серверный цикл не подключён; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
               </div>
             </div>
             <div class="risk-item">
               <span class="risk-num">03</span>
               <div>
                 <h4>Горизонт 15% — промежуточный</h4>
-                <p>До него +584 функции. 100% по функциям не равно production-ready: впереди V2–V6, а сроки в материалах не обещаны.</p>
+                <p>Горизонт 15% достигнут; следующий ориентир — 25% (3 029 функций). 100% по функциям не равно production-ready: впереди V2–V6, а сроки в материалах не обещаны.</p>
               </div>
             </div>
             <div class="risk-item">
@@ -550,7 +550,7 @@
             <details class="method-item">
               <summary>Откуда токены и почему их так много <span class="method-icon" aria-hidden="true"></span></summary>
               <div class="method-body">
-                <p>Источник — локальный журнал DSH v4 указанного сеанса, события <code>assistant/message</code>, поле <code>data.usage</code>. Суммируются <code>inputTokens</code> (cache miss), <code>cacheReadTokens</code> и <code>outputTokens</code> по всем учтённым ходам.</p>
+                <p>Источник — локальные журналы DSH v4 всех сессий восстановления ZoneServer, события <code>assistant/message</code>, поле <code>data.usage</code>. Суммируются <code>inputTokens</code> (cache miss), <code>cacheReadTokens</code> и <code>outputTokens</code> по всем учтённым ходам. Новая сессия подхватывается по цели (goal), а не по одному <code>sessionId</code>; чаты по лендингу и другим темам в сумму не входят.</p>
                 <p><strong><span data-metric="cacheTokenPct">—</span> объёма — это cache read:</strong> повторная передача уже прочитанного контекста, а не уникально созданный код. Поэтому <span data-metric="sessionTokensCompact">—</span> токенов не означают столько же сгенерированных токенов.</p>
               </div>
             </details>
