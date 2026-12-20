@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T22:07:34+10:00",
-  "tokensAsOf": "2026-12-20T22:07:34+10:00",
-  "progressAsOf": "2026-12-20T22:04:17+10:00",
+  "generatedAt": "2026-12-20T22:23:51+10:00",
+  "tokensAsOf": "2026-12-20T22:23:51+10:00",
+  "progressAsOf": "2026-12-20T22:20:30+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,19 +13,19 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 3120,
+    "full": 3130,
     "scopeTotal": 12116,
-    "percent": 25.7511,
+    "percent": 25.8336,
     "partial": 8,
     "zrBind": 3044,
     "inheritedAtStart": 47,
-    "addedInSession": 3073,
+    "addedInSession": 3083,
     "targetPercent": 15,
     "targetFunctions": 1818,
-    "remainingToTarget": -1302,
+    "remainingToTarget": -1312,
     "targetReached": true,
     "iterationsDone": 126,
-    "documentedAt": "2026-12-20T22:04:17+10:00",
+    "documentedAt": "2026-12-20T22:20:30+10:00",
     "lastStepTag": "N126",
     "iterationRange": "N001–N126",
     "current": {
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 3,
     "session": {
-      "tokens": 2529223051,
-      "calls": 11343,
-      "tools": 13427,
-      "turns": 132,
-      "usd": 15.851634,
-      "cny": 105.677557
+      "tokens": 2546793708,
+      "calls": 11440,
+      "tools": 13556,
+      "turns": 133,
+      "usd": 15.992915,
+      "cny": 106.619431
     },
     "day": {
       "date": "2026-12-20",
-      "tokens": 846930691,
-      "calls": 4292,
-      "tools": 4867,
-      "usd": 5.57478,
-      "cny": 37.165214
+      "tokens": 864501348,
+      "calls": 4389,
+      "tools": 4996,
+      "usd": 5.716061,
+      "cny": 38.107088
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.57478,
-      "usedPct": 55.748,
-      "remainingUsd": 4.42522
+      "usedUsd": 5.716061,
+      "usedPct": 57.161,
+      "remainingUsd": 4.283939
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 2501987712,
-        "tokenSharePct": 98.923,
-        "usd": 7.505963,
-        "cny": 50.039754,
-        "costSharePct": 47.351,
+        "tokens": 2519239040,
+        "tokenSharePct": 98.918,
+        "usd": 7.557717,
+        "cny": 50.384781,
+        "costSharePct": 47.257,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 17767851,
-        "tokenSharePct": 0.703,
-        "usd": 2.665178,
-        "cny": 17.767851,
-        "costSharePct": 16.813,
+        "tokens": 17994674,
+        "tokenSharePct": 0.707,
+        "usd": 2.699201,
+        "cny": 17.994674,
+        "costSharePct": 16.877,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 9467488,
-        "tokenSharePct": 0.374,
-        "usd": 5.680493,
-        "cny": 37.869952,
-        "costSharePct": 35.835,
+        "tokens": 9559994,
+        "tokenSharePct": 0.375,
+        "usd": 5.735996,
+        "cny": 38.239976,
+        "costSharePct": 35.866,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.005158,
+    "costPerAddedFunctionUsd": 0.005187,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -710,8 +710,8 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N126",
-      "iso": "2026-12-20T22:04:17+10:00",
-      "dateLabel": "20 дек · 22:04",
+      "iso": "2026-12-20T22:20:30+10:00",
+      "dateLabel": "20 дек · 22:20",
       "title": "Шаг N126",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
