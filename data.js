@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T13:40:33+10:00",
-  "tokensAsOf": "2026-12-20T13:40:33+10:00",
-  "progressAsOf": "2026-12-20T13:37:19+10:00",
+  "generatedAt": "2026-12-20T13:47:01+10:00",
+  "tokensAsOf": "2026-12-20T13:47:01+10:00",
+  "progressAsOf": "2026-12-20T13:43:45+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -25,7 +25,7 @@ window.INVESTOR_DATA = {
     "remainingToTarget": -607,
     "targetReached": true,
     "iterationsDone": 117,
-    "documentedAt": "2026-12-20T13:37:19+10:00",
+    "documentedAt": "2026-12-20T13:43:45+10:00",
     "lastStepTag": "N117",
     "iterationRange": "N001–N117",
     "current": {
@@ -38,8 +38,8 @@ window.INVESTOR_DATA = {
     "legalRegimeResolved": false
   },
   "verification": {
-    "releaseSuites": 23,
-    "debugSuites": 23,
+    "releaseSuites": 25,
+    "debugSuites": 25,
     "exitCode": 0,
     "leafChecks": 630,
     "leafFailures": 0
@@ -637,8 +637,8 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N117",
-      "iso": "2026-12-20T13:37:19+10:00",
-      "dateLabel": "20 дек · 13:37",
+      "iso": "2026-12-20T13:43:45+10:00",
+      "dateLabel": "20 дек · 13:43",
       "title": "Шаг N117",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
