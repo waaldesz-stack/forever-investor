@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-20T11:32:44+10:00",
-  "tokensAsOf": "2026-12-20T11:32:44+10:00",
-  "progressAsOf": "2026-12-20T11:29:31+10:00",
+  "generatedAt": "2026-12-20T12:59:46+10:00",
+  "tokensAsOf": "2026-12-20T12:59:46+10:00",
+  "progressAsOf": "2026-12-20T12:56:30+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -24,10 +24,10 @@ window.INVESTOR_DATA = {
     "targetFunctions": 1818,
     "remainingToTarget": -607,
     "targetReached": true,
-    "iterationsDone": 112,
-    "documentedAt": "2026-12-20T11:29:31+10:00",
-    "lastStepTag": "N112",
-    "iterationRange": "N001–N112",
+    "iterationsDone": 113,
+    "documentedAt": "2026-12-20T12:56:30+10:00",
+    "lastStepTag": "N113",
+    "iterationRange": "N001–N113",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -38,8 +38,8 @@ window.INVESTOR_DATA = {
     "legalRegimeResolved": false
   },
   "verification": {
-    "releaseSuites": 18,
-    "debugSuites": 18,
+    "releaseSuites": 19,
+    "debugSuites": 19,
     "exitCode": 0,
     "leafChecks": 630,
     "leafFailures": 0
@@ -600,6 +600,14 @@ window.INVESTOR_DATA = {
       "iso": "2026-12-20T11:29:31+10:00",
       "dateLabel": "20 дек · 11:29",
       "title": "Шаг N112",
+      "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
+      "metric": "подтверждено"
+    },
+    {
+      "tag": "N113",
+      "iso": "2026-12-20T12:56:30+10:00",
+      "dateLabel": "20 дек · 12:56",
+      "title": "Шаг N113",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
     }
