@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-21T10:26:40+10:00",
-  "tokensAsOf": "2026-12-21T10:26:40+10:00",
-  "progressAsOf": "2026-12-21T10:23:16+10:00",
+  "generatedAt": "2026-12-21T10:40:13+10:00",
+  "tokensAsOf": "2026-12-21T10:40:13+10:00",
+  "progressAsOf": "2026-12-21T10:36:59+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -25,7 +25,7 @@ window.INVESTOR_DATA = {
     "remainingToTarget": -1359,
     "targetReached": true,
     "iterationsDone": 126,
-    "documentedAt": "2026-12-21T10:23:16+10:00",
+    "documentedAt": "2026-12-21T10:36:59+10:00",
     "lastStepTag": "N126",
     "iterationRange": "N001–N126",
     "current": {
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 3,
     "session": {
-      "tokens": 3426070346,
-      "calls": 15076,
-      "tools": 18145,
-      "turns": 165,
-      "usd": 21.876499,
-      "cny": 145.843326
+      "tokens": 3440286417,
+      "calls": 15151,
+      "tools": 18238,
+      "turns": 166,
+      "usd": 21.981637,
+      "cny": 146.544248
     },
     "day": {
       "date": "2026-12-21",
-      "tokens": 743670511,
-      "calls": 3043,
-      "tools": 3912,
-      "usd": 4.888584,
-      "cny": 32.590563
+      "tokens": 757886582,
+      "calls": 3118,
+      "tools": 4005,
+      "usd": 4.993722,
+      "cny": 33.291485
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 4.888584,
-      "usedPct": 48.886,
-      "remainingUsd": 5.111416
+      "usedUsd": 4.993722,
+      "usedPct": 49.937,
+      "remainingUsd": 5.006278
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 3387745536,
-        "tokenSharePct": 98.881,
-        "usd": 10.163237,
-        "cny": 67.754911,
-        "costSharePct": 46.457,
+        "tokens": 3401761920,
+        "tokenSharePct": 98.88,
+        "usd": 10.205286,
+        "cny": 68.035238,
+        "costSharePct": 46.426,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 25070275,
+        "tokens": 25196326,
         "tokenSharePct": 0.732,
-        "usd": 3.760541,
-        "cny": 25.070275,
-        "costSharePct": 17.19,
+        "usd": 3.779449,
+        "cny": 25.196326,
+        "costSharePct": 17.194,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 13254535,
+        "tokens": 13328171,
         "tokenSharePct": 0.387,
-        "usd": 7.952721,
-        "cny": 53.01814,
-        "costSharePct": 36.353,
+        "usd": 7.996903,
+        "cny": 53.312684,
+        "costSharePct": 36.38,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006989,
+    "costPerAddedFunctionUsd": 0.007023,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -710,8 +710,8 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N126",
-      "iso": "2026-12-21T10:23:16+10:00",
-      "dateLabel": "21 дек · 10:23",
+      "iso": "2026-12-21T10:36:59+10:00",
+      "dateLabel": "21 дек · 10:36",
       "title": "Шаг N126",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
