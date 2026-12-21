@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-22T06:32:38+10:00",
-  "tokensAsOf": "2026-12-22T06:32:38+10:00",
-  "progressAsOf": "2026-12-22T06:31:56+10:00",
+  "generatedAt": "2026-12-22T06:42:44+10:00",
+  "tokensAsOf": "2026-12-22T06:42:44+10:00",
+  "progressAsOf": "2026-12-22T06:41:50+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 3507,
+    "full": 3511,
     "scopeTotal": 12116,
-    "percent": 28.9452,
+    "percent": 28.9782,
     "partial": 13,
-    "zrBind": 3520,
+    "zrBind": 3524,
     "inheritedAtStart": 47,
-    "addedInSession": 3460,
+    "addedInSession": 3464,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": 734,
+    "remainingToTarget": 730,
     "targetReached": false,
-    "iterationsDone": 211,
-    "documentedAt": "2026-12-22T06:31:56+10:00",
-    "lastStepTag": "N211",
-    "iterationRange": "N001–N211",
+    "iterationsDone": 212,
+    "documentedAt": "2026-12-22T06:41:50+10:00",
+    "lastStepTag": "N212",
+    "iterationRange": "N001–N212",
     "current": {
       "phase": "V1 — Старт",
       "stage": 49,
@@ -40,66 +40,66 @@
     "releaseSuites": 15,
     "debugSuites": 15,
     "exitCode": 0,
-    "leafChecks": 5680,
+    "leafChecks": 5710,
     "leafFailures": 0
   },
   "usage": {
     "sessionCount": 3,
     "session": {
-      "tokens": 4251018647,
-      "calls": 19038,
-      "tools": 23215,
-      "turns": 207,
-      "usd": 27.919168,
-      "cny": 186.127786
+      "tokens": 4260275986,
+      "calls": 19091,
+      "tools": 23299,
+      "turns": 208,
+      "usd": 27.998393,
+      "cny": 186.655951
     },
     "day": {
       "date": "2026-12-22",
-      "tokens": 443381945,
-      "calls": 1970,
-      "tools": 2475,
-      "usd": 3.168271,
-      "cny": 21.121815
+      "tokens": 452639284,
+      "calls": 2023,
+      "tools": 2559,
+      "usd": 3.247496,
+      "cny": 21.64998
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 3.168271,
-      "usedPct": 31.683,
-      "remainingUsd": 6.831729
+      "usedUsd": 3.247496,
+      "usedPct": 32.475,
+      "remainingUsd": 6.752504
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 4200444800,
-        "tokenSharePct": 98.81,
-        "usd": 12.601334,
-        "cny": 84.008896,
-        "costSharePct": 45.135,
+        "tokens": 4209526656,
+        "tokenSharePct": 98.809,
+        "usd": 12.62858,
+        "cny": 84.190533,
+        "costSharePct": 45.105,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 33392166,
-        "tokenSharePct": 0.786,
-        "usd": 5.008825,
-        "cny": 33.392166,
-        "costSharePct": 17.94,
+        "tokens": 33510634,
+        "tokenSharePct": 0.787,
+        "usd": 5.026595,
+        "cny": 33.510634,
+        "costSharePct": 17.953,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 17181681,
-        "tokenSharePct": 0.404,
-        "usd": 10.309009,
-        "cny": 68.726724,
-        "costSharePct": 36.924,
+        "tokens": 17238696,
+        "tokenSharePct": 0.405,
+        "usd": 10.343218,
+        "cny": 68.954784,
+        "costSharePct": 36.942,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.008069,
+    "costPerAddedFunctionUsd": 0.008083,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -1289,11 +1289,19 @@
     },
     {
       "tag": "N211",
-      "iso": "2026-12-22T06:31:56+10:00",
+      "iso": "2026-12-22T06:31:32+10:00",
       "dateLabel": "22 дек · 06:31",
       "title": "Шаг N211",
       "text": "Подтверждено 3507 из 12116 функций.",
       "metric": "+5 функций"
+    },
+    {
+      "tag": "N212",
+      "iso": "2026-12-22T06:41:50+10:00",
+      "dateLabel": "22 дек · 06:41",
+      "title": "Шаг N212",
+      "text": "Подтверждено 3511 из 12116 функций.",
+      "metric": "+4 функции"
     }
   ],
   "batch": {
