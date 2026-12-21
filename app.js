@@ -7,7 +7,7 @@
   const DATA = window.INVESTOR_DATA;
   const COLORS = { cache: "#4ce5c0", miss: "#7da8ff", output: "#ffbc6a" };
   const TOKEN_ORDER = ["cache", "miss", "output"];
-  const SCALE_MAX = 25;
+  const SCALE_MAX = 50;
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
@@ -333,7 +333,9 @@
     const pin = $("#scale-pin");
     const label = $("#scale-current-label");
     const targetLabel = $("#scale-target-label");
-    const targetText = `цель ${fmtPct(target, 0)} · ${fmtInt(p.targetFunctions)} функций`;
+    const targetCount = Number(p.targetFunctions) || 0;
+    const targetWord = pluralRu(targetCount, "функция", "функции", "функций");
+    const targetText = `цель ${fmtPct(target, 0)} · ${fmtInt(targetCount)} ${targetWord}`;
 
     if (fill) fill.style.width = `${pos}%`;
     if (dot) dot.style.left = `${pos}%`;

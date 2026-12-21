@@ -109,7 +109,7 @@
           <div class="gauge-wrap">
             <svg class="gauge" viewBox="0 0 360 360" role="img" aria-labelledby="gauge-title gauge-desc">
               <title id="gauge-title">Прогресс переноса функций ZoneServer</title>
-              <desc id="gauge-desc">Кольцевая шкала 0–100%: полностью перенесено 1234 функции из 12116, это 10,18%. Отметка на шкале показывает цель 15%.</desc>
+            <desc id="gauge-desc">Кольцевая шкала 0–100%: доля полностью перенесённых RF-нативных функций; отметка на шкале показывает текущую цель.</desc>
               <defs>
                 <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
                   <stop offset="0%" stop-color="#7bf4da"/>
@@ -137,7 +137,7 @@
 
           <div class="panel-meta">
             <div>
-              <span data-target-label="header">До горизонта 15%</span>
+              <span data-target-label="header">До горизонта 35%</span>
               <strong data-target-remaining="long">+584 функции</strong>
             </div>
             <div>
@@ -152,7 +152,7 @@
             <span>·</span>
             <span data-metric="progressPercent">10,18%</span>
             <span>· <span data-metric="iterationRange">N001–N054</span></span>
-            <span class="panel-legend">◆ цель 15%</span>
+              <span class="panel-legend">◆ цель 35%</span>
           </div>
         </aside>
       </div>
@@ -238,7 +238,7 @@
           <article class="card scale-card reveal" style="--delay:.08s">
             <div class="card-top">
               <span class="card-kicker">Ближайший горизонт</span>
-              <span class="chip chip-teal">цель 15%</span>
+              <span class="chip chip-teal">цель 35%</span>
             </div>
             <div class="scale-visual" aria-hidden="true">
               <span class="scale-current-label" id="scale-current-label">10,18%</span>
@@ -249,27 +249,28 @@
               </div>
               <div class="scale-axis">
                 <span style="left:0%">0%</span>
-                <span style="left:20%">5%</span>
-                <span style="left:40%">10%</span>
-                <span style="left:100%">25%</span>
+                <span style="left:20%">10%</span>
+                <span style="left:40%">20%</span>
+                <span style="left:70%">35%</span>
+                <span style="left:100%">50%</span>
               </div>
-              <div class="scale-target-label" id="scale-target-label">цель 15% · 1 818 функций</div>
+              <div class="scale-target-label" id="scale-target-label">цель 35% · 4 241 функция</div>
             </div>
             <div class="scale-summary">
               <div>
-                <small>Цель 15%</small>
-                <strong data-metric="targetFunctions">1 818</strong>
+                <small>Цель 35%</small>
+                <strong data-metric="targetFunctions">4 241</strong>
               </div>
               <div>
                 <small data-target-label="scale">Осталось</small>
-                <strong class="is-teal" data-target-remaining="short">+584</strong>
+                <strong class="is-teal" data-target-remaining="short">+931</strong>
               </div>
               <div>
                 <small>Добавлено с начала работ</small>
                 <strong data-metric="addedInSession">1 187</strong>
               </div>
             </div>
-            <p class="scale-note">Шкала 0–25%, чтобы видеть ближайший горизонт. 100% по функциям — ещё не production-ready: впереди V2–V6.</p>
+            <p class="scale-note">Шкала 0–50%, чтобы видеть путь до активной цели. 100% по функциям — ещё не production-ready: впереди V2–V6.</p>
           </article>
         </div>
 
@@ -510,8 +511,8 @@
             <div class="risk-item">
               <span class="risk-num">03</span>
               <div>
-                <h4>Горизонт 15% — промежуточный</h4>
-                <p>Горизонт 15% достигнут; следующий ориентир — 25% (3 029 функций). 100% по функциям не равно production-ready: впереди V2–V6, а сроки в материалах не обещаны.</p>
+                <h4>Цель 35% — активный горизонт</h4>
+                <p>После пройденных рубежей 15% и 25% активна цель 35% — <span data-metric="targetFunctions">4 241</span> функция. 100% по функциям не равно production-ready: впереди V2–V6, а сроки в материалах не обещаны.</p>
               </div>
             </div>
             <div class="risk-item">
@@ -544,7 +545,7 @@
               <summary>Как считается прогресс <span class="method-icon" aria-hidden="true"></span></summary>
               <div class="method-body">
                 <span class="formula-inline"><span data-metric="progressFull">1 234</span> / <span data-metric="progressScope">12 116</span> × 100 = <span data-metric="progressPercent">10,18%</span></span>
-                <p>В числитель входят только полностью перенесённые RF-нативные функции. Частичные границы (8), исследовательские заготовки и планы не учитываются. Рабочая оценка объёма — 12 116 функций — требует подтверждения. Цель 15% — <span data-metric="targetFunctions">1 818</span> функций, <span data-target-status>до неё остаётся +584</span>.</p>
+                <p>В числитель входят только полностью перенесённые RF-нативные функции. Частичные границы (<span data-metric="partial">13</span>), исследовательские заготовки и планы не учитываются. Рабочая оценка объёма — 12 116 функций — требует подтверждения. Цель 35% — <span data-metric="targetFunctions">4 241</span> функция, <span data-target-status>до неё остаётся +931</span>.</p>
               </div>
             </details>
             <details class="method-item">
