@@ -276,6 +276,51 @@
     });
   }
 
+  function initRoadmap(data) {
+    const phases = data.roadmap && Array.isArray(data.roadmap.phases) ? data.roadmap.phases : [];
+    if (!phases.length) return;
+    const states = { done: "готово", current: "в работе", upcoming: "впереди" };
+
+    phases.forEach((phase) => {
+      const card = $(`.road-card[data-roadmap-id="${phase.id}"]`);
+      if (!card) return;
+      const completed = Math.max(0, Number(phase.completed) || 0);
+      const total = Math.max(0, Number(phase.total) || 0);
+      const state = states[phase.state] || phase.state;
+      const title = $("[data-roadmap-title]", card);
+      const summary = $("[data-roadmap-summary]", card);
+      const stateEl = $("[data-roadmap-state]", card);
+      const progress = $("[data-roadmap-progress]", card);
+
+      if (title) title.textContent = phase.title;
+      if (summary) summary.textContent = phase.summary;
+      if (stateEl) stateEl.textContent = state;
+      if (progress) {
+        const noun = pluralRu(total, "шаг", "шага", "шагов");
+        const hint = phase.state === "done"
+          ? "Все шаги вехи закрыты"
+          : phase.currentStep
+            ? `Текущий шаг: ${phase.currentStep}`
+            : "Веха ещё не начата";
+        progress.textContent = `${completed} / ${total} ${noun}`;
+        progress.title = hint;
+        progress.setAttribute(
+          "aria-label",
+          `${phase.title}: пройдено ${completed} из ${total} шагов. ${hint}.`
+        );
+      }
+
+      card.classList.toggle("is-done", phase.state === "done");
+      card.classList.toggle("is-current", phase.state === "current");
+      card.classList.toggle("is-upcoming", phase.state === "upcoming");
+      if (phase.state === "current") {
+        card.setAttribute("aria-current", "step");
+      } else {
+        card.removeAttribute("aria-current");
+      }
+    });
+  }
+
   function initGauge(data, animate = true) {
     const p = data.progress;
     const pct = clamp(Number(p.percent) || 0, 0, 100);
@@ -688,6 +733,7 @@
       const milestonesChanged = JSON.stringify(snapshot.milestones || []) !== JSON.stringify(state.data.milestones || []);
       state.data = snapshot;
       applyMetrics(snapshot);
+      initRoadmap(snapshot);
       applyTimeLabels(snapshot);
       initGauge(snapshot, false);
       initScale(snapshot);
@@ -772,6 +818,7 @@
     document.documentElement.classList.add("js");
     initHeader();
     applyMetrics(data);
+    initRoadmap(data);
     applyTimeLabels(data);
     initGauge(data);
     initScale(data);

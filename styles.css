@@ -1383,6 +1383,18 @@ time {
   line-height: 1.5;
 }
 
+.road-card p.road-progress {
+  margin-top: auto;
+  padding-top: 13px;
+  color: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+  line-height: 1.35;
+  border-top: 1px solid rgba(129, 158, 173, 0.12);
+}
+
 .road-card.is-done {
   background: linear-gradient(170deg, rgba(76, 229, 192, 0.075), rgba(12, 20, 27, 0.72));
   border-color: rgba(76, 229, 192, 0.2);
@@ -1395,6 +1407,11 @@ time {
 
 .road-card.is-done h4 {
   color: #e2f5ef;
+}
+
+.road-card.is-done p.road-progress {
+  color: var(--teal);
+  border-top-color: rgba(76, 229, 192, 0.17);
 }
 
 .road-card.is-current {
@@ -1414,6 +1431,11 @@ time {
 
 .road-card.is-current h4 {
   color: #fff0dc;
+}
+
+.road-card.is-current p.road-progress {
+  color: #f4d2a4;
+  border-top-color: rgba(255, 188, 106, 0.2);
 }
 
 .road-card.is-upcoming {

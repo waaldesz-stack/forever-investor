@@ -276,43 +276,50 @@
 
         <div class="roadmap-head">
           <h3>Семь вертикальных вех</h3>
-          <p>Первичная шкала из плана проекта: от фундамента до стабилизации. Сейчас идёт V1.</p>
+          <p>Первичная шкала из плана проекта: от фундамента до стабилизации. Сейчас идёт V1. Дробь под описанием — закрытые контрольные шаги вехи, не процент готовности.</p>
         </div>
         <ol class="roadmap" aria-label="Вертикальные вехи V0–V6">
-          <li class="road-card is-done">
-            <div class="road-top"><span class="road-num">V0</span><span class="road-state">готово</span></div>
-            <h4>Фундамент</h4>
-            <p>Сборка, тесты и рабочий контур нового каталога.</p>
+          <li class="road-card is-done" data-roadmap-id="V0">
+            <div class="road-top"><span class="road-num">V0</span><span class="road-state" data-roadmap-state>готово</span></div>
+            <h4 data-roadmap-title>Фундамент</h4>
+            <p class="road-desc" data-roadmap-summary>Сборка, тесты и рабочий контур нового каталога.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Фундамент: пройдено 3 из 3 шагов">3 / 3 шага</p>
           </li>
-          <li class="road-card is-current" aria-current="step">
-            <div class="road-top"><span class="road-num">V1</span><span class="road-state">в работе</span></div>
-            <h4>Старт</h4>
-            <p>Запуск основного цикла и сетевой инициализации. Сейчас stage <span data-metric="currentStage">31</span>.</p>
+          <li class="road-card is-current" data-roadmap-id="V1" aria-current="step">
+            <div class="road-top"><span class="road-num">V1</span><span class="road-state" data-roadmap-state>в работе</span></div>
+            <h4 data-roadmap-title>Старт</h4>
+            <p class="road-desc" data-roadmap-summary>Запуск основного цикла и сетевой инициализации.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Старт: пройдено 6 из 8 шагов">6 / 8 шагов</p>
           </li>
-          <li class="road-card is-upcoming">
-            <div class="road-top"><span class="road-num">V2</span><span class="road-state">впереди</span></div>
-            <h4>Мир</h4>
-            <p>Account, локальная БД, RF_World и открытие мира.</p>
+          <li class="road-card is-upcoming" data-roadmap-id="V2">
+            <div class="road-top"><span class="road-num">V2</span><span class="road-state" data-roadmap-state>впереди</span></div>
+            <h4 data-roadmap-title>Мир</h4>
+            <p class="road-desc" data-roadmap-summary>Account, локальная БД, RF_World и открытие мира.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Мир: пройдено 0 из 4 шагов">0 / 4 шага</p>
           </li>
-          <li class="road-card is-upcoming">
-            <div class="road-top"><span class="road-num">V3</span><span class="road-state">впереди</span></div>
-            <h4>Вход</h4>
-            <p>Certify → список персонажей → выбор → спавн.</p>
+          <li class="road-card is-upcoming" data-roadmap-id="V3">
+            <div class="road-top"><span class="road-num">V3</span><span class="road-state" data-roadmap-state>впереди</span></div>
+            <h4 data-roadmap-title>Вход</h4>
+            <p class="road-desc" data-roadmap-summary>Certify → список персонажей → выбор → спавн.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Вход: пройдено 0 из 5 шагов">0 / 5 шагов</p>
           </li>
-          <li class="road-card is-upcoming">
-            <div class="road-top"><span class="road-num">V4</span><span class="road-state">впереди</span></div>
-            <h4>Геймплей</h4>
-            <p>Диспетчер пакетов и игровые системы.</p>
+          <li class="road-card is-upcoming" data-roadmap-id="V4">
+            <div class="road-top"><span class="road-num">V4</span><span class="road-state" data-roadmap-state>впереди</span></div>
+            <h4 data-roadmap-title>Геймплей</h4>
+            <p class="road-desc" data-roadmap-summary>Диспетчер пакетов и игровые системы.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Геймплей: пройдено 0 из 6 шагов">0 / 6 шагов</p>
           </li>
-          <li class="road-card is-upcoming">
-            <div class="road-top"><span class="road-num">V5</span><span class="road-state">впереди</span></div>
-            <h4>Полнота</h4>
-            <p>SQL-контракт, локали и оставшиеся системы.</p>
+          <li class="road-card is-upcoming" data-roadmap-id="V5">
+            <div class="road-top"><span class="road-num">V5</span><span class="road-state" data-roadmap-state>впереди</span></div>
+            <h4 data-roadmap-title>Полнота</h4>
+            <p class="road-desc" data-roadmap-summary>SQL-контракт, локали и оставшиеся системы.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Полнота: пройдено 0 из 5 шагов">0 / 5 шагов</p>
           </li>
-          <li class="road-card is-upcoming">
-            <div class="road-top"><span class="road-num">V6</span><span class="road-state">впереди</span></div>
-            <h4>Стабилизация</h4>
-            <p>Нагрузка, диагностика и интеграция UE-клиента.</p>
+          <li class="road-card is-upcoming" data-roadmap-id="V6">
+            <div class="road-top"><span class="road-num">V6</span><span class="road-state" data-roadmap-state>впереди</span></div>
+            <h4 data-roadmap-title>Стабилизация</h4>
+            <p class="road-desc" data-roadmap-summary>Нагрузка, диагностика и интеграция UE-клиента.</p>
+            <p class="road-progress" data-roadmap-progress aria-label="Стабилизация: пройдено 0 из 4 шагов">0 / 4 шага</p>
           </li>
         </ol>
 

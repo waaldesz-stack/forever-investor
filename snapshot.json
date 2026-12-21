@@ -1,7 +1,7 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-21T20:26:59+10:00",
-  "tokensAsOf": "2026-12-21T20:26:59+10:00",
+  "generatedAt": "2026-12-21T20:36:16+10:00",
+  "tokensAsOf": "2026-12-21T20:36:16+10:00",
   "progressAsOf": "2026-12-21T20:19:41+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 3,
     "session": {
-      "tokens": 3612370303,
-      "calls": 16015,
-      "tools": 19431,
+      "tokens": 3618255659,
+      "calls": 16037,
+      "tools": 19455,
       "turns": 177,
-      "usd": 23.226607,
-      "cny": 154.844045
+      "usd": 23.263253,
+      "cny": 155.088353
     },
     "day": {
       "date": "2026-12-21",
-      "tokens": 929970468,
-      "calls": 3982,
-      "tools": 5198,
-      "usd": 6.238692,
-      "cny": 41.591281
+      "tokens": 935855824,
+      "calls": 4004,
+      "tools": 5222,
+      "usd": 6.275338,
+      "cny": 41.835589
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 6.238692,
-      "usedPct": 62.387,
-      "remainingUsd": 3.761308
+      "usedUsd": 6.275338,
+      "usedPct": 62.753,
+      "remainingUsd": 3.724662
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 3571096064,
-        "tokenSharePct": 98.857,
-        "usd": 10.713288,
-        "cny": 71.421921,
-        "costSharePct": 46.125,
+        "tokens": 3576919552,
+        "tokenSharePct": 98.858,
+        "usd": 10.730759,
+        "cny": 71.538391,
+        "costSharePct": 46.128,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 27224944,
+        "tokens": 27264822,
         "tokenSharePct": 0.754,
-        "usd": 4.083742,
-        "cny": 27.224944,
-        "costSharePct": 17.582,
+        "usd": 4.089723,
+        "cny": 27.264822,
+        "costSharePct": 17.58,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 14049295,
+        "tokens": 14071285,
         "tokenSharePct": 0.389,
-        "usd": 8.429577,
-        "cny": 56.19718,
-        "costSharePct": 36.293,
+        "usd": 8.442771,
+        "cny": 56.28514,
+        "costSharePct": 36.292,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.007118,
+    "costPerAddedFunctionUsd": 0.007129,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -113,6 +113,74 @@
       },
       "note": "Локальные ставки; USD и CNY посчитаны по отдельным таблицам, не по курсу."
     }
+  },
+  "roadmap": {
+    "unit": "шагов",
+    "phases": [
+      {
+        "id": "V0",
+        "title": "Фундамент",
+        "summary": "Сборка, тесты и рабочий контур нового каталога.",
+        "state": "done",
+        "completed": 3,
+        "total": 3,
+        "currentStep": null
+      },
+      {
+        "id": "V1",
+        "title": "Старт",
+        "summary": "Запуск основного цикла и сетевой инициализации.",
+        "state": "current",
+        "completed": 6,
+        "total": 8,
+        "currentStep": "Расписание мира и святынь, хвост Init"
+      },
+      {
+        "id": "V2",
+        "title": "Мир",
+        "summary": "Account, локальная БД, RF_World и открытие мира.",
+        "state": "upcoming",
+        "completed": 0,
+        "total": 4,
+        "currentStep": null
+      },
+      {
+        "id": "V3",
+        "title": "Вход",
+        "summary": "Certify → список персонажей → выбор → спавн.",
+        "state": "upcoming",
+        "completed": 0,
+        "total": 5,
+        "currentStep": null
+      },
+      {
+        "id": "V4",
+        "title": "Геймплей",
+        "summary": "Диспетчер пакетов и игровые системы.",
+        "state": "upcoming",
+        "completed": 0,
+        "total": 6,
+        "currentStep": null
+      },
+      {
+        "id": "V5",
+        "title": "Полнота",
+        "summary": "SQL-контракт, локали и оставшиеся системы.",
+        "state": "upcoming",
+        "completed": 0,
+        "total": 5,
+        "currentStep": null
+      },
+      {
+        "id": "V6",
+        "title": "Стабилизация",
+        "summary": "Нагрузка, диагностика и интеграция UE-клиента.",
+        "state": "upcoming",
+        "completed": 0,
+        "total": 4,
+        "currentStep": null
+      }
+    ]
   },
   "milestones": [
     {
