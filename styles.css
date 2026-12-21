@@ -2039,6 +2039,7 @@ time {
 .timeline-card {
   padding: 21px 25px 22px;
   margin-bottom: 15px;
+  overflow-wrap: anywhere;
   background: linear-gradient(140deg, rgba(16, 25, 34, 0.82), rgba(9, 14, 20, 0.72));
   border: 1px solid var(--line);
   border-radius: 20px;
