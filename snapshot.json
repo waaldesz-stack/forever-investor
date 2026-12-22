@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-23T04:21:59+10:00",
-  "tokensAsOf": "2026-12-23T04:21:59+10:00",
-  "progressAsOf": "2026-12-23T04:21:08+10:00",
+  "generatedAt": "2026-12-23T04:25:42+10:00",
+  "tokensAsOf": "2026-12-23T04:25:42+10:00",
+  "progressAsOf": "2026-12-23T04:21:48+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -24,7 +24,7 @@
     "remainingToTarget": 277,
     "targetReached": false,
     "iterationsDone": 267,
-    "documentedAt": "2026-12-23T04:21:08+10:00",
+    "documentedAt": "2026-12-23T04:21:48+10:00",
     "lastStepTag": "N267",
     "iterationRange": "N001–N267",
     "current": {
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 3,
     "session": {
-      "tokens": 5907600267,
-      "calls": 25618,
-      "tools": 31594,
-      "turns": 262,
-      "usd": 38.880353,
-      "cny": 259.202356
+      "tokens": 5912470515,
+      "calls": 25657,
+      "tools": 31654,
+      "turns": 263,
+      "usd": 38.921174,
+      "cny": 259.474496
     },
     "day": {
       "date": "2026-12-23",
-      "tokens": 377908648,
-      "calls": 1389,
-      "tools": 1648,
-      "usd": 2.198535,
-      "cny": 14.656906
+      "tokens": 382778896,
+      "calls": 1428,
+      "tools": 1708,
+      "usd": 2.239356,
+      "cny": 14.929045
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 2.198535,
-      "usedPct": 21.985,
-      "remainingUsd": 7.801465
+      "usedUsd": 2.239356,
+      "usedPct": 22.394,
+      "remainingUsd": 7.760644
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 5836032128,
-        "tokenSharePct": 98.789,
-        "usd": 17.508096,
-        "cny": 116.720643,
-        "costSharePct": 45.031,
+        "tokens": 5840772736,
+        "tokenSharePct": 98.787,
+        "usd": 17.522318,
+        "cny": 116.815455,
+        "costSharePct": 45.02,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 47930281,
-        "tokenSharePct": 0.811,
-        "usd": 7.189542,
-        "cny": 47.930281,
-        "costSharePct": 18.491,
+        "tokens": 48044025,
+        "tokenSharePct": 0.813,
+        "usd": 7.206604,
+        "cny": 48.044025,
+        "costSharePct": 18.516,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 23637858,
+        "tokens": 23653754,
         "tokenSharePct": 0.4,
-        "usd": 14.182715,
-        "cny": 94.551432,
-        "costSharePct": 36.478,
+        "usd": 14.192252,
+        "cny": 94.615016,
+        "costSharePct": 36.464,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.009926,
+    "costPerAddedFunctionUsd": 0.009936,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -1713,7 +1713,7 @@
     },
     {
       "tag": "N267",
-      "iso": "2026-12-23T04:21:08+10:00",
+      "iso": "2026-12-23T04:21:48+10:00",
       "dateLabel": "23 дек · 04:21",
       "title": "Шаг N267",
       "text": "Подтверждено 3964 из 12116 функций.",
