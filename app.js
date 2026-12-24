@@ -8,6 +8,7 @@
   const COLORS = { cache: "#4ce5c0", miss: "#7da8ff", output: "#ffbc6a" };
   const TOKEN_ORDER = ["cache", "miss", "output"];
   const SCALE_MAX = 50;
+  const TIMELINE_LATEST = 5;
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
@@ -481,17 +482,52 @@
     }
   }
 
+  let timelineExpanded = false;
+
+  function updateTimelineVisibility() {
+    const list = $("#timeline-list");
+    const controls = $("#timeline-controls");
+    const toggle = $("#timeline-toggle");
+    const note = $("#timeline-controls-note");
+    if (!list || !controls || !toggle) return;
+    const items = $$(".timeline-item", list);
+    if (!items.length) {
+      controls.hidden = true;
+      return;
+    }
+    const collapsible = Math.max(0, items.length - TIMELINE_LATEST);
+    const expanded = timelineExpanded && collapsible > 0;
+    items.forEach((item, index) => {
+      item.hidden = !expanded && index < collapsible;
+    });
+    controls.hidden = collapsible === 0;
+    toggle.setAttribute("aria-expanded", String(expanded));
+    toggle.textContent = expanded
+      ? `Свернуть до ${TIMELINE_LATEST} последних`
+      : `Развернуть все шаги · ещё ${fmtInt(collapsible)}`;
+    if (note) {
+      const visible = expanded ? items.length : Math.min(TIMELINE_LATEST, items.length);
+      note.textContent = expanded
+        ? `Показаны все ${fmtInt(items.length)} шагов журнала.`
+        : `Показаны ${visible} последних из ${fmtInt(items.length)} шагов журнала.`;
+    }
+  }
+
   function initTimeline(data) {
     const list = $("#timeline-list");
     if (!list) return;
     const milestones = Array.isArray(data.milestones) ? data.milestones : [];
-    if (!milestones.length) return;
+    if (!milestones.length) {
+      updateTimelineVisibility();
+      return;
+    }
+    const firstVisible = timelineExpanded ? 0 : Math.max(0, milestones.length - TIMELINE_LATEST);
 
     const html = milestones.map((m, index) => {
       const isFinal = index === milestones.length - 1;
       const delay = Math.min(index * 45, 220);
       return [
-        `<li class="timeline-item${isFinal ? " is-final" : ""}">`,
+        `<li class="timeline-item${isFinal ? " is-final" : ""}"${index < firstVisible ? " hidden" : ""}>`,
         `<time class="timeline-date" datetime="${escapeHtml(m.iso)}">${escapeHtml(m.dateLabel)}<span>${escapeHtml(m.tag)}</span></time>`,
         `<div class="timeline-axis" aria-hidden="true"><span class="timeline-dot"></span></div>`,
         `<article class="timeline-card reveal" style="--delay:${delay}ms">`,
@@ -503,6 +539,21 @@
       ].join("");
     }).join("");
     list.innerHTML = html;
+    updateTimelineVisibility();
+  }
+
+  function initTimelineToggle() {
+    const toggle = $("#timeline-toggle");
+    if (!toggle) return;
+    toggle.addEventListener("click", () => {
+      const wasExpanded = timelineExpanded;
+      timelineExpanded = !timelineExpanded;
+      updateTimelineVisibility();
+      if (wasExpanded) {
+        const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        toggle.scrollIntoView({ block: "nearest", behavior: reduced ? "auto" : "smooth" });
+      }
+    });
   }
 
   function initReveal() {
@@ -824,6 +875,7 @@
     initScale(data);
     initCharts(data);
     initTimeline(data);
+    initTimelineToggle();
     initReveal();
     const state = { data, live: false };
     initActions(state);

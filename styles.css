@@ -1973,6 +1973,10 @@ time {
   column-gap: 20px;
 }
 
+.timeline-item[hidden] {
+  display: none;
+}
+
 .timeline-date {
   padding-top: 23px;
   color: var(--muted-2);
@@ -2106,6 +2110,43 @@ time {
   background: rgba(255, 255, 255, 0.025);
   border: 1px dashed var(--line);
   border-radius: 20px;
+}
+
+.timeline-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px 18px;
+  padding: 9px 0 3px;
+}
+
+.timeline-controls[hidden] {
+  display: none;
+}
+
+.timeline-controls-note {
+  color: var(--muted-2);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.5;
+}
+
+.timeline-toggle {
+  min-height: 42px;
+  padding: 0 18px;
+  font-size: 0.8rem;
+}
+
+.timeline-toggle::after {
+  content: "↓";
+  font-family: var(--font-mono);
+  line-height: 1;
+  transition: transform 0.25s var(--ease);
+}
+
+.timeline-toggle[aria-expanded="true"]::after {
+  transform: rotate(180deg);
 }
 
 /* ── Context ────────────────────────────────────────────── */
