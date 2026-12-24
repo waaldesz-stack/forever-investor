@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-25T00:38:00+10:00",
-  "tokensAsOf": "2026-12-25T00:38:00+10:00",
-  "progressAsOf": "2026-12-25T00:27:12+10:00",
+  "generatedAt": "2026-12-25T00:39:40+10:00",
+  "tokensAsOf": "2026-12-25T00:39:40+10:00",
+  "progressAsOf": "2026-12-25T00:38:57+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 4607,
+    "full": 4609,
     "scopeTotal": 12116,
-    "percent": 38.0241,
+    "percent": 38.0406,
     "partial": 8,
     "zrBind": 3044,
     "inheritedAtStart": 47,
-    "addedInSession": 4560,
+    "addedInSession": 4562,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -366,
+    "remainingToTarget": -368,
     "targetReached": true,
-    "iterationsDone": 328,
-    "documentedAt": "2026-12-25T00:27:12+10:00",
-    "lastStepTag": "N328",
-    "iterationRange": "N001–N328",
+    "iterationsDone": 329,
+    "documentedAt": "2026-12-25T00:38:57+10:00",
+    "lastStepTag": "N329",
+    "iterationRange": "N001–N329",
     "current": {
       "phase": "V1 — Старт",
       "stage": 92,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 879899375,
-      "calls": 4411,
-      "tools": 5225,
-      "turns": 39,
-      "usd": 5.806113,
-      "cny": 38.707422
+      "tokens": 881925940,
+      "calls": 4427,
+      "tools": 5249,
+      "turns": 40,
+      "usd": 5.833882,
+      "cny": 38.892548
     },
     "day": {
       "date": "2026-12-25",
-      "tokens": 25494481,
-      "calls": 151,
-      "tools": 197,
-      "usd": 0.193299,
-      "cny": 1.288663
+      "tokens": 27521046,
+      "calls": 167,
+      "tools": 221,
+      "usd": 0.221067,
+      "cny": 1.473788
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 0.193299,
-      "usedPct": 1.933,
-      "remainingUsd": 9.806701
+      "usedUsd": 0.221067,
+      "usedPct": 2.211,
+      "remainingUsd": 9.778933
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 869227520,
-        "tokenSharePct": 98.787,
-        "usd": 2.607683,
-        "cny": 17.38455,
-        "costSharePct": 44.913,
+        "tokens": 871173376,
+        "tokenSharePct": 98.781,
+        "usd": 2.61352,
+        "cny": 17.423468,
+        "costSharePct": 44.799,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 7121516,
-        "tokenSharePct": 0.809,
-        "usd": 1.068227,
-        "cny": 7.121516,
-        "costSharePct": 18.398,
+        "tokens": 7180392,
+        "tokenSharePct": 0.814,
+        "usd": 1.077059,
+        "cny": 7.180392,
+        "costSharePct": 18.462,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 3550339,
-        "tokenSharePct": 0.403,
-        "usd": 2.130203,
-        "cny": 14.201356,
-        "costSharePct": 36.689,
+        "tokens": 3572172,
+        "tokenSharePct": 0.405,
+        "usd": 2.143303,
+        "cny": 14.288688,
+        "costSharePct": 36.739,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.001273,
+    "costPerAddedFunctionUsd": 0.001279,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2182,6 +2182,14 @@
       "title": "Шаг N328",
       "text": "Подтверждено 4607 из 12116 функций.",
       "metric": "+4 функции"
+    },
+    {
+      "tag": "N329",
+      "iso": "2026-12-25T00:38:57+10:00",
+      "dateLabel": "25 дек · 00:38",
+      "title": "Шаг N329",
+      "text": "Подтверждено 4609 из 12116 функций.",
+      "metric": "+2 функции"
     }
   ],
   "batch": {
