@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-24T15:31:40+10:00",
-  "tokensAsOf": "2026-12-24T15:31:40+10:00",
-  "progressAsOf": "2026-12-24T15:10:23+10:00",
+  "generatedAt": "2026-12-24T15:33:49+10:00",
+  "tokensAsOf": "2026-12-24T15:33:49+10:00",
+  "progressAsOf": "2026-12-24T15:33:11+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -24,14 +24,14 @@ window.INVESTOR_DATA = {
     "targetFunctions": 4241,
     "remainingToTarget": -159,
     "targetReached": true,
-    "iterationsDone": 307,
-    "documentedAt": "2026-12-24T15:10:23+10:00",
-    "lastStepTag": "N307",
-    "iterationRange": "N001–N307",
+    "iterationsDone": 308,
+    "documentedAt": "2026-12-24T15:33:11+10:00",
+    "lastStepTag": "N308",
+    "iterationRange": "N001–N308",
     "current": {
       "phase": "V1 — Старт",
-      "stage": 62,
-      "label": "NetworkInit · stage 62"
+      "stage": 63,
+      "label": "NetworkInit · stage 63"
     },
     "scopeConfirmed": false,
     "serverRunnable": false,
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 328164118,
-      "calls": 1784,
-      "tools": 2050,
-      "turns": 17,
-      "usd": 2.339667,
-      "cny": 15.597783
+      "tokens": 331392259,
+      "calls": 1799,
+      "tools": 2066,
+      "turns": 18,
+      "usd": 2.365333,
+      "cny": 15.768888
     },
     "day": {
       "date": "2026-12-24",
-      "tokens": 328164118,
-      "calls": 1784,
-      "tools": 2050,
-      "usd": 2.339668,
-      "cny": 15.597785
+      "tokens": 331392259,
+      "calls": 1799,
+      "tools": 2066,
+      "usd": 2.365333,
+      "cny": 15.76889
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 2.339668,
-      "usedPct": 23.397,
-      "remainingUsd": 7.660332
+      "usedUsd": 2.365333,
+      "usedPct": 23.653,
+      "remainingUsd": 7.634667
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 323633664,
-        "tokenSharePct": 98.619,
-        "usd": 0.970901,
-        "cny": 6.472673,
-        "costSharePct": 41.497,
+        "tokens": 326804992,
+        "tokenSharePct": 98.616,
+        "usd": 0.980415,
+        "cny": 6.5361,
+        "costSharePct": 41.449,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 2998902,
-        "tokenSharePct": 0.914,
-        "usd": 0.449835,
-        "cny": 2.998902,
-        "costSharePct": 19.226,
+        "tokens": 3038760,
+        "tokenSharePct": 0.917,
+        "usd": 0.455814,
+        "cny": 3.03876,
+        "costSharePct": 19.271,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 1531552,
+        "tokens": 1548507,
         "tokenSharePct": 0.467,
-        "usd": 0.918931,
-        "cny": 6.126208,
-        "costSharePct": 39.276,
+        "usd": 0.929104,
+        "cny": 6.194028,
+        "costSharePct": 39.28,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.000537,
+    "costPerAddedFunctionUsd": 0.000543,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2010,11 +2010,19 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N307",
-      "iso": "2026-12-24T15:10:23+10:00",
-      "dateLabel": "24 дек · 15:10",
+      "iso": "2026-12-24T15:09:44+10:00",
+      "dateLabel": "24 дек · 15:09",
       "title": "Шаг N307",
       "text": "Подтверждено 4400 из 12116 функций.",
       "metric": "+14 функций"
+    },
+    {
+      "tag": "N308",
+      "iso": "2026-12-24T15:33:11+10:00",
+      "dateLabel": "24 дек · 15:33",
+      "title": "Шаг N308",
+      "text": "Подтверждено 4400 из 12116 функций.",
+      "metric": "без прироста"
     }
   ],
   "batch": {
