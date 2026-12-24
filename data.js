@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-25T04:21:55+10:00",
-  "tokensAsOf": "2026-12-25T04:21:55+10:00",
-  "progressAsOf": "2026-12-25T04:11:00+10:00",
+  "generatedAt": "2026-12-25T04:31:27+10:00",
+  "tokensAsOf": "2026-12-25T04:31:27+10:00",
+  "progressAsOf": "2026-12-25T04:30:39+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,21 +13,21 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 4630,
+    "full": 4632,
     "scopeTotal": 12116,
-    "percent": 38.2139,
+    "percent": 38.2304,
     "partial": 8,
     "zrBind": 3044,
     "inheritedAtStart": 47,
-    "addedInSession": 4583,
+    "addedInSession": 4585,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -389,
+    "remainingToTarget": -391,
     "targetReached": true,
-    "iterationsDone": 337,
-    "documentedAt": "2026-12-25T04:11:00+10:00",
-    "lastStepTag": "N337",
-    "iterationRange": "N001–N337",
+    "iterationsDone": 338,
+    "documentedAt": "2026-12-25T04:30:39+10:00",
+    "lastStepTag": "N338",
+    "iterationRange": "N001–N338",
     "current": {
       "phase": "V1 — Старт",
       "stage": 92,
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 1064432423,
-      "calls": 5366,
-      "tools": 6429,
-      "turns": 48,
-      "usd": 7.052297,
-      "cny": 47.015316
+      "tokens": 1071022117,
+      "calls": 5394,
+      "tools": 6462,
+      "turns": 49,
+      "usd": 7.097528,
+      "cny": 47.316854
     },
     "day": {
       "date": "2026-12-25",
-      "tokens": 210027529,
-      "calls": 1106,
-      "tools": 1401,
-      "usd": 1.439482,
-      "cny": 9.596556
+      "tokens": 216617223,
+      "calls": 1134,
+      "tools": 1434,
+      "usd": 1.484713,
+      "cny": 9.898094
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 1.439482,
-      "usedPct": 14.395,
-      "remainingUsd": 8.560518
+      "usedUsd": 1.484713,
+      "usedPct": 14.847,
+      "remainingUsd": 8.515287
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 1051238528,
+        "tokens": 1057744000,
         "tokenSharePct": 98.76,
-        "usd": 3.153716,
-        "cny": 21.024771,
-        "costSharePct": 44.719,
+        "usd": 3.173232,
+        "cny": 21.15488,
+        "costSharePct": 44.709,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 8928345,
+        "tokens": 8983498,
         "tokenSharePct": 0.839,
-        "usd": 1.339252,
-        "cny": 8.928345,
-        "costSharePct": 18.99,
+        "usd": 1.347525,
+        "cny": 8.983498,
+        "costSharePct": 18.986,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 4265550,
+        "tokens": 4294619,
         "tokenSharePct": 0.401,
-        "usd": 2.55933,
-        "cny": 17.0622,
-        "costSharePct": 36.291,
+        "usd": 2.576771,
+        "cny": 17.178476,
+        "costSharePct": 36.305,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.001539,
+    "costPerAddedFunctionUsd": 0.001548,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2255,6 +2255,14 @@ window.INVESTOR_DATA = {
       "title": "Шаг N337",
       "text": "Подтверждено 4630 из 12116 функций. Внутренний гейт: 83 в Release и 83 в Debug.",
       "metric": "+3 функции"
+    },
+    {
+      "tag": "N338",
+      "iso": "2026-12-25T04:30:39+10:00",
+      "dateLabel": "25 дек · 04:30",
+      "title": "Шаг N338",
+      "text": "Подтверждено 4632 из 12116 функций. Внутренний гейт: 83 в Release и 83 в Debug.",
+      "metric": "+2 функции"
     }
   ],
   "batch": {
