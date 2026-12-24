@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-25T00:08:05+10:00",
-  "tokensAsOf": "2026-12-25T00:08:05+10:00",
-  "progressAsOf": "2026-12-25T00:05:00+10:00",
+  "generatedAt": "2026-12-25T00:27:48+10:00",
+  "tokensAsOf": "2026-12-25T00:27:48+10:00",
+  "progressAsOf": "2026-12-25T00:27:12+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 4603,
+    "full": 4607,
     "scopeTotal": 12116,
-    "percent": 37.9911,
+    "percent": 38.0241,
     "partial": 8,
     "zrBind": 3044,
     "inheritedAtStart": 47,
-    "addedInSession": 4556,
+    "addedInSession": 4560,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -362,
+    "remainingToTarget": -366,
     "targetReached": true,
-    "iterationsDone": 327,
-    "documentedAt": "2026-12-25T00:05:00+10:00",
-    "lastStepTag": "N327",
-    "iterationRange": "N001–N327",
+    "iterationsDone": 328,
+    "documentedAt": "2026-12-25T00:27:12+10:00",
+    "lastStepTag": "N328",
+    "iterationRange": "N001–N328",
     "current": {
       "phase": "V1 — Старт",
       "stage": 92,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 855438151,
-      "calls": 4274,
-      "tools": 5050,
-      "turns": 38,
-      "usd": 5.629136,
-      "cny": 37.527575
+      "tokens": 875832460,
+      "calls": 4373,
+      "tools": 5160,
+      "turns": 39,
+      "usd": 5.765405,
+      "cny": 38.436032
     },
     "day": {
       "date": "2026-12-25",
-      "tokens": 1033257,
-      "calls": 14,
-      "tools": 22,
-      "usd": 0.016322,
-      "cny": 0.108816
+      "tokens": 21427566,
+      "calls": 113,
+      "tools": 132,
+      "usd": 0.15259,
+      "cny": 1.017273
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 0.016322,
-      "usedPct": 0.163,
-      "remainingUsd": 9.983678
+      "usedUsd": 0.15259,
+      "usedPct": 1.526,
+      "remainingUsd": 9.84741
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 845132160,
-        "tokenSharePct": 98.795,
-        "usd": 2.535396,
-        "cny": 16.902643,
-        "costSharePct": 45.041,
+        "tokens": 865269504,
+        "tokenSharePct": 98.794,
+        "usd": 2.595809,
+        "cny": 17.30539,
+        "costSharePct": 45.024,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 6866344,
-        "tokenSharePct": 0.803,
-        "usd": 1.029952,
-        "cny": 6.866344,
-        "costSharePct": 18.297,
+        "tokens": 7040394,
+        "tokenSharePct": 0.804,
+        "usd": 1.056059,
+        "cny": 7.040394,
+        "costSharePct": 18.317,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 3439647,
+        "tokens": 3522562,
         "tokenSharePct": 0.402,
-        "usd": 2.063788,
-        "cny": 13.758588,
-        "costSharePct": 36.663,
+        "usd": 2.113537,
+        "cny": 14.090248,
+        "costSharePct": 36.659,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.001236,
+    "costPerAddedFunctionUsd": 0.001264,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2174,6 +2174,14 @@
       "title": "Шаг N327",
       "text": "Подтверждено 4603 из 12116 функций.",
       "metric": "+8 функций"
+    },
+    {
+      "tag": "N328",
+      "iso": "2026-12-25T00:27:12+10:00",
+      "dateLabel": "25 дек · 00:27",
+      "title": "Шаг N328",
+      "text": "Подтверждено 4607 из 12116 функций.",
+      "metric": "+4 функции"
     }
   ],
   "batch": {
