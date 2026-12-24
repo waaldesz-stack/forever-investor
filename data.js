@@ -1,8 +1,8 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-24T23:29:27+10:00",
-  "tokensAsOf": "2026-12-24T23:29:27+10:00",
+  "generatedAt": "2026-12-24T23:29:45+10:00",
+  "tokensAsOf": "2026-12-24T23:29:45+10:00",
   "progressAsOf": "2026-12-24T23:17:59+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
