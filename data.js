@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-25T19:35:25+10:00",
-  "tokensAsOf": "2026-12-25T19:35:25+10:00",
-  "progressAsOf": "2026-12-25T19:14:10+10:00",
+  "generatedAt": "2026-12-25T19:46:45+10:00",
+  "tokensAsOf": "2026-12-25T19:46:45+10:00",
+  "progressAsOf": "2026-12-25T19:46:02+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,33 +13,33 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 4814,
+    "full": 4840,
     "scopeTotal": 12116,
-    "percent": 39.7326,
+    "percent": 39.9472,
     "partial": 13,
-    "zrBind": 4827,
+    "zrBind": 4853,
     "inheritedAtStart": 47,
-    "addedInSession": 4767,
+    "addedInSession": 4793,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -573,
+    "remainingToTarget": -599,
     "targetReached": true,
-    "iterationsDone": 373,
-    "documentedAt": "2026-12-25T19:14:10+10:00",
-    "lastStepTag": "N373",
-    "iterationRange": "N001–N373",
+    "iterationsDone": 374,
+    "documentedAt": "2026-12-25T19:46:02+10:00",
+    "lastStepTag": "N374",
+    "iterationRange": "N001–N374",
     "current": {
       "phase": "V1 — Старт",
-      "stage": 92,
-      "label": "NetworkInit · stage 92"
+      "stage": 31,
+      "label": "NetworkInit · SetProcess / ClientLine"
     },
     "scopeConfirmed": false,
     "serverRunnable": false,
     "legalRegimeResolved": false
   },
   "verification": {
-    "releaseSuites": 83,
-    "debugSuites": 83,
+    "releaseSuites": 84,
+    "debugSuites": 84,
     "exitCode": 0,
     "leafChecks": 630,
     "leafFailures": 0
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 2047490021,
-      "calls": 9978,
-      "tools": 11676,
-      "turns": 84,
-      "usd": 13.381208,
-      "cny": 89.208051
+      "tokens": 2057328762,
+      "calls": 10012,
+      "tools": 11709,
+      "turns": 85,
+      "usd": 13.437435,
+      "cny": 89.582899
     },
     "day": {
       "date": "2026-12-25",
-      "tokens": 1193085127,
-      "calls": 5718,
-      "tools": 6648,
-      "usd": 7.768389,
-      "cny": 51.789292
+      "tokens": 1202923868,
+      "calls": 5752,
+      "tools": 6681,
+      "usd": 7.824616,
+      "cny": 52.164139
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 7.768389,
-      "usedPct": 77.684,
-      "remainingUsd": 2.231611
+      "usedUsd": 7.824616,
+      "usedPct": 78.246,
+      "remainingUsd": 2.175384
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 2022665344,
-        "tokenSharePct": 98.788,
-        "usd": 6.067996,
-        "cny": 40.453307,
-        "costSharePct": 45.347,
+        "tokens": 2032421632,
+        "tokenSharePct": 98.789,
+        "usd": 6.097265,
+        "cny": 40.648433,
+        "costSharePct": 45.375,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 16847988,
-        "tokenSharePct": 0.823,
-        "usd": 2.527198,
-        "cny": 16.847988,
-        "costSharePct": 18.886,
+        "tokens": 16898018,
+        "tokenSharePct": 0.821,
+        "usd": 2.534703,
+        "cny": 16.898018,
+        "costSharePct": 18.863,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 7976689,
-        "tokenSharePct": 0.39,
-        "usd": 4.786013,
-        "cny": 31.906756,
-        "costSharePct": 35.767,
+        "tokens": 8009112,
+        "tokenSharePct": 0.389,
+        "usd": 4.805467,
+        "cny": 32.036448,
+        "costSharePct": 35.762,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.002807,
+    "costPerAddedFunctionUsd": 0.002804,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2538,11 +2538,19 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N373",
-      "iso": "2026-12-25T19:14:10+10:00",
-      "dateLabel": "25 дек · 19:14",
+      "iso": "2026-12-25T19:13:39+10:00",
+      "dateLabel": "25 дек · 19:13",
       "title": "Шаг N373",
       "text": "Подтверждено 4814 из 12116 функций. Внутренний гейт: 83 в Release и 83 в Debug.",
       "metric": "+7 функций"
+    },
+    {
+      "tag": "N374",
+      "iso": "2026-12-25T19:46:02+10:00",
+      "dateLabel": "25 дек · 19:46",
+      "title": "Шаг N374",
+      "text": "Подтверждено 4840 из 12116 функций. Внутренний гейт: 84 в Release и 84 в Debug.",
+      "metric": "+26 функций"
     }
   ],
   "batch": {
