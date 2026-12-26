@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-26T12:44:42+10:00",
-  "tokensAsOf": "2026-12-26T12:44:42+10:00",
-  "progressAsOf": "2026-12-26T12:22:35+10:00",
+  "generatedAt": "2026-12-26T12:55:33+10:00",
+  "tokensAsOf": "2026-12-26T12:55:33+10:00",
+  "progressAsOf": "2026-12-26T12:54:45+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,21 +13,21 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5083,
+    "full": 5089,
     "scopeTotal": 12116,
-    "percent": 41.9528,
+    "percent": 42.0023,
     "partial": 13,
-    "zrBind": 5096,
+    "zrBind": 5102,
     "inheritedAtStart": 47,
-    "addedInSession": 5036,
+    "addedInSession": 5042,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -842,
+    "remainingToTarget": -848,
     "targetReached": true,
-    "iterationsDone": 413,
-    "documentedAt": "2026-12-26T12:22:35+10:00",
-    "lastStepTag": "N413",
-    "iterationRange": "N001–N413",
+    "iterationsDone": 414,
+    "documentedAt": "2026-12-26T12:54:45+10:00",
+    "lastStepTag": "N414",
+    "iterationRange": "N001–N414",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 3099552352,
-      "calls": 15051,
-      "tools": 17696,
+      "tokens": 3104764701,
+      "calls": 15072,
+      "tools": 17720,
       "turns": 124,
-      "usd": 20.180976,
-      "cny": 134.539837
+      "usd": 20.212912,
+      "cny": 134.752749
     },
     "day": {
       "date": "2026-12-26",
-      "tokens": 814429543,
-      "calls": 3806,
-      "tools": 4500,
-      "usd": 5.189215,
-      "cny": 34.594757
+      "tokens": 819641892,
+      "calls": 3827,
+      "tools": 4524,
+      "usd": 5.221152,
+      "cny": 34.807668
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.189215,
-      "usedPct": 51.892,
-      "remainingUsd": 4.810785
+      "usedUsd": 5.221152,
+      "usedPct": 52.212,
+      "remainingUsd": 4.778848
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 3062528256,
+        "tokens": 3067701888,
         "tokenSharePct": 98.806,
-        "usd": 9.187585,
-        "cny": 61.250565,
-        "costSharePct": 45.526,
+        "usd": 9.203106,
+        "cny": 61.354038,
+        "costSharePct": 45.531,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 24935704,
+        "tokens": 24950847,
         "tokenSharePct": 0.804,
-        "usd": 3.740356,
-        "cny": 24.935704,
-        "costSharePct": 18.534,
+        "usd": 3.742627,
+        "cny": 24.950847,
+        "costSharePct": 18.516,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 12088392,
+        "tokens": 12111966,
         "tokenSharePct": 0.39,
-        "usd": 7.253035,
-        "cny": 48.353568,
-        "costSharePct": 35.94,
+        "usd": 7.26718,
+        "cny": 48.447864,
+        "costSharePct": 35.953,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.004007,
+    "costPerAddedFunctionUsd": 0.004009,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2863,6 +2863,14 @@ window.INVESTOR_DATA = {
       "title": "Шаг N413",
       "text": "Подтверждено 5083 из 12116 функций.",
       "metric": "+7 функций"
+    },
+    {
+      "tag": "N414",
+      "iso": "2026-12-26T12:54:45+10:00",
+      "dateLabel": "26 дек · 12:54",
+      "title": "Шаг N414",
+      "text": "Подтверждено 5089 из 12116 функций.",
+      "metric": "+6 функций"
     }
   ],
   "batch": {
