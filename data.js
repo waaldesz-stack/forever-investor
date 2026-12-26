@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-26T11:12:26+10:00",
-  "tokensAsOf": "2026-12-26T11:12:26+10:00",
-  "progressAsOf": "2026-12-26T10:50:45+10:00",
+  "generatedAt": "2026-12-26T11:17:46+10:00",
+  "tokensAsOf": "2026-12-26T11:17:46+10:00",
+  "progressAsOf": "2026-12-26T11:14:27+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,21 +13,21 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 4770,
+    "full": 5073,
     "scopeTotal": 12116,
-    "percent": 39.3694,
-    "partial": 8,
-    "zrBind": 3044,
+    "percent": 41.8703,
+    "partial": 13,
+    "zrBind": 5086,
     "inheritedAtStart": 47,
-    "addedInSession": 4723,
+    "addedInSession": 5026,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -529,
+    "remainingToTarget": -832,
     "targetReached": true,
-    "iterationsDone": 410,
-    "documentedAt": "2026-12-26T10:50:45+10:00",
-    "lastStepTag": "N410",
-    "iterationRange": "N001–N410",
+    "iterationsDone": 411,
+    "documentedAt": "2026-12-26T11:14:27+10:00",
+    "lastStepTag": "N411",
+    "iterationRange": "N001–N411",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 3024898476,
-      "calls": 14728,
-      "tools": 17235,
+      "tokens": 3031544774,
+      "calls": 14745,
+      "tools": 17254,
       "turns": 121,
-      "usd": 19.662075,
-      "cny": 131.0805
+      "usd": 19.695378,
+      "cny": 131.302521
     },
     "day": {
       "date": "2026-12-26",
-      "tokens": 739775667,
-      "calls": 3483,
-      "tools": 4039,
-      "usd": 4.670315,
-      "cny": 31.135418
+      "tokens": 746421965,
+      "calls": 3500,
+      "tools": 4058,
+      "usd": 4.703618,
+      "cny": 31.35744
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 4.670315,
-      "usedPct": 46.703,
-      "remainingUsd": 5.329685
+      "usedUsd": 4.703618,
+      "usedPct": 47.036,
+      "remainingUsd": 5.296382
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 2988878976,
-        "tokenSharePct": 98.809,
-        "usd": 8.966637,
-        "cny": 59.77758,
-        "costSharePct": 45.604,
+        "tokens": 2995495808,
+        "tokenSharePct": 98.811,
+        "usd": 8.986487,
+        "cny": 59.909916,
+        "costSharePct": 45.627,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 24258360,
-        "tokenSharePct": 0.802,
-        "usd": 3.638754,
-        "cny": 24.25836,
-        "costSharePct": 18.506,
+        "tokens": 24267753,
+        "tokenSharePct": 0.801,
+        "usd": 3.640163,
+        "cny": 24.267753,
+        "costSharePct": 18.482,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 11761140,
+        "tokens": 11781213,
         "tokenSharePct": 0.389,
-        "usd": 7.056684,
-        "cny": 47.04456,
+        "usd": 7.068728,
+        "cny": 47.124852,
         "costSharePct": 35.89,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.004163,
+    "costPerAddedFunctionUsd": 0.003919,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2839,6 +2839,14 @@ window.INVESTOR_DATA = {
       "title": "Шаг N410",
       "text": "Подтверждённый этап работ; подробности — во внутренних документах проекта.",
       "metric": "подтверждено"
+    },
+    {
+      "tag": "N411",
+      "iso": "2026-12-26T11:14:27+10:00",
+      "dateLabel": "26 дек · 11:14",
+      "title": "Шаг N411",
+      "text": "Подтверждено 5073 из 12116 функций.",
+      "metric": "5073 всего"
     }
   ],
   "batch": {
