@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-26T20:44:33+10:00",
-  "tokensAsOf": "2026-12-26T20:44:33+10:00",
-  "progressAsOf": "2026-12-26T20:41:19+10:00",
+  "generatedAt": "2026-12-26T21:27:39+10:00",
+  "tokensAsOf": "2026-12-26T21:27:39+10:00",
+  "progressAsOf": "2026-12-26T21:24:24+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5164,
+    "full": 5171,
     "scopeTotal": 12116,
-    "percent": 42.6213,
+    "percent": 42.6791,
     "partial": 13,
-    "zrBind": 5177,
+    "zrBind": 5184,
     "inheritedAtStart": 47,
-    "addedInSession": 5117,
+    "addedInSession": 5124,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -923,
+    "remainingToTarget": -930,
     "targetReached": true,
-    "iterationsDone": 430,
-    "documentedAt": "2026-12-26T20:41:19+10:00",
-    "lastStepTag": "N430",
-    "iterationRange": "N001–N430",
+    "iterationsDone": 431,
+    "documentedAt": "2026-12-26T21:24:24+10:00",
+    "lastStepTag": "N431",
+    "iterationRange": "N001–N431",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 3600850433,
-      "calls": 17252,
-      "tools": 20333,
-      "turns": 141,
-      "usd": 23.322379,
-      "cny": 155.482527
+      "tokens": 3647328112,
+      "calls": 17437,
+      "tools": 20557,
+      "turns": 142,
+      "usd": 23.623334,
+      "cny": 157.488891
     },
     "day": {
       "date": "2026-12-26",
-      "tokens": 1315727624,
-      "calls": 6007,
-      "tools": 7137,
-      "usd": 8.330619,
-      "cny": 55.537446
+      "tokens": 1362205303,
+      "calls": 6192,
+      "tools": 7361,
+      "usd": 8.631574,
+      "cny": 57.54381
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 8.330619,
-      "usedPct": 83.306,
-      "remainingUsd": 1.669381
+      "usedUsd": 8.631574,
+      "usedPct": 86.316,
+      "remainingUsd": 1.368426
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 3558252544,
+        "tokens": 3604197632,
         "tokenSharePct": 98.817,
-        "usd": 10.674758,
-        "cny": 71.165051,
-        "costSharePct": 45.77,
+        "usd": 10.812593,
+        "cny": 72.083953,
+        "costSharePct": 45.771,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 28691360,
-        "tokenSharePct": 0.797,
-        "usd": 4.303704,
-        "cny": 28.69136,
-        "costSharePct": 18.453,
+        "tokens": 29038994,
+        "tokenSharePct": 0.796,
+        "usd": 4.355849,
+        "cny": 29.038994,
+        "costSharePct": 18.439,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 13906529,
+        "tokens": 14091486,
         "tokenSharePct": 0.386,
-        "usd": 8.343917,
-        "cny": 55.626116,
-        "costSharePct": 35.776,
+        "usd": 8.454892,
+        "cny": 56.365944,
+        "costSharePct": 35.79,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.004558,
+    "costPerAddedFunctionUsd": 0.00461,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -2982,6 +2982,14 @@
       "title": "Шаг N430",
       "text": "Подтверждено 5164 из 12116 функций.",
       "metric": "+4 функции"
+    },
+    {
+      "tag": "N431",
+      "iso": "2026-12-26T21:24:24+10:00",
+      "dateLabel": "26 дек · 21:24",
+      "title": "Шаг N431",
+      "text": "Подтверждено 5171 из 12116 функций.",
+      "metric": "+7 функций"
     }
   ],
   "batch": {
