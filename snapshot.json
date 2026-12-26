@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-27T04:05:32+10:00",
-  "tokensAsOf": "2026-12-27T04:05:32+10:00",
-  "progressAsOf": "2026-12-27T03:43:46+10:00",
+  "generatedAt": "2026-12-27T04:08:05+10:00",
+  "tokensAsOf": "2026-12-27T04:08:05+10:00",
+  "progressAsOf": "2026-12-27T04:07:23+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5224,
+    "full": 5228,
     "scopeTotal": 12116,
-    "percent": 43.1165,
+    "percent": 43.1496,
     "partial": 13,
-    "zrBind": 5237,
+    "zrBind": 5241,
     "inheritedAtStart": 47,
-    "addedInSession": 5177,
+    "addedInSession": 5181,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -983,
+    "remainingToTarget": -987,
     "targetReached": true,
-    "iterationsDone": 445,
-    "documentedAt": "2026-12-27T03:43:46+10:00",
-    "lastStepTag": "N445",
-    "iterationRange": "N001–N445",
+    "iterationsDone": 446,
+    "documentedAt": "2026-12-27T04:07:23+10:00",
+    "lastStepTag": "N446",
+    "iterationRange": "N001–N446",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 4015846911,
-      "calls": 19145,
-      "tools": 22566,
+      "tokens": 4021478955,
+      "calls": 19159,
+      "tools": 22583,
       "turns": 156,
-      "usd": 26.095195,
-      "cny": 173.96797
+      "usd": 26.125363,
+      "cny": 174.169087
     },
     "day": {
       "date": "2026-12-27",
-      "tokens": 215166225,
-      "calls": 1046,
-      "tools": 1252,
-      "usd": 1.467535,
-      "cny": 9.783559
+      "tokens": 220798269,
+      "calls": 1060,
+      "tools": 1269,
+      "usd": 1.497702,
+      "cny": 9.984676
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 1.467535,
-      "usedPct": 14.675,
-      "remainingUsd": 8.532465
+      "usedUsd": 1.497702,
+      "usedPct": 14.977,
+      "remainingUsd": 8.502298
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 3968127232,
-        "tokenSharePct": 98.812,
-        "usd": 11.904382,
-        "cny": 79.362545,
-        "costSharePct": 45.619,
+        "tokens": 3973732992,
+        "tokenSharePct": 98.813,
+        "usd": 11.921199,
+        "cny": 79.47466,
+        "costSharePct": 45.631,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 32091097,
-        "tokenSharePct": 0.799,
-        "usd": 4.813665,
-        "cny": 32.091097,
-        "costSharePct": 18.447,
+        "tokens": 32096475,
+        "tokenSharePct": 0.798,
+        "usd": 4.814471,
+        "cny": 32.096475,
+        "costSharePct": 18.428,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 15628582,
+        "tokens": 15649488,
         "tokenSharePct": 0.389,
-        "usd": 9.377149,
-        "cny": 62.514328,
-        "costSharePct": 35.934,
+        "usd": 9.389693,
+        "cny": 62.597952,
+        "costSharePct": 35.941,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.005041,
+    "costPerAddedFunctionUsd": 0.005043,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -121,19 +121,19 @@
         "id": "V0",
         "title": "Фундамент",
         "summary": "Сборка, тесты и рабочий контур нового каталога.",
-        "state": "done",
-        "completed": 3,
+        "state": "current",
+        "completed": 1,
         "total": 3,
-        "currentStep": null
+        "currentStep": "Сборка x64 в Release и Debug"
       },
       {
         "id": "V1",
         "title": "Старт",
         "summary": "Запуск основного цикла и сетевой инициализации.",
-        "state": "current",
-        "completed": 7,
+        "state": "upcoming",
+        "completed": 0,
         "total": 8,
-        "currentStep": "Выход в основной цикл OnRun"
+        "currentStep": null
       },
       {
         "id": "V2",
@@ -3081,11 +3081,19 @@
     },
     {
       "tag": "N445",
-      "iso": "2026-12-27T03:43:46+10:00",
+      "iso": "2026-12-27T03:43:17+10:00",
       "dateLabel": "27 дек · 03:43",
       "title": "Шаг N445",
       "text": "Подтверждено 5224 из 12116 функций.",
       "metric": "+5 функций"
+    },
+    {
+      "tag": "N446",
+      "iso": "2026-12-27T04:07:23+10:00",
+      "dateLabel": "27 дек · 04:07",
+      "title": "Шаг N446",
+      "text": "Подтверждено 5228 из 12116 функций.",
+      "metric": "+4 функции"
     }
   ],
   "batch": {
