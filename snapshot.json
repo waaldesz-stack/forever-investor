@@ -1,7 +1,7 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-27T07:34:38+10:00",
-  "tokensAsOf": "2026-12-27T07:34:38+10:00",
+  "generatedAt": "2026-12-27T07:43:38+10:00",
+  "tokensAsOf": "2026-12-27T07:43:38+10:00",
   "progressAsOf": "2026-12-27T07:31:20+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 4316147712,
-      "calls": 20354,
-      "tools": 23879,
+      "tokens": 4334152866,
+      "calls": 20435,
+      "tools": 23993,
       "turns": 164,
-      "usd": 27.788734,
-      "cny": 185.258226
+      "usd": 27.901226,
+      "cny": 186.008177
     },
     "day": {
       "date": "2026-12-27",
-      "tokens": 515467026,
-      "calls": 2255,
-      "tools": 2565,
-      "usd": 3.161074,
-      "cny": 21.073815
+      "tokens": 533472180,
+      "calls": 2336,
+      "tools": 2679,
+      "usd": 3.273566,
+      "cny": 21.823766
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 3.161074,
-      "usedPct": 31.611,
-      "remainingUsd": 6.838926
+      "usedUsd": 3.273566,
+      "usedPct": 32.736,
+      "remainingUsd": 6.726434
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 4265714816,
-        "tokenSharePct": 98.832,
-        "usd": 12.797144,
-        "cny": 85.314296,
-        "costSharePct": 46.052,
+        "tokens": 4283503232,
+        "tokenSharePct": 98.831,
+        "usd": 12.85051,
+        "cny": 85.670065,
+        "costSharePct": 46.057,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 33929218,
+        "tokens": 34086808,
         "tokenSharePct": 0.786,
-        "usd": 5.089383,
-        "cny": 33.929218,
-        "costSharePct": 18.315,
+        "usd": 5.113021,
+        "cny": 34.086808,
+        "costSharePct": 18.325,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 16503678,
+        "tokens": 16562826,
         "tokenSharePct": 0.382,
-        "usd": 9.902207,
-        "cny": 66.014712,
-        "costSharePct": 35.634,
+        "usd": 9.937696,
+        "cny": 66.251304,
+        "costSharePct": 35.617,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.005306,
+    "costPerAddedFunctionUsd": 0.005328,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -121,19 +121,19 @@
         "id": "V0",
         "title": "Фундамент",
         "summary": "Сборка, тесты и рабочий контур нового каталога.",
-        "state": "current",
-        "completed": 1,
+        "state": "done",
+        "completed": 3,
         "total": 3,
-        "currentStep": "Сборка x64 в Release и Debug"
+        "currentStep": null
       },
       {
         "id": "V1",
         "title": "Старт",
         "summary": "Запуск основного цикла и сетевой инициализации.",
-        "state": "upcoming",
-        "completed": 0,
+        "state": "current",
+        "completed": 7,
         "total": 8,
-        "currentStep": null
+        "currentStep": "Выход в основной цикл OnRun"
       },
       {
         "id": "V2",
