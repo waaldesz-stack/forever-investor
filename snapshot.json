@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-26T23:03:43+10:00",
-  "tokensAsOf": "2026-12-26T23:03:43+10:00",
-  "progressAsOf": "2026-12-26T22:52:32+10:00",
+  "generatedAt": "2026-12-26T23:13:17+10:00",
+  "tokensAsOf": "2026-12-26T23:13:17+10:00",
+  "progressAsOf": "2026-12-26T23:10:02+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5177,
+    "full": 5179,
     "scopeTotal": 12116,
-    "percent": 42.7286,
+    "percent": 42.7451,
     "partial": 13,
-    "zrBind": 5190,
+    "zrBind": 5192,
     "inheritedAtStart": 47,
-    "addedInSession": 5130,
+    "addedInSession": 5132,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -936,
+    "remainingToTarget": -938,
     "targetReached": true,
-    "iterationsDone": 434,
-    "documentedAt": "2026-12-26T22:52:32+10:00",
-    "lastStepTag": "N434",
-    "iterationRange": "N001–N434",
+    "iterationsDone": 435,
+    "documentedAt": "2026-12-26T23:10:02+10:00",
+    "lastStepTag": "N435",
+    "iterationRange": "N001–N435",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 3749646899,
-      "calls": 17867,
-      "tools": 21039,
-      "turns": 145,
-      "usd": 24.257533,
-      "cny": 161.716886
+      "tokens": 3757667317,
+      "calls": 17925,
+      "tools": 21102,
+      "turns": 146,
+      "usd": 24.326246,
+      "cny": 162.174974
     },
     "day": {
       "date": "2026-12-26",
-      "tokens": 1464524090,
-      "calls": 6622,
-      "tools": 7843,
-      "usd": 9.265772,
-      "cny": 61.771805
+      "tokens": 1472544508,
+      "calls": 6680,
+      "tools": 7906,
+      "usd": 9.334485,
+      "cny": 62.229892
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 9.265772,
-      "usedPct": 92.658,
-      "remainingUsd": 0.734228
+      "usedUsd": 9.334485,
+      "usedPct": 93.345,
+      "remainingUsd": 0.665515
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 3705434752,
-        "tokenSharePct": 98.821,
-        "usd": 11.116304,
-        "cny": 74.108695,
-        "costSharePct": 45.826,
+        "tokens": 3713271296,
+        "tokenSharePct": 98.819,
+        "usd": 11.139814,
+        "cny": 74.265426,
+        "costSharePct": 45.793,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 29746799,
-        "tokenSharePct": 0.793,
-        "usd": 4.46202,
-        "cny": 29.746799,
-        "costSharePct": 18.394,
+        "tokens": 29891512,
+        "tokenSharePct": 0.795,
+        "usd": 4.483727,
+        "cny": 29.891512,
+        "costSharePct": 18.432,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 14465348,
+        "tokens": 14504509,
         "tokenSharePct": 0.386,
-        "usd": 8.679209,
-        "cny": 57.861392,
-        "costSharePct": 35.779,
+        "usd": 8.702705,
+        "cny": 58.018036,
+        "costSharePct": 35.775,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.004729,
+    "costPerAddedFunctionUsd": 0.00474,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -3009,11 +3009,19 @@
     },
     {
       "tag": "N434",
-      "iso": "2026-12-26T22:52:32+10:00",
+      "iso": "2026-12-26T22:52:09+10:00",
       "dateLabel": "26 дек · 22:52",
       "title": "Шаг N434",
       "text": "Подтверждено 5177 из 12116 функций.",
       "metric": "+1 функция"
+    },
+    {
+      "tag": "N435",
+      "iso": "2026-12-26T23:10:02+10:00",
+      "dateLabel": "26 дек · 23:10",
+      "title": "Шаг N435",
+      "text": "Подтверждено 5179 из 12116 функций. Внутренний гейт: 84 в Release и 84 в Debug.",
+      "metric": "+2 функции"
     }
   ],
   "batch": {
