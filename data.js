@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-27T16:07:39+10:00",
-  "tokensAsOf": "2026-12-27T16:07:39+10:00",
-  "progressAsOf": "2026-12-27T15:45:47+10:00",
+  "generatedAt": "2026-12-27T16:13:00+10:00",
+  "tokensAsOf": "2026-12-27T16:13:00+10:00",
+  "progressAsOf": "2026-12-27T16:12:05+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,21 +13,21 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5411,
+    "full": 5415,
     "scopeTotal": 12116,
-    "percent": 44.66,
+    "percent": 44.693,
     "partial": 13,
-    "zrBind": 5424,
+    "zrBind": 5428,
     "inheritedAtStart": 47,
-    "addedInSession": 5364,
+    "addedInSession": 5368,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -1170,
+    "remainingToTarget": -1174,
     "targetReached": true,
-    "iterationsDone": 466,
-    "documentedAt": "2026-12-27T15:45:47+10:00",
-    "lastStepTag": "N466",
-    "iterationRange": "N001–N466",
+    "iterationsDone": 467,
+    "documentedAt": "2026-12-27T16:12:05+10:00",
+    "lastStepTag": "N467",
+    "iterationRange": "N001–N467",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -47,55 +47,55 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 4829229843,
-      "calls": 22203,
-      "tools": 25959,
+      "tokens": 4835267720,
+      "calls": 22212,
+      "tools": 25968,
       "turns": 176,
-      "usd": 30.727975,
-      "cny": 204.853164
+      "usd": 30.755397,
+      "cny": 205.035978
     },
     "day": {
       "date": "2026-12-27",
-      "tokens": 1028549157,
-      "calls": 4104,
-      "tools": 4645,
-      "usd": 6.100314,
-      "cny": 40.668752
+      "tokens": 1034587034,
+      "calls": 4113,
+      "tools": 4654,
+      "usd": 6.127737,
+      "cny": 40.851567
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 6.100314,
-      "usedPct": 61.003,
-      "remainingUsd": 3.899686
+      "usedUsd": 6.127737,
+      "usedPct": 61.277,
+      "remainingUsd": 3.872263
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 4774071040,
-        "tokenSharePct": 98.858,
-        "usd": 14.322213,
-        "cny": 95.481421,
-        "costSharePct": 46.61,
+        "tokens": 4780091264,
+        "tokenSharePct": 98.859,
+        "usd": 14.340274,
+        "cny": 95.601825,
+        "costSharePct": 46.627,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 37087823,
-        "tokenSharePct": 0.768,
-        "usd": 5.563173,
-        "cny": 37.087823,
-        "costSharePct": 18.105,
+        "tokens": 37090557,
+        "tokenSharePct": 0.767,
+        "usd": 5.563584,
+        "cny": 37.090557,
+        "costSharePct": 18.09,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 18070980,
+        "tokens": 18085899,
         "tokenSharePct": 0.374,
-        "usd": 10.842588,
-        "cny": 72.28392,
-        "costSharePct": 35.286,
+        "usd": 10.851539,
+        "cny": 72.343596,
+        "costSharePct": 35.283,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
@@ -3250,11 +3250,19 @@ window.INVESTOR_DATA = {
     },
     {
       "tag": "N466",
-      "iso": "2026-12-27T15:45:47+10:00",
+      "iso": "2026-12-27T15:45:10+10:00",
       "dateLabel": "27 дек · 15:45",
       "title": "Шаг N466",
       "text": "Подтверждено 5411 из 12116 функций.",
       "metric": "+1 функция"
+    },
+    {
+      "tag": "N467",
+      "iso": "2026-12-27T16:12:05+10:00",
+      "dateLabel": "27 дек · 16:12",
+      "title": "Шаг N467",
+      "text": "Подтверждено 5415 из 12116 функций.",
+      "metric": "+4 функции"
     }
   ],
   "batch": {
