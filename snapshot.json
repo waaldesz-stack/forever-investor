@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-27T12:48:14+10:00",
-  "tokensAsOf": "2026-12-27T12:48:14+10:00",
-  "progressAsOf": "2026-12-27T12:44:50+10:00",
+  "generatedAt": "2026-12-27T13:22:15+10:00",
+  "tokensAsOf": "2026-12-27T13:22:15+10:00",
+  "progressAsOf": "2026-12-27T13:21:19+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5392,
+    "full": 5403,
     "scopeTotal": 12116,
-    "percent": 44.5031,
+    "percent": 44.5939,
     "partial": 13,
-    "zrBind": 5405,
+    "zrBind": 5416,
     "inheritedAtStart": 47,
-    "addedInSession": 5345,
+    "addedInSession": 5356,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -1151,
+    "remainingToTarget": -1162,
     "targetReached": true,
-    "iterationsDone": 463,
-    "documentedAt": "2026-12-27T12:44:50+10:00",
-    "lastStepTag": "N463",
-    "iterationRange": "N001–N463",
+    "iterationsDone": 464,
+    "documentedAt": "2026-12-27T13:21:19+10:00",
+    "lastStepTag": "N464",
+    "iterationRange": "N001–N464",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 4653256590,
-      "calls": 21765,
-      "tools": 25503,
+      "tokens": 4700873860,
+      "calls": 21916,
+      "tools": 25660,
       "turns": 175,
-      "usd": 29.854098,
-      "cny": 199.027321
+      "usd": 30.130568,
+      "cny": 200.870454
     },
     "day": {
       "date": "2026-12-27",
-      "tokens": 852575904,
-      "calls": 3666,
-      "tools": 4189,
-      "usd": 5.226438,
-      "cny": 34.84291
+      "tokens": 900193174,
+      "calls": 3817,
+      "tools": 4346,
+      "usd": 5.502908,
+      "cny": 36.686043
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 5.226438,
-      "usedPct": 52.264,
-      "remainingUsd": 4.773562
+      "usedUsd": 5.502908,
+      "usedPct": 55.029,
+      "remainingUsd": 4.497092
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 4599212160,
-        "tokenSharePct": 98.839,
-        "usd": 13.797636,
-        "cny": 91.984243,
-        "costSharePct": 46.217,
+        "tokens": 4646384768,
+        "tokenSharePct": 98.841,
+        "usd": 13.939154,
+        "cny": 92.927695,
+        "costSharePct": 46.263,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 36378214,
-        "tokenSharePct": 0.782,
-        "usd": 5.456732,
-        "cny": 36.378214,
-        "costSharePct": 18.278,
+        "tokens": 36671203,
+        "tokenSharePct": 0.78,
+        "usd": 5.50068,
+        "cny": 36.671203,
+        "costSharePct": 18.256,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 17666216,
-        "tokenSharePct": 0.38,
-        "usd": 10.59973,
-        "cny": 70.664864,
-        "costSharePct": 35.505,
+        "tokens": 17817889,
+        "tokenSharePct": 0.379,
+        "usd": 10.690733,
+        "cny": 71.271556,
+        "costSharePct": 35.481,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.005585,
+    "costPerAddedFunctionUsd": 0.005626,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -3230,6 +3230,14 @@
       "title": "Шаг N463",
       "text": "Подтверждено 5392 из 12116 функций.",
       "metric": "+4 функции"
+    },
+    {
+      "tag": "N464",
+      "iso": "2026-12-27T13:21:19+10:00",
+      "dateLabel": "27 дек · 13:21",
+      "title": "Шаг N464",
+      "text": "Подтверждено 5403 из 12116 функций.",
+      "metric": "+11 функций"
     }
   ],
   "batch": {
