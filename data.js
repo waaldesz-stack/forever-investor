@@ -1,9 +1,9 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-29T07:01:29+10:00",
-  "tokensAsOf": "2026-12-29T07:01:29+10:00",
-  "progressAsOf": "2026-12-29T06:38:55+10:00",
+  "generatedAt": "2026-12-29T07:09:44+10:00",
+  "tokensAsOf": "2026-12-29T07:09:44+10:00",
+  "progressAsOf": "2026-12-29T07:08:49+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -13,21 +13,21 @@ window.INVESTOR_DATA = {
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 6078,
+    "full": 6081,
     "scopeTotal": 12116,
-    "percent": 50.1651,
+    "percent": 50.1898,
     "partial": 8,
     "zrBind": 3044,
     "inheritedAtStart": 47,
-    "addedInSession": 6031,
+    "addedInSession": 6034,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -1837,
+    "remainingToTarget": -1840,
     "targetReached": true,
-    "iterationsDone": 540,
-    "documentedAt": "2026-12-29T06:38:55+10:00",
-    "lastStepTag": "N540",
-    "iterationRange": "N001–N540",
+    "iterationsDone": 541,
+    "documentedAt": "2026-12-29T07:08:49+10:00",
+    "lastStepTag": "N541",
+    "iterationRange": "N001–N541",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 6930714737,
-      "calls": 31738,
-      "tools": 37116,
-      "turns": 253,
-      "usd": 43.791414,
-      "cny": 291.942757
+      "tokens": 6943200058,
+      "calls": 31784,
+      "tools": 37168,
+      "turns": 254,
+      "usd": 43.86679,
+      "cny": 292.445268
     },
     "day": {
       "date": "2026-12-29",
-      "tokens": 276764519,
-      "calls": 1508,
-      "tools": 1715,
-      "usd": 2.003293,
-      "cny": 13.355286
+      "tokens": 289249840,
+      "calls": 1554,
+      "tools": 1767,
+      "usd": 2.07867,
+      "cny": 13.857796
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 2.003293,
-      "usedPct": 20.033,
-      "remainingUsd": 7.996707
+      "usedUsd": 2.07867,
+      "usedPct": 20.787,
+      "remainingUsd": 7.92133
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 6851955200,
+        "tokens": 6864313088,
         "tokenSharePct": 98.864,
-        "usd": 20.555866,
-        "cny": 137.039104,
-        "costSharePct": 46.94,
+        "usd": 20.592939,
+        "cny": 137.286262,
+        "costSharePct": 46.944,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 53378165,
+        "tokens": 53462958,
         "tokenSharePct": 0.77,
-        "usd": 8.006725,
-        "cny": 53.378165,
-        "costSharePct": 18.284,
+        "usd": 8.019444,
+        "cny": 53.462958,
+        "costSharePct": 18.281,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 25381372,
+        "tokens": 25424012,
         "tokenSharePct": 0.366,
-        "usd": 15.228823,
-        "cny": 101.525488,
-        "costSharePct": 34.776,
+        "usd": 15.254407,
+        "cny": 101.696048,
+        "costSharePct": 34.774,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.007261,
+    "costPerAddedFunctionUsd": 0.00727,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -3823,6 +3823,14 @@ window.INVESTOR_DATA = {
       "title": "Шаг N540",
       "text": "Подтверждено 6078 из 12116 функций.",
       "metric": "+4 функции"
+    },
+    {
+      "tag": "N541",
+      "iso": "2026-12-29T07:08:49+10:00",
+      "dateLabel": "29 дек · 07:08",
+      "title": "Шаг N541",
+      "text": "Подтверждено 6081 из 12116 функций.",
+      "metric": "+3 функции"
     }
   ],
   "batch": {
