@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-28T14:44:47+10:00",
-  "tokensAsOf": "2026-12-28T14:44:47+10:00",
-  "progressAsOf": "2026-12-28T14:41:15+10:00",
+  "generatedAt": "2026-12-28T15:24:43+10:00",
+  "tokensAsOf": "2026-12-28T15:24:43+10:00",
+  "progressAsOf": "2026-12-28T15:23:41+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 5845,
+    "full": 5849,
     "scopeTotal": 12116,
-    "percent": 48.242,
+    "percent": 48.275,
     "partial": 13,
-    "zrBind": 5858,
+    "zrBind": 5862,
     "inheritedAtStart": 47,
-    "addedInSession": 5798,
+    "addedInSession": 5802,
     "targetPercent": 35,
     "targetFunctions": 4241,
-    "remainingToTarget": -1604,
+    "remainingToTarget": -1608,
     "targetReached": true,
-    "iterationsDone": 510,
-    "documentedAt": "2026-12-28T14:41:15+10:00",
-    "lastStepTag": "N510",
-    "iterationRange": "N001–N510",
+    "iterationsDone": 511,
+    "documentedAt": "2026-12-28T15:23:41+10:00",
+    "lastStepTag": "N511",
+    "iterationRange": "N001–N511",
     "current": {
       "phase": "V1 — Старт",
       "stage": 31,
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 1,
     "session": {
-      "tokens": 6181717414,
-      "calls": 27914,
-      "tools": 32768,
-      "turns": 221,
-      "usd": 38.957017,
-      "cny": 259.71345
+      "tokens": 6220722058,
+      "calls": 28087,
+      "tools": 33003,
+      "turns": 222,
+      "usd": 39.183967,
+      "cny": 261.226449
     },
     "day": {
       "date": "2026-12-28",
-      "tokens": 785659894,
-      "calls": 3622,
-      "tools": 4325,
-      "usd": 4.933307,
-      "cny": 32.888723
+      "tokens": 824664538,
+      "calls": 3795,
+      "tools": 4560,
+      "usd": 5.160256,
+      "cny": 34.401721
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 4.933307,
-      "usedPct": 49.333,
-      "remainingUsd": 5.066693
+      "usedUsd": 5.160256,
+      "usedPct": 51.603,
+      "remainingUsd": 4.839744
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 6111889792,
-        "tokenSharePct": 98.87,
-        "usd": 18.335669,
-        "cny": 122.237796,
-        "costSharePct": 47.066,
+        "tokens": 6150524288,
+        "tokenSharePct": 98.872,
+        "usd": 18.451573,
+        "cny": 123.010486,
+        "costSharePct": 47.09,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 47278278,
-        "tokenSharePct": 0.765,
-        "usd": 7.091742,
-        "cny": 47.278278,
-        "costSharePct": 18.204,
+        "tokens": 47525039,
+        "tokenSharePct": 0.764,
+        "usd": 7.128756,
+        "cny": 47.525039,
+        "costSharePct": 18.193,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 22549344,
-        "tokenSharePct": 0.365,
-        "usd": 13.529606,
-        "cny": 90.197376,
-        "costSharePct": 34.73,
+        "tokens": 22672731,
+        "tokenSharePct": 0.364,
+        "usd": 13.603639,
+        "cny": 90.690924,
+        "costSharePct": 34.717,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.006719,
+    "costPerAddedFunctionUsd": 0.006754,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -3582,6 +3582,14 @@
       "title": "Шаг N510",
       "text": "Подтверждено 5845 из 12116 функций.",
       "metric": "+14 функций"
+    },
+    {
+      "tag": "N511",
+      "iso": "2026-12-28T15:23:41+10:00",
+      "dateLabel": "28 дек · 15:23",
+      "title": "Шаг N511",
+      "text": "Подтверждено 5849 из 12116 функций.",
+      "metric": "+4 функции"
     }
   ],
   "batch": {
