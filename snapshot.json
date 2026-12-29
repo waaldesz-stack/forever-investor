@@ -1,7 +1,7 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-30T00:05:27+10:00",
-  "tokensAsOf": "2026-12-30T00:05:27+10:00",
+  "generatedAt": "2026-12-30T00:08:26+10:00",
+  "tokensAsOf": "2026-12-30T00:08:26+10:00",
   "progressAsOf": "2026-12-30T00:04:15+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -46,12 +46,12 @@
   "usage": {
     "sessionCount": 2,
     "session": {
-      "tokens": 7566770616,
-      "calls": 34398,
-      "tools": 40213,
+      "tokens": 7569043685,
+      "calls": 34405,
+      "tools": 40222,
       "turns": 271,
-      "usd": 47.442655,
-      "cny": 316.284366
+      "usd": 47.45622,
+      "cny": 316.374799
     },
     "day": {
       "date": "2026-12-30",
@@ -70,36 +70,36 @@
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 7482204928,
-        "tokenSharePct": 98.882,
-        "usd": 22.446615,
-        "cny": 149.644099,
-        "costSharePct": 47.313,
+        "tokens": 7484460160,
+        "tokenSharePct": 98.883,
+        "usd": 22.45338,
+        "cny": 149.689203,
+        "costSharePct": 47.314,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 57207495,
+        "tokens": 57216168,
         "tokenSharePct": 0.756,
-        "usd": 8.581124,
-        "cny": 57.207495,
-        "costSharePct": 18.087,
+        "usd": 8.582425,
+        "cny": 57.216168,
+        "costSharePct": 18.085,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 27358193,
+        "tokens": 27367357,
         "tokenSharePct": 0.362,
-        "usd": 16.414916,
-        "cny": 109.432772,
-        "costSharePct": 34.599,
+        "usd": 16.420414,
+        "cny": 109.469428,
+        "costSharePct": 34.601,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.007763,
+    "costPerAddedFunctionUsd": 0.007766,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
