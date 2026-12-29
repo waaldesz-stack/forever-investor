@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#05080c">
-  <meta name="description" content="Project Forever — инвесторский обзор разработки ZoneServer 2.2.3.2: прогресс переноса функций, расход токенов и локальная оценка API-затрат.">
-  <title>Project Forever — прогресс ZoneServer 2.2.3.2</title>
+  <meta name="description" content="Project Forever — обзор разработки ZoneServer 2.2.3.2: состояние вехи V1, покрытие функций, расход токенов и локальная оценка API-затрат.">
+  <title>Project Forever — состояние ZoneServer 2.2.3.2</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
   <script src="data.js" defer></script>
@@ -49,7 +49,7 @@
       </a>
 
       <nav class="nav" id="primary-nav" aria-label="Основная навигация">
-        <a href="#progress">Прогресс</a>
+        <a href="#progress">Покрытие функций</a>
         <a href="#economics">Экономика</a>
         <a href="#timeline">Хронология</a>
         <a href="#context">Контекст</a>
@@ -80,79 +80,57 @@
           <h1 id="hero-title">
             <span class="h1-line">Свой сервер</span>
             <span class="h1-line grad">RF Online 2.2.3.2.</span>
-            <span class="h1-line">Прогресс в цифрах.</span>
+            <span class="h1-line">Сначала запуск.</span>
+            <span class="h1-line">Потом проценты.</span>
           </h1>
-        <p class="lead">Заново собираем ZoneServer на C++ x64 по поведению эталонной сборки. Здесь — что уже перенесено, сколько токенов это стоило и как меняется оценка API-расхода.</p>
+        <p class="lead">Заново собираем ZoneServer на C++ x64 по поведению эталонной сборки. Главный вопрос — работает ли собственный сервер и закрыта ли веха V1. Покрытие функций и расход токенов — отдельные справочные показатели.</p>
 
           <div class="hero-tags">
-            <span class="status-pill status-warn"><span class="dot" aria-hidden="true"></span> Сервер ещё не запущен · V1 в работе</span>
+            <span class="status-pill status-warn"><span class="dot" aria-hidden="true"></span> <span id="server-state-text">Сервер не работает · V1 — 7 / 8 шагов</span></span>
             <span class="status-pill" id="live-status"><span class="dot" aria-hidden="true"></span> <span><span id="live-mode-label">Снимок</span>: <time data-time="tokensLabel">—</time></span></span>
           </div>
 
           <div class="hero-cta">
-            <a class="btn btn-primary" href="#progress">Смотреть прогресс <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
+            <a class="btn btn-primary" href="#progress">Смотреть покрытие функций <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"></use></svg></a>
             <a class="btn btn-ghost" href="#methodology">Как считаем <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg></a>
           </div>
 
           <p class="hero-note">
             <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
-            <span>Прогресс и расход сняты с разницей в несколько минут. Обе отметки времени, формулы и ограничения — в разделе «Методика».</span>
+            <span>Дробь V1 и процент функций считаются по разным правилам. Обе отметки времени, формулы и ограничения — в разделе «Методика».</span>
           </p>
         </div>
 
-        <aside class="hero-panel reveal" aria-label="Ключевой показатель прогресса">
+        <aside class="hero-panel hero-panel-gate reveal" aria-label="Состояние запуска и покрытие функций">
           <div class="panel-head">
-            <span class="panel-kicker">Покрытие RF-нативных функций</span>
-            <span class="chip chip-teal" id="data-mode-chip">снимок</span>
+            <span class="panel-kicker">Состояние запуска · V1</span>
+            <span class="chip chip-amber">не готово</span>
           </div>
 
-          <div class="gauge-wrap">
-            <svg class="gauge" viewBox="0 0 360 360" role="img" aria-labelledby="gauge-title gauge-desc">
-              <title id="gauge-title">Прогресс переноса функций ZoneServer</title>
-            <desc id="gauge-desc">Кольцевая шкала 0–100%: доля полностью перенесённых RF-нативных функций; отметка на шкале показывает текущую цель.</desc>
-              <defs>
-                <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#7bf4da"/>
-                  <stop offset="55%" stop-color="#41d9bd"/>
-                  <stop offset="100%" stop-color="#6aaef8"/>
-                </linearGradient>
-              </defs>
-              <circle class="gauge-halo" cx="180" cy="180" r="130"></circle>
-              <g transform="rotate(-90 180 180)">
-                <circle class="gauge-track" cx="180" cy="180" r="142"></circle>
-                <circle class="gauge-progress" id="gauge-progress" cx="180" cy="180" r="142" pathLength="100" stroke-dasharray="10.1849 89.8151"></circle>
-              </g>
-              <g id="gauge-ticks" aria-hidden="true"></g>
-              <g class="gauge-target" id="gauge-target-marker" aria-hidden="true">
-                <line x1="180" y1="6" x2="180" y2="24"></line>
-                <circle cx="180" cy="38" r="5.5"></circle>
-              </g>
-            </svg>
-            <div class="gauge-center">
-              <span class="gauge-value" data-metric="progressPercent">10,18%</span>
-              <span class="gauge-label">полностью перенесено</span>
-              <span class="gauge-fraction"><strong data-metric="progressFull">1 234</strong> из <span data-metric="progressScope">12 116</span> функций</span>
+          <div class="gate-block">
+            <div class="gate-heading">
+              <span class="gate-phase" data-gate-phase>V1</span>
+              <span class="gate-title" data-gate-title>Старт</span>
+              <span class="gate-fraction" data-gate-fraction>7 / 8 шагов</span>
             </div>
+            <p class="gate-verdict" data-gate-verdict>Сервер не работает</p>
+            <p class="gate-next">Следующий шаг: <strong data-gate-next-step>Выход в основной цикл OnRun</strong></p>
+            <div class="gate-bar" id="gate-bar" role="img" aria-label="Пройдено 7 из 8 шагов V1"><span id="gate-bar-fill"></span></div>
           </div>
 
-          <div class="panel-meta">
-            <div>
-              <span data-target-label="header">До горизонта 35%</span>
-              <strong data-target-remaining="long">+584 функции</strong>
+          <div class="coverage-block">
+            <div class="coverage-head">
+              <span class="panel-kicker">Справочно · покрытие функций (оценка)</span>
+              <span class="coverage-side">
+                <span class="coverage-value" data-metric="progressPercent">50,83%</span>
+                <span class="chip chip-teal" id="data-mode-chip">снимок</span>
+              </span>
             </div>
-            <div>
-              <span>Частичные границы</span>
-              <strong><span data-metric="partial">8</span> не в счёте</strong>
+            <div class="coverage-meta">
+              <span><strong data-metric="progressFull">6 158</strong> из <span data-metric="progressScope">12 116</span> функций</span>
+              <span><span data-metric="partial">13</span> частичных не в счёте</span>
             </div>
-          </div>
-
-          <div class="panel-footer">
-            <span class="dot" aria-hidden="true"></span>
-            <span data-metric="progressFull">1 234</span> / <span data-metric="progressScope">12 116</span>
-            <span>·</span>
-            <span data-metric="progressPercent">10,18%</span>
-            <span>· <span data-metric="iterationRange">N001–N054</span></span>
-              <span class="panel-legend">◆ цель 35%</span>
+            <p class="coverage-note">Доля восстановленных функций. Это не готовность сервера и не движение V1: покрытие может расти, пока веха стоит на месте.</p>
           </div>
         </aside>
       </div>
@@ -199,16 +177,16 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <div class="eyebrow">01 / Прогресс</div>
-            <h2 id="progress-title"><span data-metric="progressPercent">10,18%</span> — это функции,<br><span class="soft">а не готовый сервер.</span></h2>
+            <div class="eyebrow">01 / Покрытие функций</div>
+            <h2 id="progress-title"><span data-metric="progressPercent">50,83%</span> — покрытие функций,<br><span class="soft">не готовность сервера.</span></h2>
           </div>
-          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Частичные границы, исследовательские заготовки и планы не учитываются.</p>
+          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Это справочная оценка объёма, а не замена вертикальным вехам: сервер приближается к запуску только тогда, когда закрывается следующий шаг V1.</p>
         </div>
 
         <div class="progress-grid">
           <article class="card formula-card reveal">
             <div class="card-top">
-              <span class="card-kicker">Формула прогресса</span>
+              <span class="card-kicker">Формула покрытия</span>
               <span class="chip">факт</span>
             </div>
             <div class="formula" aria-label="1234 из 12116 функций, это 10,18 процента">
@@ -237,8 +215,8 @@
 
           <article class="card scale-card reveal" style="--delay:.08s">
             <div class="card-top">
-              <span class="card-kicker">Ближайший горизонт</span>
-              <span class="chip chip-teal">цель 35%</span>
+              <span class="card-kicker">Ориентир по объёму</span>
+              <span class="chip chip-teal">ориентир 35%</span>
             </div>
             <div class="scale-visual" aria-hidden="true">
               <span class="scale-current-label" id="scale-current-label">10,18%</span>
@@ -270,7 +248,7 @@
                 <strong data-metric="addedInSession">1 187</strong>
               </div>
             </div>
-            <p class="scale-note">Шкала 0–50%, чтобы видеть путь до активной цели. 100% по функциям — ещё не production-ready: впереди V2–V6.</p>
+            <p class="scale-note">Шкала 0–50% — только ориентир по числу функций. 100% по функциям не означает готовность: сначала V1, затем V2–V6.</p>
           </article>
         </div>
 
@@ -325,7 +303,7 @@
 
         <div class="truth-grid">
           <article class="card truth-card reveal">
-            <span class="tag tag-ok">Уже подтверждено</span>
+            <span class="tag tag-ok">Проверено в тестовом контуре</span>
             <h3>Что есть в коде и тестах</h3>
             <ul class="check-list">
               <li>Собственное ядро C++ x64 собирается. Внутренний гейт — <span data-metric="releaseGate">15 / 15</span> в Release и <span data-metric="debugGate">15 / 15</span> в Debug, exit 0.</li>
@@ -336,10 +314,11 @@
           </article>
 
           <article class="card truth-card truth-card-warn reveal" style="--delay:.08s">
-            <span class="tag tag-warn">Пока не готово</span>
+            <span class="tag tag-warn">Сервер не работает</span>
             <h3>Где граница заявлений</h3>
             <ul class="check-list check-list-warn">
-              <li>Сервер не работает как продукт: сквозной путь «сеть → БД → клиент» не подтверждён.</li>
+              <li>Собственный exe не входит в основной цикл: производственного режима сервера и реальных OS-потоков ещё нет. Тесты запускают реконструированный путь через тестовую обвязку.</li>
+              <li>Сквозной путь «сеть → БД → клиент» не подтверждён. Реальный ODBC и локальная БД — следующий слой V2, а не закрытая часть V1.</li>
               <li>Текущая контрольная точка — stage <span data-metric="currentStage">31</span>. Это внутренняя граница, а не процент готовности.</li>
               <li>Текущий прирост — механические direct-call/storage-обёртки: циклы, vtable, глобальные объекты и UDT-локальные объекты пока вне объёма. Это не полная совместимость.</li>
               <li>Частичные функции (<span data-metric="partial">8</span>) не входят в <span data-metric="progressPercent">—</span>; 100% по функциям ≠ production-ready — впереди V2–V6.</li>
@@ -347,7 +326,7 @@
           </article>
         </div>
 
-        <p class="source-line">Источник прогресса: внутренние документы проекта (последняя запись — <span data-metric="lastStepTag">N054</span>). Расход — по локальному журналу на <time data-time="tokensTime">—</time>; прогресс — по статусу на <time data-time="progressTime">—</time>.</p>
+        <p class="source-line">Источник покрытия: внутренние документы проекта (последняя запись — <span data-metric="lastStepTag">N054</span>). Расход — по локальному журналу на <time data-time="tokensTime">—</time>; покрытие — по статусу на <time data-time="progressTime">—</time>.</p>
       </div>
     </section>
 
@@ -517,7 +496,7 @@
               <span class="risk-num">02</span>
               <div>
                 <h4>Метрика функций опережает систему</h4>
-            <p>Покрытие растёт за счёт механических direct-call/storage-обёрток. Циклы, vtable, глобальные объекты и UDT-локальные объекты пока вне объёма; основной серверный цикл не подключён; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
+          <p>Покрытие растёт за счёт восстановленных функций. Реконструированный основной цикл пока не подключён к production-хосту: его запускает тестовая обвязка с T1-подменами; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
               </div>
             </div>
             <div class="risk-item">
@@ -554,7 +533,7 @@
         <div class="method-grid">
           <div class="method-list">
             <details class="method-item" open>
-              <summary>Как считается прогресс <span class="method-icon" aria-hidden="true"></span></summary>
+          <summary>Как считается покрытие <span class="method-icon" aria-hidden="true"></span></summary>
               <div class="method-body">
                 <span class="formula-inline"><span data-metric="progressFull">1 234</span> / <span data-metric="progressScope">12 116</span> × 100 = <span data-metric="progressPercent">10,18%</span></span>
                 <p>В числитель входят только полностью перенесённые RF-нативные функции. Частичные границы (<span data-metric="partial">13</span>), исследовательские заготовки и планы не учитываются. Рабочая оценка объёма — 12 116 функций — требует подтверждения. Цель 35% — <span data-metric="targetFunctions">4 241</span> функция, <span data-target-status>до неё остаётся +931</span>.</p>
@@ -577,7 +556,7 @@
             <details class="method-item">
               <summary>Как читать отметки времени <span class="method-icon" aria-hidden="true"></span></summary>
               <div class="method-body">
-                <p>Расход снят по журналу на <time data-time="tokensLabel">—</time>. Прогресс — по внутреннему статусу проекта на <time data-time="progressLabel">—</time>. Ход может быть открыт: уже учтённые вызовы входят в сумму. После обновления документации значения могут разойтись на несколько минут.</p>
+          <p>Расход снят по журналу на <time data-time="tokensLabel">—</time>. Покрытие — по внутреннему статусу проекта на <time data-time="progressLabel">—</time>. Ход может быть открыт: уже учтённые вызовы входят в сумму. После обновления документации значения могут разойтись на несколько минут.</p>
               </div>
             </details>
             <details class="method-item">
@@ -593,7 +572,7 @@
             <div class="source-list">
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-                <div><strong>Документация прогресса</strong><small>Внутренний статус, тесты и ограничения. Последняя запись — <span data-metric="lastStepTag">N054</span>.</small></div>
+          <div><strong>Документация покрытия</strong><small>Внутренний статус, тесты и ограничения. Последняя запись — <span data-metric="lastStepTag">N054</span>.</small></div>
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
@@ -605,7 +584,7 @@
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
-                <div><strong>Подтверждения шагов</strong><small>Машинные подтверждения последнего завершённого этапа: прогресс, гейт и проверки.</small></div>
+          <div><strong>Подтверждения шагов</strong><small>Машинные подтверждения последнего завершённого этапа: покрытие, гейт и проверки.</small></div>
               </div>
               <div class="source-item">
                 <svg class="icon" aria-hidden="true"><use href="#i-file"></use></svg>
@@ -621,7 +600,7 @@
 
             <div class="snapshot-meta">
               Снимок: <time data-time="tokensLabel">—</time><br>
-              Расход: <time data-time="tokensTime">—</time> · прогресс: <time data-time="progressTime">—</time><br>
+        Расход: <time data-time="tokensTime">—</time> · покрытие: <time data-time="progressTime">—</time><br>
               Источник: внутренние документы проекта<br>
               <span id="live-detail">Статический снимок: данные зафиксированы на момент публикации. Автообновление доступно только на локальном LIVE-сервере.</span>
             </div>
@@ -647,7 +626,7 @@
           <p>Информационный обзор разработки для соинвесторов. Снимок от <time data-time="tokensLabel">—</time>.</p>
         </div>
         <nav class="footer-links" aria-label="Навигация в подвале">
-          <a href="#progress">Прогресс</a>
+          <a href="#progress">Покрытие функций</a>
           <a href="#economics">Экономика</a>
           <a href="#timeline">Хронология</a>
           <a href="#context">Контекст</a>

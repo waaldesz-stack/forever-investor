@@ -277,10 +277,49 @@
     });
   }
 
+  function updateGateSummary(phases) {
+    const current =
+      phases.find((phase) => phase.state === "current") ||
+      phases.find((phase) => phase.state !== "done") ||
+      phases[phases.length - 1];
+    if (!current) return;
+
+    const completed = Math.max(0, Number(current.completed) || 0);
+    const total = Math.max(0, Number(current.total) || 0);
+    const noun = pluralRu(total, "шаг", "шага", "шагов");
+    const fraction = `${completed} / ${total} ${noun}`;
+    const nextStep = current.currentStep || "следующий шаг ещё не определён";
+    const percent = total > 0 ? clamp((completed / total) * 100, 0, 100) : 0;
+
+    const phaseEl = $("[data-gate-phase]");
+    const titleEl = $("[data-gate-title]");
+    const fractionEl = $("[data-gate-fraction]");
+    const nextEl = $("[data-gate-next-step]");
+    const labelEl = $("#server-state-text");
+    const fill = $("#gate-bar-fill");
+    const bar = $("#gate-bar");
+
+    if (phaseEl) phaseEl.textContent = current.id;
+    if (titleEl) titleEl.textContent = current.title || "";
+    if (fractionEl) fractionEl.textContent = fraction;
+    if (nextEl) nextEl.textContent = nextStep;
+    if (fill) fill.style.width = `${percent}%`;
+    if (bar) {
+      bar.setAttribute(
+        "aria-label",
+        `Веха ${current.id}: пройдено ${completed} из ${total} шагов. Следующий шаг: ${nextStep}.`
+      );
+    }
+    if (labelEl) {
+      labelEl.textContent = `Сервер не работает · ${current.id} — ${fraction}`;
+    }
+  }
+
   function initRoadmap(data) {
     const phases = data.roadmap && Array.isArray(data.roadmap.phases) ? data.roadmap.phases : [];
     if (!phases.length) return;
     const states = { done: "готово", current: "в работе", upcoming: "впереди" };
+    updateGateSummary(phases);
 
     phases.forEach((phase) => {
       const card = $(`.road-card[data-roadmap-id="${phase.id}"]`);
@@ -332,7 +371,7 @@
     const svg = $(".gauge");
 
     if (svg) {
-      svg.setAttribute("aria-label", `Прогресс ${fmtPct(pct, 2)}: ${fmtInt(p.full)} из ${fmtInt(p.scopeTotal)} функций. Отметка — цель ${fmtPct(target, 0)}.`);
+      svg.setAttribute("aria-label", `Покрытие функций ${fmtPct(pct, 2)}: ${fmtInt(p.full)} из ${fmtInt(p.scopeTotal)}. Отметка — ориентир ${fmtPct(target, 0)}.`);
     }
 
     if (ticks) {
