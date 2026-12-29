@@ -7,7 +7,7 @@
   const DATA = window.INVESTOR_DATA;
   const COLORS = { cache: "#4ce5c0", miss: "#7da8ff", output: "#ffbc6a" };
   const TOKEN_ORDER = ["cache", "miss", "output"];
-  const SCALE_MAX = 50;
+  const SCALE_MAX = 100;
   const TIMELINE_LATEST = 5;
 
   const $ = (selector, root = document) => root.querySelector(selector);
@@ -190,7 +190,7 @@
       iterationsDone: fmtInt(p.iterationsDone),
       iterationRange: p.iterationRange || `N001–N${String(p.iterationsDone).padStart(3, "0")}`,
       lastStepTag: p.lastStepTag || `N${String(p.iterationsDone).padStart(3, "0")}`,
-      currentStage: String(p.current.stage),
+      currentStep: String((p.current && (p.current.step || p.current.phase)) || "—"),
       sessionCount: fmtInt(data.usage.sessionCount || 1),
       sessionTokensCompact: fmtCompact(s.tokens),
       sessionCalls: fmtInt(s.calls),
@@ -713,7 +713,7 @@
     return [
       "Project Forever — ZoneServer 2.2.3.2. Обзор разработки.",
       `Прогресс: ${fmtInt(p.full)} из ${fmtInt(p.scopeTotal)} RF-нативных функций (${fmtPct(p.percent, 2)}). ${targetLine}`,
-      `Сервер ещё не запущен как продукт: ${p.current.label}, stage ${p.current.stage}.`,
+      `Сервер ещё не запущен как продукт: ${p.current.label}${p.current.stage ? `, stage ${p.current.stage}` : ""}.`,
       `Разработка ${range} (сессий: ${fmtInt(data.usage.sessionCount || 1)}): ${fmtCompact(s.tokens)} токенов (${fmtInt(s.tokens)}), ${fmtInt(s.calls)} вызовов модели.`,
       `Локальная оценка API-расхода всех сессий восстановления: ${fmtUsd(s.usd, 2)} / ${fmtCny(s.cny, 2)} — не счёт провайдера.`,
       `Сегодня (${asOf.dayLabel}): ${fmtUsd(d.usd, 2)} из ${fmtUsd(b.dailyUsd, 2)} дневного лимита.`,
