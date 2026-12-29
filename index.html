@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#05080c">
-  <meta name="description" content="Project Forever — обзор разработки ZoneServer 2.2.3.2: состояние вехи V1, покрытие функций, расход токенов и локальная оценка API-затрат.">
+<meta name="description" content="Project Forever — обзор разработки ZoneServer 2.2.3.2: состояние текущей вехи, покрытие функций, расход токенов и локальная оценка API-затрат.">
   <title>Project Forever — состояние ZoneServer 2.2.3.2</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="styles.css">
@@ -83,7 +83,7 @@
             <span class="h1-line">Сначала запуск.</span>
             <span class="h1-line">Потом проценты.</span>
           </h1>
-        <p class="lead">Заново собираем ZoneServer на C++ x64 по поведению эталонной сборки. Главный вопрос — работает ли собственный сервер и закрыта ли веха V1. Покрытие функций и расход токенов — отдельные справочные показатели.</p>
+        <p class="lead">Заново собираем ZoneServer на C++ x64 по поведению эталонной сборки. Главный вопрос — работает ли собственный сервер и какая веха закрыта. Покрытие функций и расход токенов — отдельные справочные показатели.</p>
 
           <div class="hero-tags">
             <span class="status-pill status-warn"><span class="dot" aria-hidden="true"></span> <span id="server-state-text">Сервер не работает · V1 — 7 / 8 шагов</span></span>
@@ -97,13 +97,13 @@
 
           <p class="hero-note">
             <svg class="icon" aria-hidden="true"><use href="#i-info"></use></svg>
-            <span>Дробь V1 и процент функций считаются по разным правилам. Обе отметки времени, формулы и ограничения — в разделе «Методика».</span>
+            <span>Дробь текущей вехи и процент функций считаются по разным правилам. Обе отметки времени, формулы и ограничения — в разделе «Методика».</span>
           </p>
         </div>
 
         <aside class="hero-panel hero-panel-gate reveal" aria-label="Состояние запуска и покрытие функций">
           <div class="panel-head">
-            <span class="panel-kicker">Состояние запуска · V1</span>
+            <span class="panel-kicker">Состояние запуска</span>
             <span class="chip chip-amber">не готово</span>
           </div>
 
@@ -118,19 +118,41 @@
             <div class="gate-bar" id="gate-bar" role="img" aria-label="Пройдено 7 из 8 шагов V1"><span id="gate-bar-fill"></span></div>
           </div>
 
-          <div class="coverage-block">
+          <div class="coverage-block coverage-block-gauge">
             <div class="coverage-head">
               <span class="panel-kicker">Справочно · покрытие функций (оценка)</span>
-              <span class="coverage-side">
-                <span class="coverage-value" data-metric="progressPercent">50,83%</span>
-                <span class="chip chip-teal" id="data-mode-chip">снимок</span>
-              </span>
+              <span class="chip chip-teal" id="data-mode-chip">снимок</span>
             </div>
+
+            <div class="gauge-wrap">
+              <svg class="gauge" viewBox="0 0 360 360" role="img" aria-labelledby="gauge-title gauge-desc">
+                <title id="gauge-title">Покрытие функций ZoneServer</title>
+                <desc id="gauge-desc">Кольцевая шкала 0–100%: доля полностью перенесённых RF-нативных функций. Это не готовность сервера.</desc>
+                <defs>
+                  <linearGradient id="gaugeGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#7bf4da"/>
+                    <stop offset="55%" stop-color="#41d9bd"/>
+                    <stop offset="100%" stop-color="#6aaef8"/>
+                  </linearGradient>
+                </defs>
+                <circle class="gauge-halo" cx="180" cy="180" r="130"></circle>
+                <g transform="rotate(-90 180 180)">
+                  <circle class="gauge-track" cx="180" cy="180" r="142"></circle>
+                  <circle class="gauge-progress" id="gauge-progress" cx="180" cy="180" r="142" pathLength="100" stroke-dasharray="10.1849 89.8151"></circle>
+                </g>
+                <g id="gauge-ticks" aria-hidden="true"></g>
+              </svg>
+              <div class="gauge-center">
+                <span class="gauge-value" data-metric="progressPercent">50,83%</span>
+                <span class="gauge-label">полностью перенесено</span>
+                <span class="gauge-fraction"><strong data-metric="progressFull">6 158</strong> из <span data-metric="progressScope">12 116</span> функций</span>
+              </div>
+            </div>
+
             <div class="coverage-meta">
-              <span><strong data-metric="progressFull">6 158</strong> из <span data-metric="progressScope">12 116</span> функций</span>
               <span><span data-metric="partial">13</span> частичных не в счёте</span>
             </div>
-            <p class="coverage-note">Доля восстановленных функций. Это не готовность сервера и не движение V1: покрытие может расти, пока веха стоит на месте.</p>
+            <p class="coverage-note">Доля восстановленных функций. Это не готовность сервера и не движение текущей вехи: покрытие может расти, пока веха стоит на месте.</p>
           </div>
         </aside>
       </div>
@@ -180,7 +202,7 @@
             <div class="eyebrow">01 / Покрытие функций</div>
             <h2 id="progress-title"><span data-metric="progressPercent">50,83%</span> — покрытие функций,<br><span class="soft">не готовность сервера.</span></h2>
           </div>
-          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Это справочная оценка объёма, а не замена вертикальным вехам: сервер приближается к запуску только тогда, когда закрывается следующий шаг V1.</p>
+          <p class="section-lead">В числителе — только полностью перенесённые RF-нативные функции. Это справочная оценка объёма, а не замена вертикальным вехам: сервер приближается к запуску только тогда, когда закрывается следующий шаг текущей вехи.</p>
         </div>
 
         <div class="progress-grid">
@@ -248,13 +270,13 @@
                 <strong data-metric="addedInSession">1 187</strong>
               </div>
             </div>
-            <p class="scale-note">Шкала 0–50% — только ориентир по числу функций. 100% по функциям не означает готовность: сначала V1, затем V2–V6.</p>
+            <p class="scale-note">Шкала 0–50% — только ориентир по числу функций. 100% по функциям не означает готовность и не закрывает вертикальные вехи.</p>
           </article>
         </div>
 
         <div class="roadmap-head">
           <h3>Семь вертикальных вех</h3>
-          <p>Первичная шкала из плана проекта: от фундамента до стабилизации. Сейчас идёт V1. Дробь под описанием — закрытые контрольные шаги вехи, не процент готовности.</p>
+          <p>Первичная шкала из плана проекта: от фундамента до стабилизации. Текущая веха отмечена в списке. Дробь под описанием — закрытые контрольные шаги вехи, не процент готовности.</p>
         </div>
         <ol class="roadmap" aria-label="Вертикальные вехи V0–V6">
           <li class="road-card is-done" data-roadmap-id="V0">
@@ -317,7 +339,7 @@
             <span class="tag tag-warn">Сервер не работает</span>
             <h3>Где граница заявлений</h3>
             <ul class="check-list check-list-warn">
-              <li>Собственный exe не входит в основной цикл: производственного режима сервера и реальных OS-потоков ещё нет. Тесты запускают реконструированный путь через тестовую обвязку.</li>
+              <li>Собственный exe проходит живой старт, поднимает реальные <code>RuleThread</code> и <code>DQSThread</code> и входит в <code>OnRun</code>. Это доказывает старт, но не рабочий игровой сервер и не вход клиента.</li>
               <li>Сквозной путь «сеть → БД → клиент» не подтверждён. Реальный ODBC и локальная БД — следующий слой V2, а не закрытая часть V1.</li>
               <li>Текущая контрольная точка — stage <span data-metric="currentStage">31</span>. Это внутренняя граница, а не процент готовности.</li>
               <li>Текущий прирост — механические direct-call/storage-обёртки: циклы, vtable, глобальные объекты и UDT-локальные объекты пока вне объёма. Это не полная совместимость.</li>
@@ -496,7 +518,7 @@
               <span class="risk-num">02</span>
               <div>
                 <h4>Метрика функций опережает систему</h4>
-          <p>Покрытие растёт за счёт восстановленных функций. Реконструированный основной цикл пока не подключён к production-хосту: его запускает тестовая обвязка с T1-подменами; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
+          <p>Покрытие растёт за счёт восстановленных функций. Живой старт подтверждает вход в <code>OnRun</code>, но не рабочий игровой сервер: клиент, БД, сетевые сценарии и геймплей впереди; <span data-metric="partial">8</span> частичных границ не в счёте.</p>
               </div>
             </div>
             <div class="risk-item">

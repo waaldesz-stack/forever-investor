@@ -862,6 +862,42 @@ time {
   line-height: 1.55;
 }
 
+.coverage-block-gauge {
+  align-items: center;
+  text-align: center;
+}
+
+.coverage-block-gauge .coverage-head {
+  width: 100%;
+  text-align: left;
+}
+
+.coverage-block-gauge .gauge-wrap {
+  width: min(100%, 320px);
+  margin: 0 auto;
+}
+
+.coverage-block-gauge .gauge-value {
+  font-size: clamp(2.7rem, 4.2vw, 3.75rem);
+}
+
+.coverage-block-gauge .gauge-label {
+  margin-top: 9px;
+}
+
+.coverage-block-gauge .gauge-fraction {
+  margin-top: 11px;
+  padding-top: 10px;
+}
+
+.coverage-block-gauge .coverage-meta {
+  justify-content: center;
+}
+
+.coverage-block-gauge .coverage-note {
+  max-width: 42ch;
+}
+
 .panel-head {
   position: relative;
   z-index: 1;
