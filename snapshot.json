@@ -1,7 +1,7 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-30T07:33:59+10:00",
-  "tokensAsOf": "2026-12-30T07:33:59+10:00",
+  "generatedAt": "2026-12-30T07:45:13+10:00",
+  "tokensAsOf": "2026-12-30T07:45:13+10:00",
   "progressAsOf": "2026-12-30T06:50:34+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 2,
     "session": {
-      "tokens": 7824430534,
-      "calls": 35165,
-      "tools": 41091,
+      "tokens": 7845270103,
+      "calls": 35200,
+      "tools": 41127,
       "turns": 274,
-      "usd": 48.720118,
-      "cny": 324.800785
+      "usd": 48.802281,
+      "cny": 325.348541
     },
     "day": {
       "date": "2026-12-30",
-      "tokens": 229429789,
-      "calls": 690,
-      "tools": 798,
-      "usd": 1.145377,
-      "cny": 7.635852
+      "tokens": 250269358,
+      "calls": 725,
+      "tools": 834,
+      "usd": 1.227541,
+      "cny": 8.183608
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 1.145377,
-      "usedPct": 11.454,
-      "remainingUsd": 8.854623
+      "usedUsd": 1.227541,
+      "usedPct": 12.275,
+      "remainingUsd": 8.772459
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 7738127360,
-        "tokenSharePct": 98.897,
-        "usd": 23.214382,
-        "cny": 154.762547,
-        "costSharePct": 47.648,
+        "tokens": 7758919040,
+        "tokenSharePct": 98.899,
+        "usd": 23.276757,
+        "cny": 155.178381,
+        "costSharePct": 47.696,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 58391486,
-        "tokenSharePct": 0.746,
-        "usd": 8.758723,
-        "cny": 58.391486,
-        "costSharePct": 17.978,
+        "tokens": 58411364,
+        "tokenSharePct": 0.745,
+        "usd": 8.761705,
+        "cny": 58.411364,
+        "costSharePct": 17.953,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 27911688,
-        "tokenSharePct": 0.357,
-        "usd": 16.747013,
-        "cny": 111.646752,
-        "costSharePct": 34.374,
+        "tokens": 27939699,
+        "tokenSharePct": 0.356,
+        "usd": 16.763819,
+        "cny": 111.758796,
+        "costSharePct": 34.35,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.007963,
+    "costPerAddedFunctionUsd": 0.007977,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
