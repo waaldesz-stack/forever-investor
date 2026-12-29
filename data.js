@@ -1,8 +1,8 @@
 // Сгенерировано build_snapshot.py. Не редактируйте вручную.
 window.INVESTOR_DATA = {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-30T00:40:20+10:00",
-  "tokensAsOf": "2026-12-30T00:40:20+10:00",
+  "generatedAt": "2026-12-30T00:44:44+10:00",
+  "tokensAsOf": "2026-12-30T00:44:44+10:00",
   "progressAsOf": "2026-12-30T00:27:47+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
@@ -47,60 +47,60 @@ window.INVESTOR_DATA = {
   "usage": {
     "sessionCount": 2,
     "session": {
-      "tokens": 7627340014,
-      "calls": 34593,
-      "tools": 40453,
+      "tokens": 7638657671,
+      "calls": 34621,
+      "tools": 40481,
       "turns": 272,
-      "usd": 47.752721,
-      "cny": 318.351474
+      "usd": 47.807189,
+      "cny": 318.714593
     },
     "day": {
       "date": "2026-12-30",
-      "tokens": 32339269,
-      "calls": 118,
-      "tools": 160,
-      "usd": 0.177981,
-      "cny": 1.186541
+      "tokens": 43656926,
+      "calls": 146,
+      "tools": 188,
+      "usd": 0.232449,
+      "cny": 1.549661
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 0.177981,
-      "usedPct": 1.78,
-      "remainingUsd": 9.822019
+      "usedUsd": 0.232449,
+      "usedPct": 2.324,
+      "remainingUsd": 9.767551
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 7542294656,
-        "tokenSharePct": 98.885,
-        "usd": 22.626884,
-        "cny": 150.845893,
-        "costSharePct": 47.383,
+        "tokens": 7553543424,
+        "tokenSharePct": 98.886,
+        "usd": 22.66063,
+        "cny": 151.070868,
+        "costSharePct": 47.4,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 57558617,
-        "tokenSharePct": 0.755,
-        "usd": 8.633793,
-        "cny": 57.558617,
-        "costSharePct": 18.08,
+        "tokens": 57604421,
+        "tokenSharePct": 0.754,
+        "usd": 8.640663,
+        "cny": 57.604421,
+        "costSharePct": 18.074,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 27486741,
+        "tokens": 27509826,
         "tokenSharePct": 0.36,
-        "usd": 16.492045,
-        "cny": 109.946964,
-        "costSharePct": 34.536,
+        "usd": 16.505896,
+        "cny": 110.039304,
+        "costSharePct": 34.526,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.007809,
+    "costPerAddedFunctionUsd": 0.007818,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -131,19 +131,19 @@ window.INVESTOR_DATA = {
         "id": "V1",
         "title": "Старт",
         "summary": "Запуск основного цикла и сетевой инициализации.",
-        "state": "current",
-        "completed": 7,
+        "state": "done",
+        "completed": 8,
         "total": 8,
-        "currentStep": "Выход в основной цикл OnRun"
+        "currentStep": null
       },
       {
         "id": "V2",
         "title": "Мир",
         "summary": "Account, локальная БД, RF_World и открытие мира.",
-        "state": "upcoming",
+        "state": "current",
         "completed": 0,
         "total": 4,
-        "currentStep": null
+        "currentStep": "Зона подключается к локальному Account"
       },
       {
         "id": "V3",
