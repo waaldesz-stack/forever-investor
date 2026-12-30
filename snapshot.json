@@ -1,8 +1,8 @@
 {
   "schema": "rf.investor.snapshot/1",
-  "generatedAt": "2026-12-30T12:41:01+10:00",
-  "tokensAsOf": "2026-12-30T12:41:01+10:00",
-  "progressAsOf": "2026-12-30T12:06:58+10:00",
+  "generatedAt": "2026-12-30T12:50:22+10:00",
+  "tokensAsOf": "2026-12-30T12:50:22+10:00",
+  "progressAsOf": "2026-12-30T12:49:20+10:00",
   "timezone": "Asia/Vladivostok (UTC+10)",
   "disclaimer": "Локальная оценка API-расхода по журналам DSH, не счёт провайдера. Не включает оплату труда, инфраструктуру, лицензии и другие расходы проекта.",
   "project": {
@@ -12,21 +12,21 @@
     "goal": "Свой C++ x64 ZoneServer, восстановленный по поведению эталонной сборки 2.2.3.2"
   },
   "progress": {
-    "full": 6240,
+    "full": 6243,
     "scopeTotal": 12116,
-    "percent": 51.5021,
+    "percent": 51.5269,
     "partial": 13,
-    "zrBind": 6253,
+    "zrBind": 6256,
     "inheritedAtStart": 47,
-    "addedInSession": 6193,
+    "addedInSession": 6196,
     "targetPercent": 75,
     "targetFunctions": 9087,
-    "remainingToTarget": 2847,
+    "remainingToTarget": 2844,
     "targetReached": false,
-    "iterationsDone": 564,
-    "documentedAt": "2026-12-30T12:06:58+10:00",
-    "lastStepTag": "N564",
-    "iterationRange": "N001–N564",
+    "iterationsDone": 565,
+    "documentedAt": "2026-12-30T12:49:20+10:00",
+    "lastStepTag": "N565",
+    "iterationRange": "N001–N565",
     "current": {
       "phase": "V2 — Мир",
       "step": "V2.1",
@@ -46,60 +46,60 @@
   "usage": {
     "sessionCount": 2,
     "session": {
-      "tokens": 8279727281,
-      "calls": 36554,
-      "tools": 42682,
+      "tokens": 8290367868,
+      "calls": 36584,
+      "tools": 42712,
       "turns": 280,
-      "usd": 50.916371,
-      "cny": 339.442473
+      "usd": 50.965148,
+      "cny": 339.767655
     },
     "day": {
       "date": "2026-12-30",
-      "tokens": 684726536,
-      "calls": 2079,
-      "tools": 2389,
-      "usd": 3.341631,
-      "cny": 22.277538
+      "tokens": 695367123,
+      "calls": 2109,
+      "tools": 2419,
+      "usd": 3.390409,
+      "cny": 22.60272
     },
     "budget": {
       "dailyUsd": 10.0,
-      "usedUsd": 3.341631,
-      "usedPct": 33.416,
-      "remainingUsd": 6.658369
+      "usedUsd": 3.390409,
+      "usedPct": 33.904,
+      "remainingUsd": 6.609591
     },
     "tokensByType": {
       "cache": {
         "label": "Чтение кэша",
-        "tokens": 8190484992,
-        "tokenSharePct": 98.922,
-        "usd": 24.571455,
-        "cny": 163.8097,
-        "costSharePct": 48.258,
+        "tokens": 8201083904,
+        "tokenSharePct": 98.923,
+        "usd": 24.603252,
+        "cny": 164.021678,
+        "costSharePct": 48.275,
         "usdPerMillion": 0.003,
         "cnyPerMillion": 0.02
       },
       "miss": {
         "label": "Новый вход",
-        "tokens": 60445461,
-        "tokenSharePct": 0.73,
-        "usd": 9.066819,
-        "cny": 60.445461,
-        "costSharePct": 17.807,
+        "tokens": 60463293,
+        "tokenSharePct": 0.729,
+        "usd": 9.069494,
+        "cny": 60.463293,
+        "costSharePct": 17.795,
         "usdPerMillion": 0.15,
         "cnyPerMillion": 1.0
       },
       "output": {
         "label": "Выход модели",
-        "tokens": 28796828,
+        "tokens": 28820671,
         "tokenSharePct": 0.348,
-        "usd": 17.278097,
-        "cny": 115.187312,
-        "costSharePct": 33.934,
+        "usd": 17.292403,
+        "cny": 115.282684,
+        "costSharePct": 33.93,
         "usdPerMillion": 0.6,
         "cnyPerMillion": 4.0
       }
     },
-    "costPerAddedFunctionUsd": 0.008222,
+    "costPerAddedFunctionUsd": 0.008225,
     "rates": {
       "usdPerMillion": {
         "miss": 0.15,
@@ -4318,6 +4318,14 @@
       "title": "Шаг N564",
       "text": "Подтверждено 6240 из 12116 функций. Внутренний гейт: 85 в Release и 85 в Debug.",
       "metric": "+15 функций"
+    },
+    {
+      "tag": "N565",
+      "iso": "2026-12-30T12:49:20+10:00",
+      "dateLabel": "30 дек · 12:49",
+      "title": "Шаг N565",
+      "text": "Подтверждено 6243 из 12116 функций. Внутренний гейт: 85 в Release и 85 в Debug.",
+      "metric": "+3 функции"
     }
   ],
   "batch": {
